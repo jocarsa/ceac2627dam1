@@ -1,0 +1,25 @@
+Datetime: 2026-11-06T09:47:43.180Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 004-quiero\ crear\ una\ web\ con\ flask.py
+
+Result:
+```python
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+@app.route('/', methods=['GET', 'POST'])
+def home():
+    if request.method == 'POST':
+        precio_sin_iva = float(request.form['precio_sin_iva'])
+        porcentaje_iva = float(request.form['porcentaje_iva'])
+        iva = precio_sin_iva * porcentaje_iva / 100
+        precio_con_iva = precio_sin_iva + iva
+        return render_template('index.html', precio_sin_iva=precio_sin_iva, porcentaje_iva=porcentaje_iva, iva=iva, precio_con_iva=precio_con_iva)
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(debug=True)
+```
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

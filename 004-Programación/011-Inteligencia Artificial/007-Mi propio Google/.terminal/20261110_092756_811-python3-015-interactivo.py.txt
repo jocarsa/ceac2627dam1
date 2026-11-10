@@ -1,0 +1,138 @@
+Datetime: 2026-11-10T08:27:56.811Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 015-interactivo.py
+
+Result:
+Páginas existentes: 191
+Dominios existentes: 72
+Inspeccionando: https://abc.es/
+Inspeccionando: https://www.abc.es/
+Guardada: ABC - Últimas noticias de España y el mundo hoy
+Dominios: 73 | Páginas: 192 | Dominio actual: abc.es | Páginas del dominio: 1
+  Inspeccionando: https://www.cope.es/
+  Guardada: COPE | Noticias y radio online
+Dominios: 74 | Páginas: 193 | Dominio actual: cope.es | Páginas del dominio: 1
+No permitido por robots.txt: https://es.linkedin.com/company/diario-abc
+  Inspeccionando: https://www.turium.es/
+  Guardada: Turium, Quality Tourism - Turismo de viajes de excelencia
+Dominios: 75 | Páginas: 194 | Dominio actual: turium.es | Páginas del dominio: 1
+  Inspeccionando: https://nextspain.es/
+  Guardada: Next Spain - El País que queremos
+Dominios: 76 | Páginas: 195 | Dominio actual: nextspain.es | Páginas del dominio: 1
+  Inspeccionando: https://www.mujerhoy.com/
+  Guardada: MUJERHOY - Moda, belleza, libros, cine, viajes y tendencias
+Dominios: 77 | Páginas: 196 | Dominio actual: mujerhoy.com | Páginas del dominio: 1
+  Inspeccionando: https://www.vocento.com/
+  Guardada: Home - Vocento.com
+Dominios: 78 | Páginas: 197 | Dominio actual: vocento.com | Páginas del dominio: 1
+  Inspeccionando: https://loteriadelnino.laverdad.es/comprobar-loteria-nino/
+  Guardada: Comprobar Lotería del Niño 2027 | Comprueba tu número
+Dominios: 79 | Páginas: 198 | Dominio actual: laverdad.es | Páginas del dominio: 1
+  Inspeccionando: https://www.hoy.es/
+  Guardada: HOY: Diario con noticias y última hora de Extremadura
+Dominios: 80 | Páginas: 199 | Dominio actual: hoy.es | Páginas del dominio: 1
+  Inspeccionando: https://www.elcorreo.com/
+  Guardada: EL CORREO - Diario con las últimas noticias, fotos y vídeos de Bizkaia
+Dominios: 81 | Páginas: 200 | Dominio actual: elcorreo.com | Páginas del dominio: 1
+  Inspeccionando: https://www.larioja.com/
+  Guardada: LA RIOJA - Noticias y actualidad de La Rioja, Logroño y comarcas
+Dominios: 82 | Páginas: 201 | Dominio actual: larioja.com | Páginas del dominio: 1
+  Inspeccionando: https://www.elnortedecastilla.es/
+  Guardada: El Norte de Castilla - Noticias de Castilla y León desde 1854
+Dominios: 83 | Páginas: 202 | Dominio actual: elnortedecastilla.es | Páginas del dominio: 1
+  Inspeccionando: https://www.diariovasco.com/
+  Guardada: El Diario Vasco - Noticias de Donostia, San Sebastián y Gipuzkoa
+Dominios: 84 | Páginas: 203 | Dominio actual: diariovasco.com | Páginas del dominio: 1
+  Inspeccionando: https://www.elcomercio.es/
+  Guardada: EL COMERCIO de Asturias - Últimas noticias y actualidad
+Dominios: 85 | Páginas: 204 | Dominio actual: elcomercio.es | Páginas del dominio: 1
+  Inspeccionando: https://www.ideal.es/
+  Guardada: IDEAL | Periódico de las noticias de Granada
+Dominios: 86 | Páginas: 205 | Dominio actual: ideal.es | Páginas del dominio: 1
+  Inspeccionando: https://www.diariosur.es/
+  Guardada: SUR, diario de Málaga. Noticias de Malaga
+Dominios: 87 | Páginas: 206 | Dominio actual: diariosur.es | Páginas del dominio: 1
+  Inspeccionando: https://www.lasprovincias.es/
+  Guardada: Las Provincias - Diario de noticias y actualidad de Valencia
+Dominios: 88 | Páginas: 207 | Dominio actual: lasprovincias.es | Páginas del dominio: 1
+  Inspeccionando: https://www.eldiariomontanes.es/
+  Guardada: El Diario Montañés: Noticias de Cantabria y Santander
+Dominios: 89 | Páginas: 208 | Dominio actual: eldiariomontanes.es | Páginas del dominio: 1
+  Inspeccionando: https://www.lavozdigital.es/
+  Guardada: La Voz Digital. Diario de noticias y actualidad de Cádiz, líder de la provincia | Lavozdigital.es
+Dominios: 90 | Páginas: 209 | Dominio actual: lavozdigital.es | Páginas del dominio: 1
+  Inspeccionando: https://www.leonoticias.com/
+  Guardada: Leonoticias: noticias de León y provincia
+Dominios: 91 | Páginas: 210 | Dominio actual: leonoticias.com | Páginas del dominio: 1
+  Inspeccionando: https://www.burgosconecta.es/
+  Guardada: BURGOSconecta - Todas las noticias de Burgos y su provincia
+Dominios: 92 | Páginas: 211 | Dominio actual: burgosconecta.es | Páginas del dominio: 1
+  Inspeccionando: https://www.salamancahoy.es/
+  Guardada: Salamancahoy - Diario con las últimas noticias, fotos y vídeos de Salamanca
+Dominios: 93 | Páginas: 212 | Dominio actual: salamancahoy.es | Páginas del dominio: 1
+  Inspeccionando: https://www.todoalicante.es/
+  Guardada: Todo Alicante: Diario digital con todas las noticias de Alicante
+Dominios: 94 | Páginas: 213 | Dominio actual: todoalicante.es | Páginas del dominio: 1
+  Inspeccionando: https://www.huelva24.com/
+  Guardada: Huelva24 - Últimas noticias de Huelva, España y el mundo hoy
+Dominios: 95 | Páginas: 214 | Dominio actual: huelva24.com | Páginas del dominio: 1
+  Inspeccionando: https://www.revistasix.es/
+  Guardada: Revista SIX - El medio LGTBI de Vocento
+Dominios: 96 | Páginas: 215 | Dominio actual: revistasix.es | Páginas del dominio: 1
+  Inspeccionando: https://www.welife.es/
+  Guardada: Bienestar con ciencia para vivir más y mejor | WeLife
+Dominios: 97 | Páginas: 216 | Dominio actual: welife.es | Páginas del dominio: 1
+  Inspeccionando: https://www.autocasion.com/
+  Guardada: Coches de Ocasión, Coches de Segunda Mano y Vehículos Nuevos - Autocasion.com
+Dominios: 98 | Páginas: 217 | Dominio actual: autocasion.com | Páginas del dominio: 1
+  Inspeccionando: https://oferplan.com/
+^CExploración finalizada
+Traceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/015-interactivo.py", line 321, in <module>
+    inspecciona()                                          # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/015-interactivo.py", line 241, in inspecciona
+    respuesta = sesion.get(                        # Descarga la página
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connection.py", line 461, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1252, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

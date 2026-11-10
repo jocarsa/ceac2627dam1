@@ -1,0 +1,1155 @@
+Datetime: 2026-11-10T09:18:18.473Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 021-fusionamos.py
+
+Result:
+Páginas existentes: 0
+Dominios existentes: 0
+Inspeccionando: https://www.abc.es/
+Esperando 1.93s para www.abc.es
+Guardada: ABC - Últimas noticias de España y el mundo hoy
+Dominios: 1 | Páginas: 1 | Dominio actual: abc.es | Páginas del dominio: 1
+  Inspeccionando: https://www.cope.es/
+Esperando 1.94s para www.cope.es
+  Guardada: COPE | Noticias y radio online
+Dominios: 2 | Páginas: 2 | Dominio actual: cope.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/ABCes/
+No permitido por robots.txt: https://x.com/abc_es
+No permitido por robots.txt: https://es.linkedin.com/company/diario-abc
+No permitido por robots.txt: https://instagram.com/abc_diario
+  Inspeccionando: https://www.turium.es/
+Esperando 1.84s para www.turium.es
+  Guardada: Turium, Quality Tourism - Turismo de viajes de excelencia
+Dominios: 3 | Páginas: 3 | Dominio actual: turium.es | Páginas del dominio: 1
+  Inspeccionando: https://nextspain.es/
+Esperando 1.73s para nextspain.es
+  Guardada: Next Spain - El País que queremos
+Dominios: 4 | Páginas: 4 | Dominio actual: nextspain.es | Páginas del dominio: 1
+  Inspeccionando: https://www.mujerhoy.com/
+Esperando 1.94s para www.mujerhoy.com
+  Guardada: MUJERHOY - Moda, belleza, libros, cine, viajes y tendencias
+Dominios: 5 | Páginas: 5 | Dominio actual: mujerhoy.com | Páginas del dominio: 1
+  Inspeccionando: https://apps.apple.com/es/app/diario-abc/id336860348
+Esperando 1.41s para apps.apple.com
+Error de conexión: 429 Client Error: Too Many Requests for url: https://apps.apple.com/es/app/diario-abc/id336860348
+  Inspeccionando: https://play.google.com/store/apps/details?id=com.vocento.abc
+Esperando 1.85s para play.google.com
+  Guardada: Diario ABC - Apps on Google Play
+Dominios: 6 | Páginas: 6 | Dominio actual: google.com | Páginas del dominio: 1
+  Inspeccionando: https://www.vocento.com/
+Esperando 1.93s para www.vocento.com
+  Guardada: Home - Vocento.com
+Dominios: 7 | Páginas: 7 | Dominio actual: vocento.com | Páginas del dominio: 1
+  Inspeccionando: https://loteriadelnino.laverdad.es/comprobar-loteria-nino/
+Esperando 1.83s para loteriadelnino.laverdad.es
+  Guardada: Comprobar Lotería del Niño 2027 | Comprueba tu número
+Dominios: 8 | Páginas: 8 | Dominio actual: laverdad.es | Páginas del dominio: 1
+  Inspeccionando: https://www.hoy.es/
+Esperando 1.93s para www.hoy.es
+  Guardada: HOY: Diario con noticias y última hora de Extremadura
+Dominios: 9 | Páginas: 9 | Dominio actual: hoy.es | Páginas del dominio: 1
+  Inspeccionando: https://www.elcorreo.com/
+Esperando 1.93s para www.elcorreo.com
+  Guardada: EL CORREO - Diario con las últimas noticias, fotos y vídeos de Bizkaia
+Dominios: 10 | Páginas: 10 | Dominio actual: elcorreo.com | Páginas del dominio: 1
+  Inspeccionando: https://www.larioja.com/
+Esperando 1.95s para www.larioja.com
+  Guardada: LA RIOJA - Noticias y actualidad de La Rioja, Logroño y comarcas
+Dominios: 11 | Páginas: 11 | Dominio actual: larioja.com | Páginas del dominio: 1
+  Inspeccionando: https://www.elnortedecastilla.es/
+Esperando 1.91s para www.elnortedecastilla.es
+  Guardada: El Norte de Castilla - Noticias de Castilla y León desde 1854
+Dominios: 12 | Páginas: 12 | Dominio actual: elnortedecastilla.es | Páginas del dominio: 1
+  Inspeccionando: https://www.diariovasco.com/
+Esperando 1.95s para www.diariovasco.com
+  Guardada: El Diario Vasco - Noticias de Donostia, San Sebastián y Gipuzkoa
+Dominios: 13 | Páginas: 13 | Dominio actual: diariovasco.com | Páginas del dominio: 1
+  Inspeccionando: https://www.elcomercio.es/
+Esperando 1.94s para www.elcomercio.es
+  Guardada: EL COMERCIO de Asturias - Últimas noticias y actualidad
+Dominios: 14 | Páginas: 14 | Dominio actual: elcomercio.es | Páginas del dominio: 1
+  Inspeccionando: https://www.ideal.es/
+Esperando 1.94s para www.ideal.es
+  Guardada: IDEAL | Periódico de las noticias de Granada
+Dominios: 15 | Páginas: 15 | Dominio actual: ideal.es | Páginas del dominio: 1
+  Inspeccionando: https://www.diariosur.es/
+Esperando 1.93s para www.diariosur.es
+  Guardada: SUR, diario de Málaga. Noticias de Malaga
+Dominios: 16 | Páginas: 16 | Dominio actual: diariosur.es | Páginas del dominio: 1
+  Inspeccionando: https://www.lasprovincias.es/
+Esperando 1.90s para www.lasprovincias.es
+  Guardada: Las Provincias - Diario de noticias y actualidad de Valencia
+Dominios: 17 | Páginas: 17 | Dominio actual: lasprovincias.es | Páginas del dominio: 1
+  Inspeccionando: https://www.eldiariomontanes.es/
+Esperando 1.94s para www.eldiariomontanes.es
+  Guardada: El Diario Montañés: Noticias de Cantabria y Santander
+Dominios: 18 | Páginas: 18 | Dominio actual: eldiariomontanes.es | Páginas del dominio: 1
+  Inspeccionando: https://www.lavozdigital.es/
+Esperando 1.87s para www.lavozdigital.es
+  Guardada: La Voz Digital. Diario de noticias y actualidad de Cádiz, líder de la provincia | Lavozdigital.es
+Dominios: 19 | Páginas: 19 | Dominio actual: lavozdigital.es | Páginas del dominio: 1
+  Inspeccionando: https://www.leonoticias.com/
+Esperando 1.94s para www.leonoticias.com
+  Guardada: Leonoticias: noticias de León y provincia
+Dominios: 20 | Páginas: 20 | Dominio actual: leonoticias.com | Páginas del dominio: 1
+  Inspeccionando: https://www.burgosconecta.es/
+Esperando 1.95s para www.burgosconecta.es
+  Guardada: BURGOSconecta - Todas las noticias de Burgos y su provincia
+Dominios: 21 | Páginas: 21 | Dominio actual: burgosconecta.es | Páginas del dominio: 1
+  Inspeccionando: https://www.salamancahoy.es/
+Esperando 1.91s para www.salamancahoy.es
+  Guardada: Salamancahoy - Diario con las últimas noticias, fotos y vídeos de Salamanca
+Dominios: 22 | Páginas: 22 | Dominio actual: salamancahoy.es | Páginas del dominio: 1
+  Inspeccionando: https://www.todoalicante.es/
+Esperando 1.81s para www.todoalicante.es
+  Guardada: Todo Alicante: Diario digital con todas las noticias de Alicante
+Dominios: 23 | Páginas: 23 | Dominio actual: todoalicante.es | Páginas del dominio: 1
+  Inspeccionando: https://www.huelva24.com/
+Esperando 1.85s para www.huelva24.com
+  Guardada: Huelva24 - Últimas noticias de Huelva, España y el mundo hoy
+Dominios: 24 | Páginas: 24 | Dominio actual: huelva24.com | Páginas del dominio: 1
+  Inspeccionando: https://www.revistasix.es/
+Esperando 1.85s para www.revistasix.es
+  Guardada: Revista SIX - El medio LGTBI de Vocento
+Dominios: 25 | Páginas: 25 | Dominio actual: revistasix.es | Páginas del dominio: 1
+  Inspeccionando: https://www.welife.es/
+Esperando 1.85s para www.welife.es
+  Guardada: Bienestar con ciencia para vivir más y mejor | WeLife
+Dominios: 26 | Páginas: 26 | Dominio actual: welife.es | Páginas del dominio: 1
+  Inspeccionando: https://www.autocasion.com/
+Esperando 1.94s para www.autocasion.com
+  Guardada: Coches de Ocasión, Coches de Segunda Mano y Vehículos Nuevos - Autocasion.com
+Dominios: 27 | Páginas: 27 | Dominio actual: autocasion.com | Páginas del dominio: 1
+  Inspeccionando: https://oferplan.com/
+Esperando 1.86s para oferplan.com
+  Guardada: ¿Quieres conseguir las mejores ofertas de tu ciudad? ¡Descúbrelo! | OFERPLAN
+Dominios: 28 | Páginas: 28 | Dominio actual: oferplan.com | Páginas del dominio: 1
+  Inspeccionando: https://www.womennow.es/
+Esperando 1.24s para www.womennow.es
+  Inspeccionando: https://rentingcoches.com/
+Esperando 1.75s para rentingcoches.com
+  Guardada: RentingCoches.com | Renting Particulares, Empresas y Autónomos
+Dominios: 29 | Páginas: 29 | Dominio actual: rentingcoches.com | Páginas del dominio: 1
+  Inspeccionando: https://utamed.es/
+Esperando 1.85s para utamed.es
+  Guardada: UTAMED - La Universidad Online del Siglo XXI - 100% A Distancia
+Dominios: 30 | Páginas: 30 | Dominio actual: utamed.es | Páginas del dominio: 1
+  Inspeccionando: https://www.autoscout24.es/
+Esperando 1.79s para www.autoscout24.es
+  Guardada: Coches de segunda mano - AutoScout24
+Dominios: 31 | Páginas: 31 | Dominio actual: autoscout24.es | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/cope
+No permitido por robots.txt: https://www.facebook.com/cope/
+No permitido por robots.txt: https://www.instagram.com/cope_es/?hl=es
+    Inspeccionando: https://www.youtube.com/user/cadenacope
+Esperando 1.91s para www.youtube.com
+    Inspeccionando: https://t.me/radiocope
+Esperando 1.84s para t.me
+    Guardada: Telegram: View @radiocope
+Dominios: 32 | Páginas: 32 | Dominio actual: t.me | Páginas del dominio: 1
+No permitido por robots.txt: https://whatsapp.com/channel/0029Va7mhzuFy727NNxqlL1u
+No permitido por robots.txt: https://www.facebook.com/COPE/
+No permitido por robots.txt: https://www.instagram.com/cope_es/
+No permitido por robots.txt: https://www.linkedin.com/company/cadena-cope/?originalSubdomain=es
+No permitido por robots.txt: https://fundacioncope.com/
+    Inspeccionando: https://www.cadena100.es/
+Esperando 1.88s para www.cadena100.es
+    Guardada: CADENA 100 | La mejor variedad musical
+Dominios: 33 | Páginas: 33 | Dominio actual: cadena100.es | Páginas del dominio: 1
+    Inspeccionando: https://www.rockfm.fm/
+Esperando 1.54s para www.rockfm.fm
+    Guardada: RockFM
+Dominios: 34 | Páginas: 34 | Dominio actual: rockfm.fm | Páginas del dominio: 1
+    Inspeccionando: https://www.megastar.fm/
+Esperando 1.85s para www.megastar.fm
+    Guardada: MegaStarFM | Solo temazos
+Dominios: 35 | Páginas: 35 | Dominio actual: megastar.fm | Páginas del dominio: 1
+    Inspeccionando: https://www.trecetv.es/
+Esperando 1.68s para www.trecetv.es
+No permitido por robots.txt: https://www.instagram.com/turiuminstitute/
+No permitido por robots.txt: https://www.linkedin.com/company/turium/
+    Inspeccionando: https://www.pisocompartido.com/
+Esperando 1.78s para www.pisocompartido.com
+    Guardada: Alquiler de habitaciones y pisos compartidos - pisocompartido.com
+Dominios: 36 | Páginas: 36 | Dominio actual: pisocompartido.com | Páginas del dominio: 1
+    Inspeccionando: https://www.pisos.com/
+Esperando 1.83s para www.pisos.com
+    Guardada: Casas y pisos en venta, alquila o vende tu piso - pisos.com
+Dominios: 37 | Páginas: 37 | Dominio actual: pisos.com | Páginas del dominio: 1
+    Inspeccionando: https://www.telefonica.com/es/
+Esperando 1.87s para www.telefonica.com
+    Guardada: TelefÃ³nica: compaÃ±Ã­a lÃ­der en telecomunicaciones
+Dominios: 38 | Páginas: 38 | Dominio actual: telefonica.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='proexca.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c80ce30>: Failed to resolve 'proexca.es' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://proexca.es/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.bintercanarias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082dcde9c0>: Failed to resolve 'www.bintercanarias.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.bintercanarias.com/es
+Error consultando robots.txt: HTTPSConnectionPool(host='www.canarias7.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c5e4cb0>: Failed to resolve 'www.canarias7.es' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.canarias7.es/
+No permitido por robots.txt: https://www.facebook.com/mujerhoycom/
+No permitido por robots.txt: https://x.com/mujerhoy
+No permitido por robots.txt: https://www.instagram.com/mujerhoy/
+Error consultando robots.txt: HTTPConnectionPool(host='developer.android.com', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x77082c3b7f20>: Failed to resolve 'developer.android.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: http://developer.android.com/index.html
+No permitido por robots.txt: https://www.linkedin.com/company/vocento/‎
+No permitido por robots.txt: https://twitter.com/Vocento
+No permitido por robots.txt: https://www.instagram.com/vocentoeventos
+Error consultando robots.txt: HTTPSConnectionPool(host='www.vocentoeventos.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c8a3470>: Failed to resolve 'www.vocentoeventos.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.vocentoeventos.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.elbierzonoticias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c4d7b00>: Failed to resolve 'www.elbierzonoticias.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.elbierzonoticias.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.xlsemanal.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c4d5ca0>: Failed to resolve 'www.xlsemanal.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.xlsemanal.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.kioskoymas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c5b8ad0>: Failed to resolve 'www.kioskoymas.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.kioskoymas.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.colpisa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c8a0e30>: Failed to resolve 'www.colpisa.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.colpisa.com/
+Error consultando robots.txt: HTTPConnectionPool(host='cmvocento.com', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x77082c5e5040>: Failed to resolve 'cmvocento.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: http://cmvocento.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='wemass.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c3b5e50>: Failed to resolve 'wemass.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://wemass.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.premiumleads.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c766390>: Failed to resolve 'www.premiumleads.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.premiumleads.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='agenciatango.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c80e600>: Failed to resolve 'agenciatango.es' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://agenciatango.es/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.pro.agency', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c4d60c0>: Failed to resolve 'www.pro.agency' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.pro.agency/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.rosasagency.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c3b74a0>: Failed to resolve 'www.rosasagency.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.rosasagency.com/es/
+Error consultando robots.txt: HTTPSConnectionPool(host='ybragency.es', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c5e6300>: Failed to resolve 'ybragency.es' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://ybragency.es/
+Error consultando robots.txt: HTTPSConnectionPool(host='estudiomele.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c4d7710>: Failed to resolve 'estudiomele.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://estudiomele.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.madridfusion.net', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c5e6f90>: Failed to resolve 'www.madridfusion.net' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.madridfusion.net/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.sansebastiangastronomika.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c3b7170>: Failed to resolve 'www.sansebastiangastronomika.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.sansebastiangastronomika.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.encuentrodelosmares.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c3b6cc0>: Failed to resolve 'www.encuentrodelosmares.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.encuentrodelosmares.com/es
+Error consultando robots.txt: HTTPSConnectionPool(host='www.worldcanic.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c4d7140>: Failed to resolve 'www.worldcanic.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.worldcanic.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.gastrofeminas.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c3b6a50>: Failed to resolve 'www.gastrofeminas.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.gastrofeminas.com/
+Error consultando robots.txt: HTTPConnectionPool(host='www.terraerural.com', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x77082c4d79e0>: Failed to resolve 'www.terraerural.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: http://www.terraerural.com/
+    Inspeccionando: https://discovereat.es/
+Esperando 0.63s para discovereat.es
+    Guardada: DiscoverEat Castilla-La Mancha
+Dominios: 39 | Páginas: 39 | Dominio actual: discovereat.es | Páginas del dominio: 1
+    Inspeccionando: https://www.andorrataste.com/
+Esperando 1.58s para www.andorrataste.com
+    Guardada: Andorra Taste, V Encuentro Internacional de Cocina de Alta Montaña del 16 al 20 de septiembre
+Dominios: 40 | Páginas: 40 | Dominio actual: andorrataste.com | Páginas del dominio: 1
+    Inspeccionando: https://www.grupgsr.com/
+Esperando 1.83s para www.grupgsr.com
+    Guardada: Inicio - GSR 2026
+Dominios: 41 | Páginas: 41 | Dominio actual: grupgsr.com | Páginas del dominio: 1
+    Inspeccionando: https://www.mateoandco.es/
+Esperando 0.93s para www.mateoandco.es
+    Guardada: Mateo&Co — WE COOK BRANDS — Consultora estratégica especializada en gastronomía y alimentación
+Dominios: 42 | Páginas: 42 | Dominio actual: mateoandco.es | Páginas del dominio: 1
+    Inspeccionando: https://www.maccmadrid.com/
+Esperando 1.62s para www.maccmadrid.com
+    Guardada: Madrid Culinary Campus (MACC)
+Dominios: 43 | Páginas: 43 | Dominio actual: maccmadrid.com | Páginas del dominio: 1
+    Inspeccionando: https://www.womennow.es/es/
+    Inspeccionando: https://www.sumauto.com/
+Esperando 1.62s para www.sumauto.com
+    Guardada: Sumauto
+Dominios: 44 | Páginas: 44 | Dominio actual: sumauto.com | Páginas del dominio: 1
+    Inspeccionando: https://comecografico.com/
+    Guardada: Comeco Gráfico: Rotativa e imprenta en Madrid
+Dominios: 45 | Páginas: 45 | Dominio actual: comecografico.com | Páginas del dominio: 1
+    Inspeccionando: https://canaleticovocento.i2-ethics.com/
+Esperando 1.71s para canaleticovocento.i2-ethics.com
+    Guardada: Canal Ético
+Dominios: 46 | Páginas: 46 | Dominio actual: i2-ethics.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/diariolaverdad
+No permitido por robots.txt: https://twitter.com/laverdad_es
+    Inspeccionando: https://www.infoempleo.com/
+Esperando 1.84s para www.infoempleo.com
+    Guardada: Infoempleo. Ofertas de trabajo
+Dominios: 47 | Páginas: 47 | Dominio actual: infoempleo.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='www.guapabox.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.guapabox.com/
+No permitido por robots.txt: http://www.finanzas.com/
+    Inspeccionando: https://www.codigounico.com/
+Esperando 1.63s para www.codigounico.com
+    Guardada: Código Único | Estilo, relojes, motor y más | CodigoUnico.com
+Dominios: 48 | Páginas: 48 | Dominio actual: codigounico.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.nylonspain.es/
+No permitido por robots.txt: https://www.pidecita.com/
+No permitido por robots.txt: https://www.topcomparativas.com/
+    Inspeccionando: https://www.hoyextremaduraesfuturo.es/
+    Guardada: Inicio - Extremadura es futuro
+Dominios: 49 | Páginas: 49 | Dominio actual: hoyextremaduraesfuturo.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/hoyextremadura
+No permitido por robots.txt: https://twitter.com/hoyextremadura
+No permitido por robots.txt: https://es.linkedin.com/in/diariohoy
+No permitido por robots.txt: https://www.instagram.com/hoy_extremadura/
+    Inspeccionando: https://maestralia.com/?utm_source=terrazas&utm_medium=content&utm_campaign=banner_proyecto&autopen=false&utm_id=hoy.es
+Esperando 1.73s para maestralia.com
+    Guardada: Cursos Certificados | Másters | Oposiciones | FP ✔️ Maestralia®
+Dominios: 50 | Páginas: 50 | Dominio actual: maestralia.com | Páginas del dominio: 1
+    Inspeccionando: https://contratar.online/?utm_source=terrazas&utm_medium=content&utm_campaign=banner_proyecto&autopen=false&utm_id=hoy.es
+Esperando 1.65s para contratar.online
+    Guardada: Contratar Online - Comparador de precios y ofertas
+Dominios: 51 | Páginas: 51 | Dominio actual: contratar.online | Páginas del dominio: 1
+    Inspeccionando: https://www.cuentabancaria.net/?utm_source=terrazas&utm_medium=content&utm_campaign=banner_proyecto&autopen=false&utm_id=hoy.es
+Esperando 1.38s para www.cuentabancaria.net
+    Guardada: Comparador Cuentas Bancarias | Â¿QuÃ© cuenta elegir en 2026?
+Dominios: 52 | Páginas: 52 | Dominio actual: cuentabancaria.net | Páginas del dominio: 1
+    Inspeccionando: https://www.tiktok.com/@hoyextremadura
+Esperando 1.83s para www.tiktok.com
+    Guardada: TikTok - Make Your Day
+Dominios: 53 | Páginas: 53 | Dominio actual: tiktok.com | Páginas del dominio: 1
+    Inspeccionando: https://apps.apple.com/es/app/hoy/id323862816
+    Guardada: ‎App HOY+ - App Store
+Dominios: 54 | Páginas: 54 | Dominio actual: apple.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/ElCorreo/
+No permitido por robots.txt: https://twitter.com/elcorreo_com
+No permitido por robots.txt: https://es.linkedin.com/company/el-correo
+No permitido por robots.txt: https://www.instagram.com/elcorreo_com
+    Inspeccionando: https://ulyssesproject.org/
+Esperando 1.64s para ulyssesproject.org
+    Inspeccionando: https://www.youtube.com/watch?v=urxJGe89pWo
+    Guardada: BBK Familiak I Emozioak - YouTube
+Dominios: 55 | Páginas: 55 | Dominio actual: youtube.com | Páginas del dominio: 1
+    Inspeccionando: https://www.salon-sie.com/foro-profesional.htm
+Esperando 1.64s para www.salon-sie.com
+    Guardada: SIE 2026: 20ª Edición Salón Inmobiliario de Viviendas y Decoración de Euskadi
+Dominios: 56 | Páginas: 56 | Dominio actual: salon-sie.com | Páginas del dominio: 1
+    Inspeccionando: https://www.elcorreoclasificados.com/
+Esperando 1.69s para www.elcorreoclasificados.com
+    Guardada: Clasificados El Correo: Anuncios por palabras en Bizkaia y Alava.
+Dominios: 57 | Páginas: 57 | Dominio actual: elcorreoclasificados.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.tvr.es/
+No permitido por robots.txt: https://www.facebook.com/DiarioLaRioja
+No permitido por robots.txt: https://x.com/lariojacom
+No permitido por robots.txt: https://www.linkedin.com/company/larioja
+No permitido por robots.txt: https://www.instagram.com/lariojacom/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.futuroenespanol.es', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x77082c790a40>, 'Connection to www.futuroenespanol.es timed out. (connect timeout=10)'))
+No permitido por robots.txt: https://www.futuroenespanol.es/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.lomejordelvinoderioja.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.lomejordelvinoderioja.com/catas/
+No permitido por robots.txt: https://twitter.com/lariojacom
+No permitido por robots.txt: https://www.facebook.com/lariojacom
+    Inspeccionando: https://www.whatsapp.com/channel/0029VaBtE2e3AzNSYuqHKx36
+Esperando 1.82s para www.whatsapp.com
+    Guardada: El Norte de Castilla - WhatsApp channel
+Dominios: 58 | Páginas: 58 | Dominio actual: whatsapp.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/nortecastilla
+No permitido por robots.txt: https://twitter.com/nortecastilla
+No permitido por robots.txt: https://es.linkedin.com/company/el-norte-de-castilla
+No permitido por robots.txt: https://www.instagram.com/elnortedecastilla/
+No permitido por robots.txt: https://www.facebook.com/diariovascocom
+No permitido por robots.txt: https://twitter.com/diariovasco
+No permitido por robots.txt: https://es.linkedin.com/company/el-diario-vasco
+No permitido por robots.txt: https://www.instagram.com/diariovasco
+No permitido por robots.txt: https://www.facebook.com/elcomercio
+No permitido por robots.txt: https://twitter.com/elcomerciodigit
+No permitido por robots.txt: https://www.linkedin.com/company/diarioelcomercioasturias
+No permitido por robots.txt: https://www.instagram.com/elcomerciodigit/
+No permitido por robots.txt: https://www.jgpa.es/
+No permitido por robots.txt: https://www.jgpa.es/calendario-de-actividades
+No permitido por robots.txt: https://www.jgpa.es/publicaciones-oficiales
+    Inspeccionando: https://bsky.app/profile/elcomerciodigit.bsky.social
+Esperando 1.27s para bsky.app
+    Guardada: @elcomerciodigit.bsky.social on Bluesky
+Dominios: 59 | Páginas: 59 | Dominio actual: bsky.app | Páginas del dominio: 1
+No permitido por robots.txt: http://www.blogasturias.com/
+No permitido por robots.txt: https://www.facebook.com/www.ideal.es
+No permitido por robots.txt: https://twitter.com/ideal_granada
+No permitido por robots.txt: https://es.linkedin.com/company/diario-ideal-grupo-vocento-
+No permitido por robots.txt: https://www.instagram.com/ideal_diario/
+    Inspeccionando: https://bellezaideal.es/se-te-cae-mas-el-pelo-en-otono/
+Esperando 1.56s para bellezaideal.es
+    Guardada: ¿Se te cae más el pelo en otoño? Esto es lo que puedes hacer para cuidarlo - Belleza IDEAL
+Dominios: 60 | Páginas: 60 | Dominio actual: bellezaideal.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.alhambraventure.com/
+    Inspeccionando: https://www.estiloydecoracion.es/
+Esperando 1.69s para www.estiloydecoracion.es
+    Guardada: Estilo y Decoración - Últimas tendencias en hogar, jardín y terraza
+Dominios: 61 | Páginas: 61 | Dominio actual: estiloydecoracion.es | Páginas del dominio: 1
+    Inspeccionando: https://www.cmacomunicacion.com/
+Esperando 1.79s para www.cmacomunicacion.com
+No permitido por robots.txt: https://www.noticiasde.info/
+    Inspeccionando: https://saludideal.es/
+Esperando 1.75s para saludideal.es
+    Guardada: Tu guía de bienestar - Salud IDEAL
+Dominios: 62 | Páginas: 62 | Dominio actual: saludideal.es | Páginas del dominio: 1
+    Inspeccionando: https://www.surinenglish.com/
+Esperando 1.88s para www.surinenglish.com
+    Guardada: SUR in English - Spanish news in English
+Dominios: 63 | Páginas: 63 | Dominio actual: surinenglish.com | Páginas del dominio: 1
+    Inspeccionando: https://localdigitalkit.com/
+Esperando 1.71s para localdigitalkit.com
+    Guardada: Local Digital Kit impulsa tu negocio en internet - LDK
+Dominios: 64 | Páginas: 64 | Dominio actual: localdigitalkit.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/diariosur
+No permitido por robots.txt: https://twitter.com/DiarioSUR
+No permitido por robots.txt: https://es.linkedin.com/company/diariosur
+No permitido por robots.txt: https://www.instagram.com/diariosur/
+No permitido por robots.txt: https://www.kioskoymas.com/Publicacion/portada/lasprovincias/
+No permitido por robots.txt: https://ecomov.es/
+No permitido por robots.txt: https://www.facebook.com/lasprovincias.es
+No permitido por robots.txt: https://twitter.com/lasprovincias
+No permitido por robots.txt: https://es.linkedin.com/company/las-provincias
+No permitido por robots.txt: https://www.instagram.com/lasprovincias
+No permitido por robots.txt: http://www.15kvalencia.com/
+No permitido por robots.txt: https://www.facebook.com/eldiariomontanes.es
+No permitido por robots.txt: https://twitter.com/dmontanes
+No permitido por robots.txt: https://es.linkedin.com/company/eldiariomontanes
+No permitido por robots.txt: https://www.instagram.com/dmontanes/
+    Inspeccionando: http://www.guiasanitariadecantabria.com/
+Esperando 1.77s para www.guiasanitariadecantabria.com
+    Guardada: Guía Sanitaria de Cantabria | Médicos | Clínicas | Hospitales | Farmacias | Laboratorios | Ópticas | eldiariomontanes.es
+Dominios: 65 | Páginas: 65 | Dominio actual: guiasanitariadecantabria.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/lavozdecadiz/
+No permitido por robots.txt: https://twitter.com/lavozdecadiz
+No permitido por robots.txt: https://www.linkedin.com/company/abc-sevilla-s-l-/
+No permitido por robots.txt: https://www.instagram.com/lavozdecadiz/
+    Inspeccionando: https://www.unoauto.com/
+Esperando 1.79s para www.unoauto.com
+    Guardada: Ofertas de coches nuevos con descuento de concesionarios | Unoauto
+Dominios: 66 | Páginas: 66 | Dominio actual: unoauto.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/
+No permitido por robots.txt: https://www.elbierzonoticias.com/ponferrada/
+No permitido por robots.txt: https://www.facebook.com/leonoticias
+No permitido por robots.txt: https://x.com/leonoticias_
+No permitido por robots.txt: https://www.instagram.com/leonoticias_
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/cinco-anos-calzo-patines-hoy-campeon-mundo-20261110081823-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/sabor-otono-bierzo-jornadas-micologicas-biocastanea-lideran-20261110081834-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/fallece-hombre-anos-tras-atropellado-camion-villafranca-20261109094919-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/berciano-jose-luis-rodriguez-garcia-premio-periodismo-20261109143600-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/comienzan-trabajos-localizar-dos-fosas-comunes-alto-20261109130457-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/ponferrada/tesis-doctoral-muestra-viabilidad-cultivar-pistacho-alternativa-20261109174120-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/ponferrada/bailar-frente-espejo-hacerlo-competicion-mundial-ejemplo-20261109114244-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/ponferrada/confirman-absolucion-vecino-ponferrada-acusado-agredir-disputa-20261106080704-nt.html
+No permitido por robots.txt: https://www.elbierzonoticias.com/bierzo/vino-castanas-viejas-costumbres-viaje-magostos-antano-20261104080747-nt.html
+No permitido por robots.txt: https://www.facebook.com/burgosconecta
+No permitido por robots.txt: https://x.com/burgosconecta
+No permitido por robots.txt: https://www.instagram.com/burgosconecta
+No permitido por robots.txt: https://www.facebook.com/salamancahoy
+No permitido por robots.txt: https://x.com/Salamanca__hoy
+No permitido por robots.txt: https://www.instagram.com/salamancahoy_/
+No permitido por robots.txt: https://www.facebook.com/TODOAlicante.es
+No permitido por robots.txt: https://x.com/todo_alicante
+No permitido por robots.txt: https://es.linkedin.com/company/todoalicante-es
+No permitido por robots.txt: https://www.instagram.com/todoalicante.es/?hl=es
+    Inspeccionando: https://premiosgurmehuelva.es/
+Esperando 1.51s para premiosgurmehuelva.es
+    Guardada: Portada - Premios GURMÉ Huelva
+Dominios: 67 | Páginas: 67 | Dominio actual: premiosgurmehuelva.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/huelva24
+No permitido por robots.txt: https://x.com/huelva24
+No permitido por robots.txt: https://www.linkedin.com/company/huelva24-com
+No permitido por robots.txt: https://www.instagram.com/huelva24com
+    Inspeccionando: https://www.relevo.com/
+Esperando 1.79s para www.relevo.com
+    Guardada: RELEVO | Diario deportivo online: noticias y análisis
+Dominios: 68 | Páginas: 68 | Dominio actual: relevo.com | Páginas del dominio: 1
+No permitido por robots.txt: https://x.com/SIXrevista
+No permitido por robots.txt: https://www.instagram.com/sixrevista
+No permitido por robots.txt: https://www.facebook.com/welifefestival
+No permitido por robots.txt: https://www.instagram.com/welife/
+No permitido por robots.txt: https://x.com/WelifeVocento
+No permitido por robots.txt: https://www.facebook.com/welifefestival/
+No permitido por robots.txt: https://twitter.com/WelifeVocento
+No permitido por robots.txt: http://ec.europa.eu/consumers/odr
+No permitido por robots.txt: https://www.facebook.com/autocasion
+No permitido por robots.txt: https://twitter.com/Autocasion
+No permitido por robots.txt: https://www.instagram.com/autocasion/?hl=es
+No permitido por robots.txt: https://es.linkedin.com/company/autocasion-grupo-vocento-
+    Inspeccionando: https://oferplan.lavozdegalicia.es/
+Esperando 1.87s para oferplan.lavozdegalicia.es
+    Guardada: Ofertas en A Coruña, Lugo, Ourense, Pontevedra, Santiago, Vigo y Galicia: cupones con descuentos de hasta un 70% | Oferplan La Voz de Galicia
+Dominios: 69 | Páginas: 69 | Dominio actual: lavozdegalicia.es | Páginas del dominio: 1
+    Inspeccionando: https://oferplan.lagacetadesalamanca.es/
+Esperando 1.89s para oferplan.lagacetadesalamanca.es
+    Guardada: Ofertas en Salamanca: cupones con descuentos de hasta un 70% | Oferplan La Gaceta de Salamanca
+Dominios: 70 | Páginas: 70 | Dominio actual: lagacetadesalamanca.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/OfertasRentingCoches/
+No permitido por robots.txt: https://www.instagram.com/rentingcoches/
+No permitido por robots.txt: https://twitter.com/CochesRenting/
+No permitido por robots.txt: https://es.linkedin.com/company/renting-coches
+    Inspeccionando: https://utamed.com/en
+Esperando 1.75s para utamed.com
+    Guardada: UTAMED - The Online University of the 21st Century - Distance learning
+Dominios: 71 | Páginas: 71 | Dominio actual: utamed.com | Páginas del dominio: 1
+    Inspeccionando: https://youtu.be/X1Z6jo4iXHc
+Esperando 1.88s para youtu.be
+No permitido por robots.txt: https://www.facebook.com/UniversidadUTAMED/
+No permitido por robots.txt: https://www.instagram.com/utamed_universidad/
+No permitido por robots.txt: https://www.linkedin.com/company/utamed/?viewAsMember=true
+No permitido por robots.txt: https://x.com/utamed_uni
+      Inspeccionando: https://telegram.org/
+Esperando 1.83s para telegram.org
+      Guardada: Telegram Messenger
+Dominios: 72 | Páginas: 72 | Dominio actual: telegram.org | Páginas del dominio: 1
+No permitido por robots.txt: https://www.instagram.com/p/DfUE_FzAgTf/
+No permitido por robots.txt: https://www.instagram.com/p/DSanVorjDE0/
+No permitido por robots.txt: https://twitter.com/CADENA100
+No permitido por robots.txt: https://www.facebook.com/CADENA100
+No permitido por robots.txt: https://www.instagram.com/cadena100
+No permitido por robots.txt: https://x.com/RockFM_ES
+No permitido por robots.txt: https://www.facebook.com/RockFM
+No permitido por robots.txt: https://www.instagram.com/rockfm/
+No permitido por robots.txt: https://twitter.com/MegaStarFM
+No permitido por robots.txt: https://www.facebook.com/MegaStarFM
+No permitido por robots.txt: https://www.instagram.com/megastarfm
+      Inspeccionando: https://www.nuevosvecinos.com/
+Esperando 1.61s para www.nuevosvecinos.com
+      Guardada: Foros de vecinos de tu comunidad y barrio - NuevosVecinos.com
+Dominios: 73 | Páginas: 73 | Dominio actual: nuevosvecinos.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/pisocompartido
+No permitido por robots.txt: https://twitter.com/piso_compartido
+      Inspeccionando: https://www.habitatsoft.com/
+Esperando 1.69s para www.habitatsoft.com
+      Guardada: Software inmobiliario online - HabitatSoft
+Dominios: 74 | Páginas: 74 | Dominio actual: habitatsoft.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.instagram.com/pisoscom
+No permitido por robots.txt: https://www.facebook.com/pisoscom
+No permitido por robots.txt: https://twitter.com/pisoscom
+      Inspeccionando: https://www.telefonica.es/es/
+Esperando 1.91s para www.telefonica.es
+      Guardada: TelefÃ³nica: compaÃ±Ã­a lÃ­der en telecomunicaciones
+Dominios: 75 | Páginas: 75 | Dominio actual: telefonica.es | Páginas del dominio: 1
+      Inspeccionando: https://www.telefonica.de/
+Esperando 1.65s para www.telefonica.de
+      Guardada: Telefónica Deutschland: Startseite
+Dominios: 76 | Páginas: 76 | Dominio actual: telefonica.de | Páginas del dominio: 1
+      Inspeccionando: https://www.o2.co.uk/
+Esperando 1.44s para www.o2.co.uk
+      Guardada: O2 - Essential For Living
+Dominios: 77 | Páginas: 77 | Dominio actual: o2.co.uk | Páginas del dominio: 1
+No permitido por robots.txt: https://www.telefonica.com.br/
+No permitido por robots.txt: https://www.vivo.com.br/
+No permitido por robots.txt: https://www.linkedin.com/company/telef%C3%B3nica
+No permitido por robots.txt: https://www.instagram.com/telefonica/
+No permitido por robots.txt: https://www.facebook.com/telefonica
+      Inspeccionando: https://www.castillalamancha.es/
+Esperando 1.84s para www.castillalamancha.es
+      Guardada: Homepage | Gobierno de Castilla-La Mancha
+Dominios: 78 | Páginas: 78 | Dominio actual: castillalamancha.es | Páginas del dominio: 1
+No permitido por robots.txt: https://eturiaclm.es/
+      Inspeccionando: https://siguenza.es/
+Esperando 1.80s para siguenza.es
+      Guardada: Ayuntamiento - Ayuntamiento de Sigüenza
+Dominios: 79 | Páginas: 79 | Dominio actual: siguenza.es | Páginas del dominio: 1
+      Inspeccionando: https://www.hyundai.com/es/es.html
+Esperando 1.75s para www.hyundai.com
+No permitido por robots.txt: https://www.instagram.com/discover__eat
+No permitido por robots.txt: https://x.com/discover__eat
+No permitido por robots.txt: https://www.facebook.com/discover.eat.congress
+      Inspeccionando: https://visitandorra.com/ca/
+Esperando 1.81s para visitandorra.com
+      Guardada: Turisme a Andorra: què veure i fer | Visit Andorra
+Dominios: 80 | Páginas: 80 | Dominio actual: visitandorra.com | Páginas del dominio: 1
+      Inspeccionando: https://www.e-e.ad/
+Esperando 1.56s para www.e-e.ad
+      Guardada: Comú Escaldes-Engordany
+Dominios: 81 | Páginas: 81 | Dominio actual: e-e.ad | Páginas del dominio: 1
+      Inspeccionando: https://www.andbank.es/
+Esperando 1.72s para www.andbank.es
+      Guardada: Andbank España
+Dominios: 82 | Páginas: 82 | Dominio actual: andbank.es | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='www.estrelladamm.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.estrelladamm.com/
+      Inspeccionando: https://www.adelca.ad/web-2-0-directory/business-category/equipament-hoteleria-al-engros/
+      Guardada: Equipament Hoteleria al engros – ADELCA
+Dominios: 83 | Páginas: 83 | Dominio actual: adelca.ad | Páginas del dominio: 1
+      Inspeccionando: https://www.andorratelecom.ad/
+Esperando 1.67s para www.andorratelecom.ad
+      Guardada: Andorra Telecom | Particulars: Ofertes per a mòbil, TV, Internet i més!
+Dominios: 84 | Páginas: 84 | Dominio actual: andorratelecom.ad | Páginas del dominio: 1
+      Inspeccionando: https://interollinac.com/es
+Esperando 1.67s para interollinac.com
+      Guardada: Entendemos la distribución como un trabajo de artesanía, ya que buscamos la proximidad con los clientes ofreciendo calidad en el servicio y en el producto. | Inter Ollinac
+Dominios: 85 | Páginas: 85 | Dominio actual: interollinac.com | Páginas del dominio: 1
+No permitido por robots.txt: https://stpetroni.com/
+      Inspeccionando: https://lenouveauchef.com/es-es
+Esperando 1.60s para lenouveauchef.com
+      Guardada: Le Nouveau Chef - ES
+Dominios: 86 | Páginas: 86 | Dominio actual: lenouveauchef.com | Páginas del dominio: 1
+      Inspeccionando: https://www.pyrenees.ad/
+Esperando 1.78s para www.pyrenees.ad
+      Guardada: Grans Magatzems Pyrénées Andorra
+Dominios: 87 | Páginas: 87 | Dominio actual: pyrenees.ad | Páginas del dominio: 1
+      Inspeccionando: https://www.hotelplazaandorra.com/ca/
+Esperando 1.70s para www.hotelplazaandorra.com
+      Guardada: Grand Plaza Hotel & Wellness Andorra | Hotels Plaza - Web oficial
+Dominios: 88 | Páginas: 88 | Dominio actual: hotelplazaandorra.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.instagram.com/andorrataste/
+No permitido por robots.txt: https://twitter.com/andorrataste
+No permitido por robots.txt: https://www.facebook.com/andorrataste
+      Inspeccionando: https://www.7canibales.com/
+Esperando 1.43s para www.7canibales.com
+      Guardada: Revista digital gastronómica - 7 Caníbales
+Dominios: 89 | Páginas: 89 | Dominio actual: 7canibales.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/grupgsr
+No permitido por robots.txt: https://www.instagram.com/grupgsr/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.torres.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.torres.es/
+      Inspeccionando: https://www.valenciaculinaryfestival.es/
+Esperando 1.46s para www.valenciaculinaryfestival.es
+      Guardada: Valencia Culinary Festival | Festival de Alta Gastronomía de Valencia
+Dominios: 90 | Páginas: 90 | Dominio actual: valenciaculinaryfestival.es | Páginas del dominio: 1
+      Inspeccionando: https://www.lamundana.cat/
+Esperando 1.70s para www.lamundana.cat
+      Guardada: LA MUNDANA DE SANTS – Vermutería Gastronómica
+Dominios: 91 | Páginas: 91 | Dominio actual: lamundana.cat | Páginas del dominio: 1
+      Inspeccionando: https://www.alimentaria.com/
+Esperando 1.75s para www.alimentaria.com
+      Guardada: Alimentaria | A unique Food, Drinks and Gastronomy Experience
+Dominios: 92 | Páginas: 92 | Dominio actual: alimentaria.com | Páginas del dominio: 1
+      Inspeccionando: https://balfego.com/
+Esperando 1.26s para balfego.com
+      Guardada: El auténtico atún rojo - El auténtico atún rojo - Balfegó
+Dominios: 93 | Páginas: 93 | Dominio actual: balfego.com | Páginas del dominio: 1
+      Inspeccionando: https://www.sanpellegrino.com/es/
+Esperando 1.64s para www.sanpellegrino.com
+Error de conexión: 403 Client Error: Forbidden for url: https://www.sanpellegrino.com/es/
+      Inspeccionando: https://www.makro.es/
+Esperando 1.75s para www.makro.es
+      Guardada: Makro: distribución a hostelería. Compra online o en tienda
+Dominios: 94 | Páginas: 94 | Dominio actual: makro.es | Páginas del dominio: 1
+      Inspeccionando: https://www.damm.com/es/home
+Esperando 1.65s para www.damm.com
+      Guardada: Descubre Todas Nuestras Cervezas | Damm
+Dominios: 95 | Páginas: 95 | Dominio actual: damm.com | Páginas del dominio: 1
+      Inspeccionando: https://delacrem.cat/
+Esperando 0.71s para delacrem.cat
+      Guardada: Home - delaCrem
+Dominios: 96 | Páginas: 96 | Dominio actual: delacrem.cat | Páginas del dominio: 1
+No permitido por robots.txt: https://www.elperiodico.com/es/
+      Inspeccionando: https://www.caixabank.es/
+Esperando 1.83s para www.caixabank.es
+No permitido por robots.txt: https://www.montbar.com/
+      Inspeccionando: https://gouthier.es/
+      Guardada: Gouthier | Oyster & Gastro Bar en Barcelona
+Dominios: 97 | Páginas: 97 | Dominio actual: gouthier.es | Páginas del dominio: 1
+      Inspeccionando: https://arturosanchez.com/
+Esperando 1.75s para arturosanchez.com
+      Guardada: Jamón Ibérico de Bellota 100% | Arturo Sánchez
+Dominios: 98 | Páginas: 98 | Dominio actual: arturosanchez.com | Páginas del dominio: 1
+      Inspeccionando: https://macarfi.com/es
+Esperando 1.63s para macarfi.com
+      Guardada: Guía de restaurantes | Macarfi
+Dominios: 99 | Páginas: 99 | Dominio actual: macarfi.com | Páginas del dominio: 1
+      Inspeccionando: https://www.dospebrots.com/
+Esperando 0.81s para www.dospebrots.com
+      Guardada: 2 pebrots
+Dominios: 100 | Páginas: 100 | Dominio actual: dospebrots.com | Páginas del dominio: 1
+      Inspeccionando: https://www.mandarinoriental.com/es-es/barcelona/passeig-de-gracia
+Esperando 1.57s para www.mandarinoriental.com
+      Guardada: Hotel de lujo de 5 estrellas | Mandarin Oriental, Barcelona
+Dominios: 101 | Páginas: 101 | Dominio actual: mandarinoriental.com | Páginas del dominio: 1
+      Inspeccionando: https://elbullifoundation.com/elbulli1846/
+Esperando 1.76s para elbullifoundation.com
+      Guardada: elBulli1846 - El Museo del restaurante que lo cambió todo
+Dominios: 102 | Páginas: 102 | Dominio actual: elbullifoundation.com | Páginas del dominio: 1
+      Inspeccionando: https://www.disfrutarbarcelona.com/
+Esperando 1.75s para www.disfrutarbarcelona.com
+      Guardada: DISFRUTAR
+Dominios: 103 | Páginas: 103 | Dominio actual: disfrutarbarcelona.com | Páginas del dominio: 1
+      Inspeccionando: https://act.gencat.cat/
+Esperando 1.85s para act.gencat.cat
+      Guardada: Inici
+Dominios: 104 | Páginas: 104 | Dominio actual: gencat.cat | Páginas del dominio: 1
+      Inspeccionando: https://ajuntament.barcelona.cat/mercats/
+Esperando 1.79s para ajuntament.barcelona.cat
+      Guardada: Mercats de Barcelona | Mercats de Barcelona
+Dominios: 105 | Páginas: 105 | Dominio actual: barcelona.cat | Páginas del dominio: 1
+No permitido por robots.txt: https://www.theworlds50best.com/
+      Inspeccionando: https://cactlanzarote.com/
+Esperando 1.76s para cactlanzarote.com
+No permitido por robots.txt: https://www.linkedin.com/in/luis-marti-lopez-amor-849181b/
+No permitido por robots.txt: https://twitter.com/luismarti66
+No permitido por robots.txt: https://www.linkedin.com/in/lola-montes-a7b12717/
+No permitido por robots.txt: https://www.instagram.com/lolamontesares/
+No permitido por robots.txt: https://twitter.com/Lola_Montes
+No permitido por robots.txt: https://es.linkedin.com/in/marta-modrego-a1792616
+No permitido por robots.txt: https://www.linkedin.com/in/celia-g%C3%B3mez-alonso-95286aa4/
+No permitido por robots.txt: https://www.instagram.com/claire_vp/
+No permitido por robots.txt: https://twitter.com/claire_vp?lang=es
+No permitido por robots.txt: https://www.instagram.com/lursm/
+No permitido por robots.txt: https://twitter.com/l_sevillam
+No permitido por robots.txt: https://ar.linkedin.com/in/vanessakroop
+No permitido por robots.txt: https://www.instagram.com/vanekroop
+No permitido por robots.txt: https://www.instagram.com/evamediero/
+No permitido por robots.txt: https://twitter.com/evaargenta
+No permitido por robots.txt: https://twitter.com/@mateoandco_es
+No permitido por robots.txt: https://www.instagram.com/mateoandco/
+      Inspeccionando: https://www.comillas.edu/Documentos/Aviso_Legal.pdf
+Esperando 1.67s para www.comillas.edu
+      Inspeccionando: https://www.comillas.edu/comillas-icade-jornada-de-puertas-abiertas-14-11-26/
+Esperando 1.80s para www.comillas.edu
+      Guardada: Comillas ICADE. Jornada de Puertas Abiertas (14-11-26)
+Dominios: 106 | Páginas: 106 | Dominio actual: comillas.edu | Páginas del dominio: 1
+      Inspeccionando: https://www.mugaritz.com/
+Esperando 0.21s para www.mugaritz.com
+      Guardada: Mugaritz - Mugaritz
+Dominios: 107 | Páginas: 107 | Dominio actual: mugaritz.com | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/maccmadrid
+No permitido por robots.txt: https://www.instagram.com/maccmadrid/
+No permitido por robots.txt: https://www.facebook.com/MadridCulinaryCampus
+No permitido por robots.txt: https://www.linkedin.com/company/madridculinarycampus
+Error consultando robots.txt: HTTPSConnectionPool(host='ms-vocento.srv.vocento.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x77082c48a330>: Failed to resolve 'ms-vocento.srv.vocento.in' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://ms-vocento.srv.vocento.in/comecografico/aviso-legal/
+No permitido por robots.txt: https://ms-vocento.srv.vocento.in/comecografico/politica-de-privacidad/
+      Inspeccionando: https://www.avanzaentucarrera.com/?utm_source=Infoempleo&utm_medium=enlace_superior
+Esperando 1.70s para www.avanzaentucarrera.com
+      Guardada: Avanzaentucarrera.com - Cursos y centros de formación
+Dominios: 108 | Páginas: 108 | Dominio actual: avanzaentucarrera.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/Infoempleo
+No permitido por robots.txt: https://es.linkedin.com/company/infoempleo-com
+No permitido por robots.txt: https://x.com/Infoempleo
+No permitido por robots.txt: https://pinterest.com/infoempleo/
+No permitido por robots.txt: https://instagram.com/infoempleo/
+No permitido por robots.txt: https://pubads.g.doubleclick.net/gampad/clk?id=5560773023&iu=/4900/Vocento.CodigoUnico/portada
+No permitido por robots.txt: https://www.xlsemanal.com/personajes/20201220/magnus-carlsen-campeon-mundo-ajedrez-gambito-de-dama-serie-netflix.html
+      Inspeccionando: https://www.womennow.es/es/noticia/audrey-hepburn-more-than-an-icon-documental/
+No permitido por robots.txt: https://www.instagram.com/extremaduraesfuturohoy/
+No permitido por robots.txt: https://www.instagram.com/p/DfhSdbHPYOW/
+No permitido por robots.txt: https://www.instagram.com/p/DfXYP-nDmVf/
+No permitido por robots.txt: https://www.instagram.com/reel/DfSM7UzOuFP/
+No permitido por robots.txt: https://www.instagram.com/reel/DfC7xRcugMm/
+No permitido por robots.txt: https://www.instagram.com/p/DezI4X7DjHL/
+No permitido por robots.txt: https://www.instagram.com/reel/DeuDF6auumt/
+No permitido por robots.txt: https://www.instagram.com/p/DehMsRMjiHD/
+No permitido por robots.txt: https://www.instagram.com/reel/DecC2d6uuU2/
+No permitido por robots.txt: https://www.instagram.com/p/DeO0NqUjhLV/
+No permitido por robots.txt: https://www.instagram.com/p/DeMHDpug-en/
+No permitido por robots.txt: https://www.instagram.com/reel/DeKAUFRuNnz/
+No permitido por robots.txt: https://www.instagram.com/p/DdrMAz9AKNp/
+No permitido por robots.txt: https://www.instagram.com/reel/Ddl8WLngoCm/
+No permitido por robots.txt: https://www.instagram.com/reel/DdbQubzuKQC/
+No permitido por robots.txt: https://www.instagram.com/p/DdWpXSZADMX/
+No permitido por robots.txt: https://www.instagram.com/p/DdT7VtKgArn/
+No permitido por robots.txt: https://www.instagram.com/p/DdBK-VMDkxl/
+No permitido por robots.txt: https://www.instagram.com/p/DclPU8UjkEj/
+No permitido por robots.txt: https://www.instagram.com/p/DcJW4FygImG/
+No permitido por robots.txt: https://www.instagram.com/p/DbFfT5MDuIm/
+Error consultando robots.txt: HTTPSConnectionPool(host='www.uexfundacion.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.uexfundacion.es/
+      Inspeccionando: https://consejosocial.unex.es/
+Esperando 1.44s para consejosocial.unex.es
+      Guardada: Consejo Social
+Dominios: 109 | Páginas: 109 | Dominio actual: unex.es | Páginas del dominio: 1
+      Inspeccionando: https://www.fundacionmapfre.org/
+Esperando 1.69s para www.fundacionmapfre.org
+      Guardada: Compromiso social | Fundación Mapfre
+Dominios: 110 | Páginas: 110 | Dominio actual: fundacionmapfre.org | Páginas del dominio: 1
+No permitido por robots.txt: https://www.linkedin.com/company/maestralia/
+No permitido por robots.txt: https://www.facebook.com/MaestraliaFormacion
+No permitido por robots.txt: https://twitter.com/maestraliate
+No permitido por robots.txt: https://www.facebook.com/contratar.online
+No permitido por robots.txt: https://twitter.com/contrataronline
+No permitido por robots.txt: https://www.linkedin.com/company/contratar-online/
+    Inspeccionando: https://ulyssesproject.org/home-eus
+    Guardada: Home | Ulysses Project
+Dominios: 111 | Páginas: 111 | Dominio actual: ulyssesproject.org | Páginas del dominio: 1
+      Inspeccionando: https://altunayuria.com/
+Esperando 1.80s para altunayuria.com
+      Guardada: Inicio - Altuna y Uria
+Dominios: 112 | Páginas: 112 | Dominio actual: altunayuria.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='ww2.coavn.org', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://ww2.coavn.org/es
+      Inspeccionando: https://www.codenor.net/
+Esperando 1.73s para www.codenor.net
+      Guardada: Codenor - Rehabilitación de fachadas y tejados en Bizkaia
+Dominios: 113 | Páginas: 113 | Dominio actual: codenor.net | Páginas del dominio: 1
+      Inspeccionando: https://krata.com/
+Esperando 1.42s para krata.com
+      Guardada: Krata, sociedad de tasación | Tasación oficial de inmuebles. Estamos en Madrid, Barcelona, Valencia, Sevilla y Bilbao
+Dominios: 114 | Páginas: 114 | Dominio actual: krata.com | Páginas del dominio: 1
+      Inspeccionando: https://www.raizers.com/es
+Esperando 1.73s para www.raizers.com
+      Guardada: Raizers: deuda privada inmobiliaria, seguros de vida y ahorro
+Dominios: 115 | Páginas: 115 | Dominio actual: raizers.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='www.servicaleuskadi.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://www.servicaleuskadi.com/
+      Inspeccionando: https://viudadesainz.com/
+Esperando 1.53s para viudadesainz.com
+      Guardada: Creando valor con compromiso con las personas y responsabilidad.
+Dominios: 116 | Páginas: 116 | Dominio actual: viudadesainz.com | Páginas del dominio: 1
+      Inspeccionando: https://www.zennio.com/es/
+Esperando 1.69s para www.zennio.com
+      Guardada: Zennio - Domótica KNX para hoteles y edificios inteligentes
+Dominios: 117 | Páginas: 117 | Dominio actual: zennio.com | Páginas del dominio: 1
+      Inspeccionando: https://whatsappbusiness.com/
+Esperando 1.12s para whatsappbusiness.com
+      Guardada: WhatsApp for Business | Do more with conversations
+Dominios: 118 | Páginas: 118 | Dominio actual: whatsappbusiness.com | Páginas del dominio: 1
+No permitido por robots.txt: https://x.com/whatsapp
+No permitido por robots.txt: https://www.instagram.com/whatsapp/?hl=en
+No permitido por robots.txt: https://www.facebook.com/profile.php?id=100064758844406
+No permitido por robots.txt: https://www.threads.com/@whatsapp
+      Inspeccionando: https://www.metacareers.com/jobs?divisions[0]=WhatsApp
+Esperando 1.64s para www.metacareers.com
+No permitido por robots.txt: https://www.facebook.com/brand/resources/whatsapp/whatsapp-brand
+      Inspeccionando: https://bsky.social/
+Esperando 1.38s para bsky.social
+      Inspeccionando: https://atproto.com/
+Esperando 1.65s para atproto.com
+      Guardada: AT Protocol
+Dominios: 119 | Páginas: 119 | Dominio actual: atproto.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/sharer/sharer.php?u=https://bellezaideal.es/se-te-cae-mas-el-pelo-en-otono/
+No permitido por robots.txt: https://twitter.com/intent/tweet?url=https://bellezaideal.es/se-te-cae-mas-el-pelo-en-otono/&text=%C2%BFSe+te+cae+m%C3%A1s+el+pelo+en+oto%C3%B1o%3F+Esto+es+lo+que+puedes+hacer+para+cuidarlo
+No permitido por robots.txt: https://www.linkedin.com/shareArticle?url=https://bellezaideal.es/se-te-cae-mas-el-pelo-en-otono/&title=%C2%BFSe+te+cae+m%C3%A1s+el+pelo+en+oto%C3%B1o%3F+Esto+es+lo+que+puedes+hacer+para+cuidarlo
+Error consultando robots.txt: HTTPSConnectionPool(host='cmacomunicacion.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://cmacomunicacion.es/
+No permitido por robots.txt: https://www.facebook.com/surenglish/
+No permitido por robots.txt: https://twitter.com/SUR_English
+No permitido por robots.txt: https://www.facebook.com/Local-Digital-Kit-355155871648130/
+No permitido por robots.txt: https://www.linkedin.com/company/local-digital-kit
+No permitido por robots.txt: https://twitter.com/Localdigitalkit
+Error consultando robots.txt: HTTPConnectionPool(host='www.cantabriaenlamesa.com', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x77082c480bf0>: Failed to resolve 'www.cantabriaenlamesa.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: http://www.cantabriaenlamesa.com/
+Error consultando robots.txt: HTTPConnectionPool(host='www.premioswebcantabria.com', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x77082c26e0c0>, 'Connection to www.premioswebcantabria.com timed out. (connect timeout=10)'))
+No permitido por robots.txt: http://www.premioswebcantabria.com/
+      Inspeccionando: http://www.cantabria102municipios.com/
+Esperando 1.77s para www.cantabria102municipios.com
+Error de conexión: 404 Client Error: Not Found for url: http://www.cantabria102municipios.com/
+No permitido por robots.txt: http://www.futboldecantabria.com/
+      Inspeccionando: http://www.deportebasecantabria.es/
+Esperando 1.74s para www.deportebasecantabria.es
+Error de conexión: 404 Client Error: Not Found for url: http://www.deportebasecantabria.es/
+Error consultando robots.txt: HTTPConnectionPool(host='www.ojoclic.com', port=80): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x77082c4d7650>: Failed to resolve 'www.ojoclic.com' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: http://www.ojoclic.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='cruzcampo.es', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://cruzcampo.es/
+No permitido por robots.txt: https://www.diphuelva.es/
+      Inspeccionando: https://www.barea.com/
+Esperando 1.76s para www.barea.com
+Error consultando robots.txt: HTTPSConnectionPool(host='vinafiel.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://vinafiel.com/
+No permitido por robots.txt: https://www.959iberico.com/
+      Inspeccionando: https://www.cocacolaep.com/es/
+Esperando 1.71s para www.cocacolaep.com
+      Guardada: HOME | Coca-Cola Europacific Partners
+Dominios: 120 | Páginas: 120 | Dominio actual: cocacolaep.com | Páginas del dominio: 1
+No permitido por robots.txt: https://x.com/relevo
+No permitido por robots.txt: https://www.instagram.com/relevo_deportes/
+      Inspeccionando: https://www.hyundai.com/es/es
+      Guardada: Hyundai España | SUV, Híbridos y Eléctricos | Página Oficial
+Dominios: 121 | Páginas: 121 | Dominio actual: hyundai.com | Páginas del dominio: 1
+      Inspeccionando: https://www.caixabank.es/index_es.html
+      Guardada: CaixaBank - Particulares, Empresas
+| CaixaBank
+Dominios: 122 | Páginas: 122 | Dominio actual: caixabank.es | Páginas del dominio: 1
+      Inspeccionando: https://cactlanzarote.com/en
+      Guardada: Lanzarote Art, Culture and Tourism Centers
+Dominios: 123 | Páginas: 123 | Dominio actual: cactlanzarote.com | Páginas del dominio: 1
+      Inspeccionando: https://cinea.ec.europa.eu/news-events/news/eu-mission-restore-our-ocean-and-waters-19-projects-receive-technical-assistance-under-horizon-2024-11-29_en
+Esperando 1.65s para cinea.ec.europa.eu
+      Guardada: EU Mission ‘Restore our Ocean and Waters’: 19 projects to receive technical assistance under Horizon Europe - European Climate, Infrastructure and Environment Executive Agency
+Dominios: 124 | Páginas: 124 | Dominio actual: europa.eu | Páginas del dominio: 1
+      Inspeccionando: https://www.euskaltel.com/eu
+Esperando 1.55s para www.euskaltel.com
+      Guardada: Euskaltel: Zuntza, mugikorra, telebista eta askoz gehiago | WEBGUNE OFIZIALA®️
+Dominios: 125 | Páginas: 125 | Dominio actual: euskaltel.com | Páginas del dominio: 1
+No permitido por robots.txt: https://gipuzkoabasket.com/eu/gipuzkoa-basket-fundazioa/
+      Inspeccionando: https://www.navegavela.com/
+Esperando 0.09s para www.navegavela.com
+      Guardada: Navegavela – Escuela Náutica y Alquiler de veleros
+Dominios: 126 | Páginas: 126 | Dominio actual: navegavela.com | Páginas del dominio: 1
+      Inspeccionando: https://maritimebluegrowth.com/es/inicio/
+Esperando 1.29s para maritimebluegrowth.com
+      Inspeccionando: https://www.ihobe.eus/eu/home
+Esperando 1.53s para www.ihobe.eus
+      Guardada: Ihobe
+Dominios: 127 | Páginas: 127 | Dominio actual: ihobe.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.lasalbajesurfeskola.com/eu/
+Esperando 0.93s para www.lasalbajesurfeskola.com
+      Guardada: La Salbaje Surf Eskola, surf eskola Sopelan eta Getxon, Bizkaian
+Dominios: 128 | Páginas: 128 | Dominio actual: lasalbajesurfeskola.com | Páginas del dominio: 1
+      Inspeccionando: https://www.surfeskolasopelana.com/
+Esperando 1.72s para www.surfeskolasopelana.com
+      Guardada: Surf Eskola Sopelana | Escuela de surf en Sopelana, Bizkaia
+Dominios: 129 | Páginas: 129 | Dominio actual: surfeskolasopelana.com | Páginas del dominio: 1
+      Inspeccionando: https://www.moanasurfhostel.com/
+      Guardada: Inicio | Moana Surf Hostel
+Dominios: 130 | Páginas: 130 | Dominio actual: moanasurfhostel.com | Páginas del dominio: 1
+      Inspeccionando: https://www.bilbaoport.eus/servicios/directorio-de-empresas/
+Esperando 1.49s para www.bilbaoport.eus
+      Guardada: Directorio de Empresas - Bilbaoport
+Dominios: 131 | Páginas: 131 | Dominio actual: bilbaoport.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.ehu.eus/eu/home
+Esperando 1.81s para www.ehu.eus
+      Guardada: Hasiera - EHU
+Dominios: 132 | Páginas: 132 | Dominio actual: ehu.eus | Páginas del dominio: 1
+      Inspeccionando: https://unetxea.org/
+Esperando 0.89s para unetxea.org
+      Guardada: Home - UN ETXEA
+Dominios: 133 | Páginas: 133 | Dominio actual: unetxea.org | Páginas del dominio: 1
+      Inspeccionando: https://bbg.es/
+      Guardada: Inicio - Bahía de Bizkaia Gas
+Dominios: 134 | Páginas: 134 | Dominio actual: bbg.es | Páginas del dominio: 1
+      Inspeccionando: https://www.gondrabarandiaran.org/
+Esperando 1.44s para www.gondrabarandiaran.org
+      Guardada: Home - Fundación Gondra Barandiarán
+Dominios: 135 | Páginas: 135 | Dominio actual: gondrabarandiaran.org | Páginas del dominio: 1
+No permitido por robots.txt: https://itsasmuseum.eus/
+      Inspeccionando: https://aquariumss.com/
+Esperando 1.75s para aquariumss.com
+      Guardada: Aquarium de San Sebastián Donostia
+Dominios: 136 | Páginas: 136 | Dominio actual: aquariumss.com | Páginas del dominio: 1
+      Inspeccionando: https://www.fundacionvital.eus/
+Esperando 0.10s para www.fundacionvital.eus
+      Guardada: Fundación Vital Fundazioa
+Dominios: 137 | Páginas: 137 | Dominio actual: fundacionvital.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.azti.es/
+Esperando 1.77s para www.azti.es
+      Guardada: AZTI: Centro de investigación marina y alimentaria
+Dominios: 138 | Páginas: 138 | Dominio actual: azti.es | Páginas del dominio: 1
+      Inspeccionando: https://fundacionelecnor.com/es/
+Esperando 1.68s para fundacionelecnor.com
+      Guardada: Fundación Elecnor
+Dominios: 139 | Páginas: 139 | Dominio actual: fundacionelecnor.com | Páginas del dominio: 1
+      Inspeccionando: https://www.bbk.eus/es/
+Esperando 1.14s para www.bbk.eus
+      Guardada: Banku fundazioa - BBK Banku-fundazioa
+Dominios: 140 | Páginas: 140 | Dominio actual: bbk.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.gipuzkoa.eus/es/
+Esperando 1.59s para www.gipuzkoa.eus
+      Guardada: DiputaciÃ³n Foral de Gipuzkoa - gipuzkoa
+Dominios: 141 | Páginas: 141 | Dominio actual: gipuzkoa.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.bizkaia.eus/es/inicio
+Esperando 1.73s para www.bizkaia.eus
+      Guardada: Inicio - Bizkaia.eus
+Dominios: 142 | Páginas: 142 | Dominio actual: bizkaia.eus | Páginas del dominio: 1
+      Inspeccionando: https://www.euskadi.eus/gobierno-vasco/inicio/
+Esperando 1.73s para www.euskadi.eus
+      Guardada: Gobierno Vasco - Euskadi.eus
+Dominios: 143 | Páginas: 143 | Dominio actual: euskadi.eus | Páginas del dominio: 1
+No permitido por robots.txt: https://www.instagram.com/ulysses.project/
+No permitido por robots.txt: https://www.linkedin.com/company/ulysses-data-for-science/
+      Inspeccionando: https://www.metacareers.com/jobsearch/?divisions%5B0%5D=WhatsApp
+      Guardada: Meta Careers
+Dominios: 144 | Páginas: 144 | Dominio actual: metacareers.com | Páginas del dominio: 1
+      Inspeccionando: https://bsky.social/about
+      Guardada: Bluesky
+Dominios: 145 | Páginas: 145 | Dominio actual: bsky.social | Páginas del dominio: 1
+      Inspeccionando: https://www.barea.com/principal
+      Guardada: 
+Dominios: 146 | Páginas: 146 | Dominio actual: barea.com | Páginas del dominio: 1
+      Inspeccionando: https://maritimebluegrowth.com/
+      Guardada: Maritime Blue Growth – Encuentro profesional entre as principales empresas, instituciones y organismos del sector marítimo internacional.
+Dominios: 147 | Páginas: 147 | Dominio actual: maritimebluegrowth.com | Páginas del dominio: 1
+  Inspeccionando: https://www.abc.es/espana/cataluna/encuestas-elecciones-cataluna-resultados-alianca-catalana-psc-20261110050000-nt.html
+  Guardada: Encuestas elecciones Cataluña: resultados de Aliança Catalana, PSC, Junts, PP y Vox y ganador según los sondeos
+Dominios: 147 | Páginas: 148 | Dominio actual: abc.es | Páginas del dominio: 2
+  Inspeccionando: https://www.cope.es/actualidad/economia/noticias/rodriguez-jefe-politica-cope-sanchez-claro-eje-discurso-muestra-ultimo-video-preelectoral-agita-amenaza-retrocesos-conquistas-sociales-calentar-huelga-general-20261110_3471927.html
+  Guardada: Rodríguez, jefe Política de COPE: "Sánchez tiene claro el eje de su discurso como muestra el último vídeo preelectoral que agita la amenaza de los retrocesos en conquistas sociales para calentar una huelga general"
+Dominios: 147 | Páginas: 149 | Dominio actual: cope.es | Páginas del dominio: 2
+No permitido por robots.txt: https://www.facebook.com/sharer/sharer.php?u=https://www.cope.es/actualidad/economia/noticias/rodriguez-jefe-politica-cope-sanchez-claro-eje-discurso-muestra-ultimo-video-preelectoral-agita-amenaza-retrocesos-conquistas-sociales-calentar-huelga-general-20261110_3471927.html
+No permitido por robots.txt: https://twitter.com/intent/tweet?text=Rodr%C3%ADguez%2C+jefe+Pol%C3%ADtica+de+COPE%3A+%22S%C3%A1nchez+tiene+claro+el+eje+de+su+discurso+como+muestra+el+%C3%BAltimo+v%C3%ADdeo+preelectoral+que+agita+la+amenaza+de+los+retrocesos+en+conquistas+sociales+para+calentar+una+huelga+general%22&url=https://www.cope.es/actualidad/economia/noticias/rodriguez-jefe-politica-cope-sanchez-claro-eje-discurso-muestra-ultimo-video-preelectoral-agita-amenaza-retrocesos-conquistas-sociales-calentar-huelga-general-20261110_3471927.html
+    Inspeccionando: https://wa.me/?text=https://www.cope.es/actualidad/economia/noticias/rodriguez-jefe-politica-cope-sanchez-claro-eje-discurso-muestra-ultimo-video-preelectoral-agita-amenaza-retrocesos-conquistas-sociales-calentar-huelga-general-20261110_3471927.html
+Esperando 1.79s para wa.me
+  Inspeccionando: https://www.mujerhoy.com/placeres/cultura/carlos-lopez-otin-libro-eternidad-dia-mas-sammy-basso-envejecimiento-20261109070000-nt.html
+  Guardada: El científico Carlos López-Otín publica La eternidad y un día más: «La emoción es el mejor elixir de longevidad» | Mujerhoy
+Dominios: 147 | Páginas: 150 | Dominio actual: mujerhoy.com | Páginas del dominio: 2
+  Inspeccionando: https://www.vocento.com/politica-privacidad
+  Guardada: Política de Privacidad - Vocento.com
+Dominios: 147 | Páginas: 151 | Dominio actual: vocento.com | Páginas del dominio: 2
+No permitido por robots.txt: http://www.aepd.es/
+No permitido por robots.txt: https://contentpass.net/%20/t%20_blank
+    Inspeccionando: https://www.contentpass.net/privacy%20/t%20_blank
+Esperando 1.51s para www.contentpass.net
+    Inspeccionando: https://www.contentpass.net/login/%20/t%20_blank
+Esperando 1.93s para www.contentpass.net
+    Inspeccionando: https://www.contentpass.net/register/
+Esperando 1.91s para www.contentpass.net
+No permitido por robots.txt: https://www.linkedin.com/company/vocento
+    Inspeccionando: https://www.contentpass.net/de/privacy%20/t%20_blank
+Esperando 1.90s para www.contentpass.net
+Error de conexión: 404 Client Error: Not Found for url: https://www.contentpass.net/de/privacy%20/t%20_blank
+    Inspeccionando: https://api.contentpass.net/auth/login?route=login&propertyId=d986f5de-f1af-423e-bbb9-f962a5961a08&continue=https%3A%2F%2F+%2Ft+_blank
+Esperando 1.54s para api.contentpass.net
+    Inspeccionando: https://api.contentpass.net/auth/login?route=register&propertyId=d986f5de-f1af-423e-bbb9-f962a5961a08
+Esperando 1.91s para api.contentpass.net
+    Inspeccionando: https://my.contentpass.net/auth/oidc/auth?client_id=d986f5de-f1af-423e-bbb9-f962a5961a08&prompt=consent&redirect_uri=https%3A%2F%2Fapi.contentpass.net%2Fauth%2Flogin%2Fcb%3FpropertyId%3Dd986f5de-f1af-423e-bbb9-f962a5961a08&response_type=code&scope=openid+offline_access+contentpass&cp_authstate=%7B%22continue%22%3A%22https%3A%2F%2F+%2Ft+_blank%22%2C%22planId%22%3A%2248e64987-3032-4a34-be5c-4b1b84429968%22%2C%22propertyId%22%3A%22d986f5de-f1af-423e-bbb9-f962a5961a08%22%2C%22route%22%3A%22login%22%2C%22activationCode%22%3Afalse%7D&cp_plan=48e64987-3032-4a34-be5c-4b1b84429968&cp_property=d986f5de-f1af-423e-bbb9-f962a5961a08&cp_route=login
+Esperando 1.79s para my.contentpass.net
+    Inspeccionando: https://my.contentpass.net/auth/oidc/auth?client_id=d986f5de-f1af-423e-bbb9-f962a5961a08&prompt=consent&redirect_uri=https%3A%2F%2Fapi.contentpass.net%2Fauth%2Flogin%2Fcb%3FpropertyId%3Dd986f5de-f1af-423e-bbb9-f962a5961a08&response_type=code&scope=openid+offline_access+contentpass&cp_authstate=%7B%22planId%22%3A%2248e64987-3032-4a34-be5c-4b1b84429968%22%2C%22propertyId%22%3A%22d986f5de-f1af-423e-bbb9-f962a5961a08%22%2C%22route%22%3A%22register%22%2C%22activationCode%22%3Afalse%7D&cp_plan=48e64987-3032-4a34-be5c-4b1b84429968&cp_property=d986f5de-f1af-423e-bbb9-f962a5961a08&cp_route=register
+Esperando 1.93s para my.contentpass.net
+    Inspeccionando: https://my.contentpass.net/auth/oidc/interaction/LLXkExyny-LfS0s4A35TC
+Esperando 1.93s para my.contentpass.net
+    Inspeccionando: https://my.contentpass.net/auth/oidc/interaction/hHgN-RjtVKSfFOUazGZ4v
+Esperando 1.89s para my.contentpass.net
+    Inspeccionando: https://my.contentpass.net/auth/oidc/interaction/LLXkExyny-LfS0s4A35TC/login
+Esperando 1.93s para my.contentpass.net
+    Guardada: Protect your privacy with Contentpass
+Dominios: 148 | Páginas: 152 | Dominio actual: contentpass.net | Páginas del dominio: 1
+  Inspeccionando: https://www.laverdad.es/
+Esperando 1.88s para www.laverdad.es
+  Guardada: La Verdad - Noticias, actualidad y últimas noticias de Murcia
+Dominios: 148 | Páginas: 153 | Dominio actual: laverdad.es | Páginas del dominio: 2
+No permitido por robots.txt: https://www.linkedin.com/company/la-verdad
+No permitido por robots.txt: https://www.instagram.com/diario.laverdad
+    Inspeccionando: https://empresas.enae.es/login
+Esperando 1.71s para empresas.enae.es
+    Guardada: Quién es Quién · Directorio Empresarial
+Dominios: 149 | Páginas: 154 | Dominio actual: enae.es | Páginas del dominio: 1
+    Inspeccionando: https://www.miperiodicodigital.com/
+Esperando 1.65s para www.miperiodicodigital.com
+    Inspeccionando: https://www.miperiodicodigital.com/2026/
+Esperando 1.93s para www.miperiodicodigital.com
+    Guardada: Mi periódico digital 2026
+Dominios: 150 | Páginas: 155 | Dominio actual: miperiodicodigital.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.google.com/preferences/source?q=cope.es
+    Inspeccionando: https://www.turium.es/newsletter-turium/
+    Guardada: Newsletter - Turium
+Dominios: 150 | Páginas: 156 | Dominio actual: turium.es | Páginas del dominio: 2
+    Inspeccionando: https://www.welife.es/cuerpo/electrolitos-hidratacion-quinton/
+    Guardada: El agua no siempre es suficiente: la importancia de los electrolitos
+Dominios: 150 | Páginas: 157 | Dominio actual: welife.es | Páginas del dominio: 2
+No permitido por robots.txt: https://www.facebook.com/sharer/sharer.php?u=https://www.welife.es/cuerpo/electrolitos-hidratacion-quinton/&title=Cero postureo y más hidratación: el motivo por el que el agua no siempre es suficiente
+      Inspeccionando: https://www.who.int/publications/i/item/9241593989/
+Esperando 1.57s para www.who.int
+      Guardada: Nutrients in drinking-water
+Dominios: 151 | Páginas: 158 | Dominio actual: who.int | Páginas del dominio: 1
+      Inspeccionando: https://es.quintonmedical.com/
+Esperando 1.71s para es.quintonmedical.com
+      Guardada: Tu tienda de agua de mar | Quinton Medical
+Dominios: 152 | Páginas: 159 | Dominio actual: quintonmedical.com | Páginas del dominio: 1
+    Inspeccionando: https://nextspain.es/directo
+    Inspeccionando: https://nextspain.es/2022/09/20/nextspain-sevilla-2022-criterios-cientificos-para-descarbonizar-a-los-clientes-de-un-banco/ 
+Esperando 1.76s para nextspain.es
+    Inspeccionando: https://nextspain.es/2023/03/03/el-proyecto-con-el-que-espana-va-a-lograr-que-tus-paquetes-lleguen-a-tu-casa-por-dron/ 
+Esperando 1.81s para nextspain.es
+    Inspeccionando: https://nextspain.es/2022/09/23/nextspain-sevilla-2022-estos-son-los-tres-pilares-sobre-los-que-debe-asentarse-nuevo-modelo-de-negocio-empresarial/
+Esperando 1.62s para nextspain.es
+    Guardada: Nextspain Sevilla 2022 – Estos son los tres pilares sobre los que debe asentarse el nuevo modelo de negocio empresarial - Next Spain
+Dominios: 152 | Páginas: 160 | Dominio actual: nextspain.es | Páginas del dominio: 2
+      Inspeccionando: https://www.eoi.es/es
+Esperando 1.79s para www.eoi.es
+      Guardada: Escuela de Negocios – EOI Escuela de Organización Industrial
+Dominios: 153 | Páginas: 161 | Dominio actual: eoi.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.facebook.com/sharer/sharer.php?u=https://www.nextspain.eshttps://nextspain.es/2022/09/23/nextspain-sevilla-2022-estos-son-los-tres-pilares-sobre-los-que-debe-asentarse-nuevo-modelo-de-negocio-empresarial/
+No permitido por robots.txt: https://twitter.com/intent/tweet?text=https://www.nextspain.eshttps://nextspain.es/2022/09/23/nextspain-sevilla-2022-estos-son-los-tres-pilares-sobre-los-que-debe-asentarse-nuevo-modelo-de-negocio-empresarial/
+No permitido por robots.txt: https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261110T083000Z%2F20261110T103000Z&details=Las%20ciudades%20afrontan%20grandes%20retos%20en%20sostenibilidad%2C%20movilidad%20y%20digitalizaci%C3%B3n.%20La%20innovaci%C3%B3n%20y%20la%20tecnolog%C3%ADa%20est%C3%A1n%20transformando%20la%20gesti%C3%B3n%20urbana%20para%20construir%20ciudades%20m%C3%A1s%20inteligentes%2C%20sostenibles%20y%20conectadas%2C%20mejorando%20la%20calidad%20de%20vida%20de%20sus%20ciudadanos.&location=CENTRO%20DE%20INICIATIVAS%20EMPRESARIALES%20-%20C.%20la%20Tesilla%2C%206%2C%2039012%20Santander%2C%20Cantabria&text=NEXTSPAIN%20%7C%20INNOVACI%C3%93N%20URBANA
+No permitido por robots.txt: https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261202T093000Z%2F20261202T113000Z&details=La%20inteligencia%20artificial%20est%C3%A1%20transformando%20el%20turismo%20y%20abre%20nuevas%20oportunidades%20para%20Canarias%2C%20impulsando%20destinos%20m%C3%A1s%20conectados%2C%20sostenibles%20y%20competitivos.&location=Canarias7%2C%20%20Calle%20Prof.%20Lozano%2C%207%2C%2035008%20Las%20Palmas%20de%20Gran%20Canaria%2C%20Las%20Palmas%2C%20Spain&text=NEXTSPAIN%20%7C%20TURISMO%20INTELIGENTE
+    Inspeccionando: https://play.google.com/store/games
+    Guardada: Android Apps on Google Play
+Dominios: 153 | Páginas: 162 | Dominio actual: google.com | Páginas del dominio: 2
+    Inspeccionando: https://secure.hoy.es/suscripcion
+Esperando 1.78s para secure.hoy.es
+    Guardada: Suscripciones
+Dominios: 153 | Páginas: 163 | Dominio actual: hoy.es | Páginas del dominio: 2
+    Inspeccionando: https://www.autocasion.com/coches-segunda-mano/badajoz
+    Guardada: 2.598
+             Coches de segunda mano en Badajoz | Autocasion
+Dominios: 153 | Páginas: 164 | Dominio actual: autocasion.com | Páginas del dominio: 2
+    Inspeccionando: https://www.pisos.com/viviendas/badajoz/
+    Guardada: Pisos en Badajoz, casas, áticos y chalets
+Dominios: 153 | Páginas: 165 | Dominio actual: pisos.com | Páginas del dominio: 2
+No permitido por robots.txt: http://www.infoempleo.com/trabajo/en_badajoz/
+    Inspeccionando: https://www.revistasix.es/actualidad/ataque-transfobo-buenos-aires-grupo-jovenes-agrede-20261104183529-nt.html
+    Guardada: Ataque tránsfobo en Buenos Aires: un grupo de jóvenes agrede a mujeres trans con palos y piedras | Revista SIX - El medio LGTBI de Vocento
+Dominios: 153 | Páginas: 166 | Dominio actual: revistasix.es | Páginas del dominio: 2
+    Inspeccionando: https://rentingcoches.com/?utm_source=terrazas&utm_medium=content&utm_campaign=banner_proyecto&autopen=true&utm_id=hoy.es
+    Guardada: RentingCoches.com | Renting Particulares, Empresas y Autónomos
+Dominios: 153 | Páginas: 167 | Dominio actual: rentingcoches.com | Páginas del dominio: 2
+    Inspeccionando: https://maestralia.com/formacion-profesional-fp?utm_source=terrazas&utm_medium=content&utm_campaign=promo_fp&autopen=false&utm_id=hoy.es
+    Guardada: Formación profesional FP a Distancia, Online III➤Maestralia
+Dominios: 153 | Páginas: 168 | Dominio actual: maestralia.com | Páginas del dominio: 2
+      Inspeccionando: https://www.boe.es/eli/es/lo/2001/12/21/6/con
+Esperando 1.79s para www.boe.es
+      Guardada: BOE-A-2001-24515 Ley Orgánica 6/2001, de 21 de diciembre, de Universidades.
+Dominios: 154 | Páginas: 169 | Dominio actual: boe.es | Páginas del dominio: 1
+No permitido por robots.txt: https://www.asterasesoria.es/
+    Inspeccionando: https://contratar.online/telefonia/fibra-optica/?utm_source=terrazas&utm_medium=content&utm_campaign=fibra_600&autopen=false&utm_id=hoy.es
+    Guardada: Contratar ofertas de Fibra Ãptica Online | Contratar Online
+Dominios: 154 | Páginas: 170 | Dominio actual: contratar.online | Páginas del dominio: 2
+    Inspeccionando: https://www.cuentabancaria.net/cuentas-sin-comisiones.php?utm_source=terrazas&utm_medium=content&utm_campaign=cuenta_sin_comision&autopen=false&utm_id=hoy.es
+    Guardada: Mejores Cuentas Sin Comisiones Online | Â¡Top 2026!
+Dominios: 154 | Páginas: 171 | Dominio actual: cuentabancaria.net | Páginas del dominio: 2
+    Inspeccionando: https://www.elcorreo.com/alava/
+    Guardada: EL CORREO - Diario con las últimas noticias, fotos y vídeos de Álava - Araba
+Dominios: 154 | Páginas: 172 | Dominio actual: elcorreo.com | Páginas del dominio: 2
+No permitido por robots.txt: https://www.facebook.com/elcorreodealava/
+Error consultando robots.txt: HTTPSConnectionPool(host='arabaventure.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://arabaventure.com/
+    Inspeccionando: https://www.infoempleo.com/trabajo/en_alava/
+    Guardada: Ofertas de trabajo en Álava | Infoempleo
+Dominios: 154 | Páginas: 173 | Dominio actual: infoempleo.com | Páginas del dominio: 2
+    Inspeccionando: https://www.salon-sie.com/
+    Guardada: SIE 2026: 20ª Edición Salón Inmobiliario de Viviendas y Decoración de Euskadi
+Dominios: 154 | Páginas: 174 | Dominio actual: salon-sie.com | Páginas del dominio: 2
+      Inspeccionando: https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/hipotecas_vivienda
+Esperando 1.59s para portal.kutxabank.es
+No permitido por robots.txt: https://www.bilbao.eus/cs/Satellite?c=Page&cid=3000005415&pagename=Bilbaonet/Page/BIO_home
+      Inspeccionando: https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/productos/hipotecas-vivienda
+Esperando 1.53s para portal.kutxabank.es
+      Guardada: Préstamos Hipotecarios || Kutxabank
+Dominios: 155 | Páginas: 175 | Dominio actual: kutxabank.es | Páginas del dominio: 1
+    Inspeccionando: https://www.tiktok.com/@elcorreo_com
+    Guardada: TikTok - Make Your Day
+Dominios: 155 | Páginas: 176 | Dominio actual: tiktok.com | Páginas del dominio: 2
+    Inspeccionando: https://www.youtube.com/channel/UCltiNzw7kwGZWZa0476j4jA
+    Inspeccionando: https://apps.apple.com/es/app/el-correo/id323858893
+    Guardada: ‎App El Correo - App Store
+Dominios: 155 | Páginas: 177 | Dominio actual: apple.com | Páginas del dominio: 2
+    Inspeccionando: https://secure.larioja.com/suscripcion/
+Esperando 1.77s para secure.larioja.com
+    Inspeccionando: https://secure.larioja.com/identidad/inicio
+Esperando 1.88s para secure.larioja.com
+    Guardada: Inicio
+Dominios: 155 | Páginas: 178 | Dominio actual: larioja.com | Páginas del dominio: 2
+    Inspeccionando: https://www.autoscout24.es/informacion/asesor/especial/guia-de-compra-coches-todoterrenos-anos-90/
+    Guardada: Los 10 todoterrenos de los 90 y qué mirar antes de comprar uno - AutoScout24
+Dominios: 155 | Páginas: 179 | Dominio actual: autoscout24.es | Páginas del dominio: 2
+    Inspeccionando: https://secure.elnortedecastilla.es/suscripcion
+Esperando 1.79s para secure.elnortedecastilla.es
+^CExploración finalizada
+Traceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/021-fusionamos.py", line 425, in <module>
+    inspecciona()                                          # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/021-fusionamos.py", line 376, in inspecciona
+    descripcionia = generar_descripcion_ia(     # Genera el resumen con Ollama
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/021-fusionamos.py", line 277, in generar_descripcion_ia
+    respuesta = requests.post(                        # Envía el contenido al modelo local
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connection.py", line 461, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteli
+gencia Artificial/007-Mi propio Google$ 

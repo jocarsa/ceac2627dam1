@@ -1,0 +1,333 @@
+Datetime: 2026-11-10T08:27:06.778Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 014-evitar\ subdominios.py
+
+Result:
+Páginas existentes: 102
+Dominios existentes: 43
+Inspeccionando: https://www.ceac.es/
+Guardada: CEAC | Cursos, FP y Oposiciones | Presencial y A distancia
+Dominios: 44 | Páginas: 103 | Dominio actual: ceac.es | Páginas del dominio: 1
+  Inspeccionando: https://micampus.ceac.com/
+  Inspeccionando: https://campus.ceacfp.com/
+No permitido por robots.txt: https://www.linkedin.com/company/ceac
+  Inspeccionando: https://www.tiktok.com/@ceacoficial
+  Guardada: TikTok - Make Your Day
+Dominios: 45 | Páginas: 104 | Dominio actual: tiktok.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.threads.net/@ceac_fp
+  Inspeccionando: https://northius.integrityline.com/
+  Guardada: EQS Integrity Line
+Dominios: 46 | Páginas: 105 | Dominio actual: integrityline.com | Páginas del dominio: 1
+  Inspeccionando: https://micampus.ceac.com/login
+  Guardada: CEAC Cursos
+Dominios: 47 | Páginas: 106 | Dominio actual: ceac.com | Páginas del dominio: 1
+  Inspeccionando: https://campus.ceacfp.es/
+  Inspeccionando: https://campus.ceacfp.es/login/index.php
+  Guardada: Entrar al sitio | CEAC FP Oficial
+Dominios: 48 | Páginas: 107 | Dominio actual: ceacfp.es | Páginas del dominio: 1
+    Inspeccionando: https://wa.me/34617592100?text=Hola%2C+quiero+m%C3%A1s+informaci%C3%B3n.
+  Inspeccionando: https://www.ceac.es/sobre-ceac
+  Guardada: ¿Quiénes somos? Descubre en qué puede ayudarte CEAC
+Dominios: 48 | Páginas: 108 | Dominio actual: ceac.es | Páginas del dominio: 2
+No permitido por robots.txt: https://www.instagram.com/cursosceac/
+No permitido por robots.txt: https://es-es.facebook.com/CEAC/
+No permitido por robots.txt: https://www.instagram.com/ceac_fp/
+No permitido por robots.txt: https://www.facebook.com/CEACFP/
+  Inspeccionando: https://www.tiktok.com/@ceac_fp
+  Guardada: TikTok - Make Your Day
+Dominios: 48 | Páginas: 109 | Dominio actual: tiktok.com | Páginas del dominio: 2
+    Inspeccionando: https://micampus.ceac.com/recuperar-contrasena
+    Guardada: Recuperar contraseña · CEAC Cursos
+Dominios: 48 | Páginas: 110 | Dominio actual: ceac.com | Páginas del dominio: 2
+    Inspeccionando: https://campus.ceacfp.es/login/index.php?lang=ca
+    Guardada: Inicia sessió en aquest lloc | CEAC FP Oficial
+Dominios: 48 | Páginas: 111 | Dominio actual: ceacfp.es | Páginas del dominio: 2
+No permitido por robots.txt: https://api.whatsapp.com/send/?phone=34617592100&text=Hola%2C+quiero+m%C3%A1s+informaci%C3%B3n.&type=phone_number&app_absent=0
+  Inspeccionando: https://www.ceac.es/metodologia
+  Guardada: Aprende con una metodología flexible y práctica | CEAC
+Dominios: 48 | Páginas: 112 | Dominio actual: ceac.es | Páginas del dominio: 3
+    Inspeccionando: https://northius.com/plataforma/escuelas-y-proyectos/
+    Guardada: Escuelas y proyectos educativos | Northius
+Dominios: 49 | Páginas: 113 | Dominio actual: northius.com | Páginas del dominio: 1
+      Inspeccionando: https://oposicionesflou.com/
+      Guardada: Flou | Tu academia para preparar oposiciones y vivir mejor
+Dominios: 50 | Páginas: 114 | Dominio actual: oposicionesflou.com | Páginas del dominio: 1
+      Inspeccionando: https://nubika.es/
+      Guardada: Nubika: Tu escuela de formación veterinaria
+Dominios: 51 | Páginas: 115 | Dominio actual: nubika.es | Páginas del dominio: 1
+      Inspeccionando: https://35mm.es/
+      Guardada: Escuela de formación audiovisual | Treintaycinco mm
+Dominios: 52 | Páginas: 116 | Dominio actual: 35mm.es | Páginas del dominio: 1
+      Inspeccionando: https://www.tokioschool.com/
+      Guardada: Tokio School – Centro de formación en nuevas tecnologías
+Dominios: 53 | Páginas: 117 | Dominio actual: tokioschool.com | Páginas del dominio: 1
+      Inspeccionando: https://mintforpeople.com/
+      Guardada: Tu centro de formación industrial 4.0 | MINT
+Dominios: 54 | Páginas: 118 | Dominio actual: mintforpeople.com | Páginas del dominio: 1
+      Inspeccionando: https://cemp.es/
+      Guardada: CEMP: Centro Europeo de Másteres y Posgrados | ¡Fórmate hoy!
+Dominios: 55 | Páginas: 119 | Dominio actual: cemp.es | Páginas del dominio: 1
+      Inspeccionando: https://unisport.es/
+      Guardada: Unisport - La Primera Escuela de Negocios del Sector Deportivo
+Dominios: 56 | Páginas: 120 | Dominio actual: unisport.es | Páginas del dominio: 1
+      Inspeccionando: https://www.campustraining.es/
+      Guardada: Campus Training: centro de formaciÃ³n para el empleo
+Dominios: 57 | Páginas: 121 | Dominio actual: campustraining.es | Páginas del dominio: 1
+      Inspeccionando: https://www.deustosalud.com/
+      Guardada: Deusto Salud | Cursos a Distancia en Bienestar y Salud
+Dominios: 58 | Páginas: 122 | Dominio actual: deustosalud.com | Páginas del dominio: 1
+      Inspeccionando: https://www.deustoformacion.com/
+      Guardada: Deusto Formación | Centro de formación empresarial y TIC
+Dominios: 59 | Páginas: 123 | Dominio actual: deustoformacion.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.google.es/maps/place/C.+Comandante+Fontanes,+1,+15003+La+Coru%C3%B1a/@43.3698065,-8.4071103,17z/data=!3m1!4b1!4m5!3m4!1s0xd2e7c7cf906eef5:0xf75415a6b27af516!8m2!3d43.3698026!4d-8.4049163?hl=es&shorturl=1
+No permitido por robots.txt: https://www.linkedin.com/company/northius/%20
+      Inspeccionando: https://northius.com/en/platform/schools-and-projects/
+      Guardada: Schools and educational projects | Northius
+Dominios: 59 | Páginas: 124 | Dominio actual: northius.com | Páginas del dominio: 2
+No permitido por robots.txt: https://www.instagram.com/northiusgroup/
+      Inspeccionando: https://northius.integrityline.com/frontpage
+      Guardada: EQS Integrity Line
+Dominios: 59 | Páginas: 125 | Dominio actual: integrityline.com | Páginas del dominio: 2
+    Inspeccionando: https://micampus.ceac.com/legal/privacidad
+    Guardada: CEAC Cursos
+Dominios: 59 | Páginas: 126 | Dominio actual: ceac.com | Páginas del dominio: 3
+No permitido por robots.txt: https://sedeagpd.gob.es/
+    Inspeccionando: https://campus.ceacfp.es/login/index.php?lang=ca_valencia
+    Guardada: Inicia sessió en este lloc | CEAC FP Oficial
+Dominios: 59 | Páginas: 127 | Dominio actual: ceacfp.es | Páginas del dominio: 3
+      Inspeccionando: https://northius.com/pt/plataforma/escola-e-projetos/
+      Guardada: Escola e projetos - Northius
+Dominios: 59 | Páginas: 128 | Dominio actual: northius.com | Páginas del dominio: 3
+  Inspeccionando: https://www.ceac.es/opiniones
+  Guardada: Opiniones reales: la voz de nuestros alumnos | CEAC
+Dominios: 59 | Páginas: 129 | Dominio actual: ceac.es | Páginas del dominio: 4
+  Inspeccionando: https://www.youtube.com/user/CursosCEAC
+    Inspeccionando: https://micampus.ceac.com/legal/aviso-legal
+    Guardada: CEAC Cursos
+Dominios: 59 | Páginas: 130 | Dominio actual: ceac.com | Páginas del dominio: 4
+    Inspeccionando: https://campus.ceacfp.es/login/index.php?lang=en
+    Guardada: Log in to the site | CEAC FP Oficial
+Dominios: 59 | Páginas: 131 | Dominio actual: ceacfp.es | Páginas del dominio: 4
+      Inspeccionando: https://northius.com/sala-de-prensa/
+      Guardada: Noticias | Northius
+Dominios: 59 | Páginas: 132 | Dominio actual: northius.com | Páginas del dominio: 4
+      Inspeccionando: https://www.youtube.com/channel/UCxZEIIGlf40F1TS40IvZLlQ
+    Inspeccionando: https://www.youtube.com/playlist?list=PL5FA55A8B95F36A54
+  Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Fuser%2FCursosCEAC%3Fcbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+      Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCxZEIIGlf40F1TS40IvZLlQ%3Fcbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+    Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Fplaylist%3Flist%3DPL5FA55A8B95F36A54%26cbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+  Inspeccionando: https://consent.youtube.com/ml?continue=https://www.youtube.com/user/CursosCEAC?cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jDF_N0xdIKGUAT4NSt75vYKrJ1phQOyHYFJph5C21K-gIYLSKIiaMP5Y-bUS0yiDfZD0Ek4QCfPdTgZqeimgn0kBwH8H_Ab
+  Guardada: Antes de ir a YouTube
+Dominios: 59 | Páginas: 133 | Dominio actual: youtube.com | Páginas del dominio: 4
+    Inspeccionando: https://accounts.google.com/ServiceLogin?hl=es&continue=https://www.youtube.com/user/CursosCEAC?cbrd%3D1&gae=cb-
+    Inspeccionando: https://policies.google.com/technologies/cookies?hl=es&utm_source=ucb
+    Guardada: CÃ³mo utiliza Google las cookies â Privacidad y Condiciones â Google
+Dominios: 60 | Páginas: 134 | Dominio actual: google.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.google.es/intl/es/about/products
+No permitido por robots.txt: https://g.co/privacytools?hl=es
+      Inspeccionando: https://business.safety.google/adscookies/?hl=es
+      Guardada: Cookie information for Google's ad products
+Dominios: 61 | Páginas: 135 | Dominio actual: safety.google | Páginas del dominio: 1
+      Inspeccionando: https://about.google/
+      Guardada: About Google: Our products, technology and company information - About Google
+Dominios: 62 | Páginas: 136 | Dominio actual: about.google | Páginas del dominio: 1
+      Inspeccionando: https://transparency.google/?hl=es
+      Guardada: Centro de transparencia: Políticas de productos y áreas de políticas de Google
+Dominios: 63 | Páginas: 137 | Dominio actual: transparency.google | Páginas del dominio: 1
+    Inspeccionando: https://policies.google.com/privacy?hl=es&utm_source=ucb
+    Guardada: PolÃ­tica de Privacidad â Privacidad y Condiciones â Google
+Dominios: 63 | Páginas: 138 | Dominio actual: google.com | Páginas del dominio: 2
+      Inspeccionando: https://www.gstatic.com/policies/privacy/pdf/20261016/k8m9x4w2/google_privacy_policy_es_eu.pdf
+      Inspeccionando: https://ssl.gstatic.com/seekh/intl/es/privacy
+      Guardada: 
+Dominios: 64 | Páginas: 139 | Dominio actual: gstatic.com | Páginas del dominio: 1
+      Inspeccionando: https://protectingchildren.google/?hl=es
+      Guardada: Lucha contra el abuso sexual infantil online
+Dominios: 65 | Páginas: 140 | Dominio actual: protectingchildren.google | Páginas del dominio: 1
+    Inspeccionando: https://policies.google.com/terms?hl=es&utm_source=ucb
+    Guardada: TÃ©rminos del Servicio de Google â Privacidad y Condiciones â Google
+Dominios: 65 | Páginas: 141 | Dominio actual: google.com | Páginas del dominio: 3
+No permitido por robots.txt: https://g.co/EEAWithdrawalForm
+No permitido por robots.txt: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32011L0083
+      Inspeccionando: https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_es_eu.pdf
+      Inspeccionando: https://about.google/intl/es_ES/how-our-business-works
+      Inspeccionando: https://safety.google/?hl=es
+      Inspeccionando: https://about.google/contact-google/?hl=es
+      Inspeccionando: https://about.google/company-info/how-our-business-works/
+      Guardada: How We Handle Ads, Funding, and Data Security - Google - About Google
+Dominios: 65 | Páginas: 142 | Dominio actual: about.google | Páginas del dominio: 2
+      Inspeccionando: https://safety.google/intl/es/
+      Inspeccionando: https://safety.google/intl/es_ALL/
+      Guardada: Controla tu seguridad y privacidad online - Centro de Seguridad de Google
+Dominios: 65 | Páginas: 143 | Dominio actual: safety.google | Páginas del dominio: 2
+      Inspeccionando: https://about.google/company-info/contact-google/
+      Guardada: Google support: Contact information, product help, office locations - About Google
+Dominios: 65 | Páginas: 144 | Dominio actual: about.google | Páginas del dominio: 3
+    Inspeccionando: https://accounts.google.com/v3/signin/identifier?continue=https://www.youtube.com/user/CursosCEAC?cbrd%3D1&gae=cb-&hl=es&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S504555954:1794299169326250
+    Guardada: Inicia sesiÃ³n: Cuentas de Google
+Dominios: 65 | Páginas: 145 | Dominio actual: google.com | Páginas del dominio: 4
+  Inspeccionando: https://www.ceac.es/contacto
+  Guardada: Hablemos: contáctanos | CEAC
+Dominios: 65 | Páginas: 146 | Dominio actual: ceac.es | Páginas del dominio: 5
+    Inspeccionando: https://campus.ceacfp.es/login/index.php?lang=es
+    Guardada: Entrar al sitio | CEAC FP Oficial
+Dominios: 65 | Páginas: 147 | Dominio actual: ceacfp.es | Páginas del dominio: 5
+      Inspeccionando: https://northius.com/empleo/
+      Guardada: Trabaja en Northius
+Dominios: 65 | Páginas: 148 | Dominio actual: northius.com | Páginas del dominio: 5
+      Inspeccionando: https://consent.youtube.com/ml?continue=https://www.youtube.com/channel/UCxZEIIGlf40F1TS40IvZLlQ?cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jDPxRPGmjsEjqedNXJbNIck_D0x9g-ST1EwgO6a58z951rDY3W4gOuDhbZl-tZVtjjhSiA6c9RDoNtj6KTIlMwO83sTZPoj
+      Guardada: Antes de ir a YouTube
+Dominios: 65 | Páginas: 149 | Dominio actual: youtube.com | Páginas del dominio: 5
+      Inspeccionando: https://policies.google.com/
+      Guardada: Privacy & Terms â Google
+Dominios: 65 | Páginas: 150 | Dominio actual: google.com | Páginas del dominio: 5
+  Inspeccionando: https://www.ceac.es/trabaja-con-nosotros
+  Guardada: Únete al equipo CEAC: oportunidades laborales | CEAC
+Dominios: 65 | Páginas: 151 | Dominio actual: ceac.es | Páginas del dominio: 6
+    Inspeccionando: https://www.aepd.es/
+    Guardada: Agencia Española de Protección de Datos | AEPD
+Dominios: 66 | Páginas: 152 | Dominio actual: aepd.es | Páginas del dominio: 1
+No permitido por robots.txt: https://sedeaepd.gob.es/sede-electronica/home
+      Inspeccionando: https://www.tudecideseninternet.es/
+      Guardada: Tu decides en internet | Tu decides en internet
+Dominios: 67 | Páginas: 153 | Dominio actual: tudecideseninternet.es | Páginas del dominio: 1
+      Inspeccionando: https://edpb.europa.eu/
+      Inspeccionando: http://www.redipd.org/
+      Inspeccionando: https://events.teams.microsoft.com/event/5d791c3f-ba8a-41dc-aaa9-f0677a1129d1@4cf43946-b85d-456b-8e83-dd372e122347?source=copyLinkLegacyShareLinkDialog
+      Guardada: Microsoft Virtual Events Powered by Teams
+Dominios: 68 | Páginas: 154 | Dominio actual: microsoft.com | Páginas del dominio: 1
+No permitido por robots.txt: https://sedeaepd.gob.es/sede-electronica-web/vistas/formDelegadoProteccionDatos/procedimientoDelegadoProteccion.jsf
+No permitido por robots.txt: https://sedeaepd.gob.es/sede-electronica-web/vistas/infoSede/nbs/guiadoBrechasInicio.jsf
+No permitido por robots.txt: https://sedeagpd.gob.es/sede-electronica-web/vistas/formConsultaPrevia/procedimientoConsultasPrevias.jsf
+      Inspeccionando: https://www.redipd.org/
+      Guardada: Red Iberoamericana de Protección de datos
+Dominios: 69 | Páginas: 155 | Dominio actual: redipd.org | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/aepd_es
+No permitido por robots.txt: https://www.linkedin.com/company/aepd-es/
+      Inspeccionando: https://certiaccesibilidad.technosite.es/recursos/certificado.aspx?codigo=czqplgkjsulesbulfjht178340457CZQPLGKJSULESBULFJHTQ
+      Inspeccionando: https://www.edpb.europa.eu/
+      Inspeccionando: https://ilunionaccede.es/DeclaracionView/4F9CEDB6-4886-44B7-B51A-3FBB4D71A9EA
+      Guardada: Detalle de la declaración - ILUNION Accede
+Dominios: 70 | Páginas: 156 | Dominio actual: ilunionaccede.es | Páginas del dominio: 1
+      Inspeccionando: https://www.edpb.europa.eu/home_en
+      Guardada: Home | European Data Protection Board
+Dominios: 71 | Páginas: 157 | Dominio actual: europa.eu | Páginas del dominio: 1
+      Inspeccionando: https://www.aepd.es/preguntas-frecuentes
+      Guardada: Preguntas frecuentes | AEPD
+Dominios: 71 | Páginas: 158 | Dominio actual: aepd.es | Páginas del dominio: 2
+No permitido por robots.txt: https://www.instagram.com/aepd.es/
+      Inspeccionando: https://www.aepd.es/en/agencia-espanola-de-proteccion-de-datos
+      Inspeccionando: https://www.aepd.es/la-agencia/bienvenida-a-la-agencia
+      Guardada: Bienvenida a la Agencia | AEPD
+Dominios: 71 | Páginas: 159 | Dominio actual: aepd.es | Páginas del dominio: 3
+      Inspeccionando: https://www.aepd.es/la-agencia/en-que-podemos-ayudarte
+      Guardada: ¿En qué podemos ayudarte? | AEPD
+Dominios: 71 | Páginas: 160 | Dominio actual: aepd.es | Páginas del dominio: 4
+      Inspeccionando: https://www.aepd.es/la-agencia/datos-abiertos
+      Guardada: Datos Abiertos | AEPD
+Dominios: 71 | Páginas: 161 | Dominio actual: aepd.es | Páginas del dominio: 5
+    Inspeccionando: https://campus.ceacfp.es/login/forgot_password.php
+    Guardada: Contraseña olvidada | CEAC FP Oficial
+Dominios: 71 | Páginas: 162 | Dominio actual: ceacfp.es | Páginas del dominio: 6
+      Inspeccionando: https://northius.com/contacto/
+      Guardada: Contacto | Northius
+Dominios: 71 | Páginas: 163 | Dominio actual: northius.com | Páginas del dominio: 6
+    Inspeccionando: https://consent.youtube.com/ml?continue=https://www.youtube.com/playlist?list%3DPL5FA55A8B95F36A54%26cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jCTpMpd3L9jqHSs-zizyA8nfFG7rp2QkYX9HLpg6U7jmkWqu9NCOrS6WN8kAbzX4OjUtMi-klEsurowOFGO48JbluIgqHyV
+    Guardada: Antes de ir a YouTube
+Dominios: 71 | Páginas: 164 | Dominio actual: youtube.com | Páginas del dominio: 6
+      Inspeccionando: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://policies.google.com/technologies/cookies?hl%3Des%26utm_source%3Ducb&followup=https://policies.google.com/technologies/cookies?hl%3Des%26utm_source%3Ducb&hl=es&ec=GAZAoQQ
+No permitido por robots.txt: https://www.google.com/?hl=es
+      Inspeccionando: https://policies.google.com/?hl=es&utm_source=ucb
+      Guardada: Privacidad y Condiciones â Google
+Dominios: 71 | Páginas: 165 | Dominio actual: google.com | Páginas del dominio: 6
+      Inspeccionando: https://www.aepd.es/la-agencia/transparencia
+      Guardada: Transparencia | AEPD
+Dominios: 71 | Páginas: 166 | Dominio actual: aepd.es | Páginas del dominio: 6
+  Inspeccionando: https://www.ceac.es/faqs
+  Guardada: FAQ: resuelve tus dudas al instante | CEAC
+Dominios: 71 | Páginas: 167 | Dominio actual: ceac.es | Páginas del dominio: 7
+    Inspeccionando: https://campus.ceacfp.es/auth/oauth2/login.php?id=1&wantsurl=https%3A%2F%2Fcampus.ceacfp.es%2F&sesskey=AiixEWZ1as
+    Inspeccionando: https://login.microsoftonline.com/baebe467-47d5-48b9-8830-0d54fa0099cf/oauth2/v2.0/authorize?client_id=13f14a5c-6c67-47c5-832e-ab3728a8c5cf&response_type=code&redirect_uri=https%3A%2F%2Fcampus.ceacfp.es%2Fadmin%2Foauth2callback.php&state=%2Fauth%2Foauth2%2Flogin.php%3Fwantsurl%3Dhttps%253A%252F%252Fcampus.ceacfp.es%252F%26sesskey%3DAiixEWZ1as%26id%3D1&scope=openid%20profile%20email%20user.read
+    Guardada: Sign in to your account
+Dominios: 72 | Páginas: 168 | Dominio actual: microsoftonline.com | Páginas del dominio: 1
+    Inspeccionando: https://campus.ceacfp.es/manuales/Manual%20de%20acceso%20CEAC.pdf
+      Inspeccionando: https://northius.com/
+      Guardada: Grupo educativo líder de formación especializada | Northius
+Dominios: 72 | Páginas: 169 | Dominio actual: northius.com | Páginas del dominio: 7
+    Inspeccionando: https://consent.youtube.com/dl?continue=https://www.youtube.com/user/CursosCEAC?cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jDF_N0xdIKGUAT4NSt75vYKrJ1phQOyHYFJph5C21K-gIYLSKIiaMP5Y-bUS0yiDfZD0Ek4QCfPdTgZqeimgn0kBwH8H_Ab
+    Guardada: Ajustes de personalizaciÃ³n y cookies
+Dominios: 72 | Páginas: 170 | Dominio actual: youtube.com | Páginas del dominio: 7
+      Inspeccionando: https://policies.google.com/technologies?hl=es&utm_source=ucb
+      Guardada: TecnologÃ­as â Privacidad y Condiciones â Google
+Dominios: 72 | Páginas: 171 | Dominio actual: google.com | Páginas del dominio: 7
+      Inspeccionando: https://www.aepd.es/la-agencia/plan-estrategico
+      Guardada: Plan Estratégico 2025-2030 | AEPD
+Dominios: 72 | Páginas: 172 | Dominio actual: aepd.es | Páginas del dominio: 7
+      Inspeccionando: https://campus.ceacfp.es/login/forgot_password.php?lang=ca
+      Guardada: Heu oblidat la contrasenya | CEAC FP Oficial
+Dominios: 72 | Páginas: 173 | Dominio actual: ceacfp.es | Páginas del dominio: 7
+  Inspeccionando: https://www.ceac.es/empresas-colaboradoras
+  Guardada: Empresas colaboradoras CEAC: talento real | CEAC
+Dominios: 72 | Páginas: 174 | Dominio actual: ceac.es | Páginas del dominio: 8
+      Inspeccionando: https://northius.com/quienes-somos/nosotros/
+      Guardada: Nosotros | Northius
+Dominios: 72 | Páginas: 175 | Dominio actual: northius.com | Páginas del dominio: 8
+      Inspeccionando: https://policies.google.com/faq?hl=es&utm_source=ucb
+      Guardada: Preguntas frecuentes â Privacidad y Condiciones â Google
+Dominios: 72 | Páginas: 176 | Dominio actual: google.com | Páginas del dominio: 8
+      Inspeccionando: https://www.youtube.com/feed/history/search_history?utm_source=pp&hl=es
+      Inspeccionando: https://www.youtube.com/feed/history?utm_source=pp&hl=es
+      Inspeccionando: https://kids.youtube.com/privacynotice
+      Inspeccionando: https://www.aepd.es/la-agencia/responsabilidad-social-corporativa
+      Guardada: Marco de Responsabilidad Social de la AEPD presenta Mar España
+Dominios: 72 | Páginas: 177 | Dominio actual: aepd.es | Páginas del dominio: 8
+      Inspeccionando: https://www.youtube.com/channel/UCdKb1SWpT_D0bdqd-9BwLBw
+      Inspeccionando: https://campus.ceacfp.es/login/forgot_password.php?lang=ca_valencia
+      Guardada: Heu oblidat la contrasenya | CEAC FP Oficial
+Dominios: 72 | Páginas: 178 | Dominio actual: ceacfp.es | Páginas del dominio: 8
+      Inspeccionando: https://consent.youtube.com/dl?continue=https://www.youtube.com/playlist?list%3DPL5FA55A8B95F36A54%26cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jCTpMpd3L9jqHSs-zizyA8nfFG7rp2QkYX9HLpg6U7jmkWqu9NCOrS6WN8kAbzX4OjUtMi-klEsurowOFGO48JbluIgqHyV
+      Guardada: Ajustes de personalizaciÃ³n y cookies
+Dominios: 72 | Páginas: 179 | Dominio actual: youtube.com | Páginas del dominio: 8
+  Inspeccionando: https://www.ceac.es/blog
+  Guardada: Blog: consulta aquí las últimas noticias | CEAC
+Dominios: 72 | Páginas: 180 | Dominio actual: ceac.es | Páginas del dominio: 9
+      Inspeccionando: https://northius.com/quienes-somos/proposito/
+      Guardada: El Propósito de Northius: Educación para la Transformación Profesional
+Dominios: 72 | Páginas: 181 | Dominio actual: northius.com | Páginas del dominio: 9
+      Inspeccionando: https://myaccount.google.com/?hl=es
+      Inspeccionando: https://policies.google.com/technologies/ads?hl=es&utm_source=ucb
+      Guardada: Publicidad â Privacidad y Condiciones â Google
+Dominios: 72 | Páginas: 182 | Dominio actual: google.com | Páginas del dominio: 9
+      Inspeccionando: https://www.aepd.es/la-agencia/participacion
+      Guardada: Información participación | AEPD
+Dominios: 72 | Páginas: 183 | Dominio actual: aepd.es | Páginas del dominio: 9
+      Inspeccionando: https://campus.ceacfp.es/login/forgot_password.php?lang=en
+      Guardada: Forgotten password | CEAC FP Oficial
+Dominios: 72 | Páginas: 184 | Dominio actual: ceacfp.es | Páginas del dominio: 9
+      Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Ffeed%2Fhistory%2Fsearch_history%3Futm_source%3Dpp%26hl%3Des%26cbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+      Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Ffeed%2Fhistory%3Futm_source%3Dpp%26hl%3Des%26cbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+      Inspeccionando: https://kids.youtube.com/t/privacynotice
+      Guardada: Aviso de Privacidad de YouTube Kids - YouTube
+Dominios: 72 | Páginas: 185 | Dominio actual: youtube.com | Páginas del dominio: 9
+  Inspeccionando: https://www.ceac.es/fp-administracion-gestion
+  Guardada: FP de Administración y Gestión | ¡Impulsa tu carrera profesional! | CEAC
+Dominios: 72 | Páginas: 186 | Dominio actual: ceac.es | Páginas del dominio: 10
+      Inspeccionando: https://northius.com/quienes-somos/reconocimientos/
+      Guardada: Reconocimientos | Northius
+Dominios: 72 | Páginas: 187 | Dominio actual: northius.com | Páginas del dominio: 10
+      Inspeccionando: https://policies.google.com/technologies/location-data?hl=es&utm_source=ucb
+      Guardada: CÃ³mo utiliza Google la informaciÃ³n de ubicaciÃ³n â Privacidad y Condiciones â Google
+Dominios: 72 | Páginas: 188 | Dominio actual: google.com | Páginas del dominio: 10
+      Inspeccionando: https://www.aepd.es/la-agencia/premios-recibidos
+      Guardada: Premios recibidos | AEPD
+Dominios: 72 | Páginas: 189 | Dominio actual: aepd.es | Páginas del dominio: 10
+      Inspeccionando: https://campus.ceacfp.es/login/forgot_password.php?lang=es
+      Guardada: Contraseña olvidada | CEAC FP Oficial
+Dominios: 72 | Páginas: 190 | Dominio actual: ceacfp.es | Páginas del dominio: 10
+      Inspeccionando: https://consent.youtube.com/m?continue=https%3A%2F%2Fwww.youtube.com%2Fchannel%2FUCdKb1SWpT_D0bdqd-9BwLBw%3Fcbrd%3D1&gl=ES&m=0&pc=yt&cm=2&hl=es&src=1
+      Inspeccionando: https://consent.youtube.com/ml?continue=https://www.youtube.com/feed/history/search_history?utm_source%3Dpp%26hl%3Des%26cbrd%3D1&gl=ES&hl=es&cm=2&pc=yt&src=1&escs=AdYY5jCRytl7DKT9qA0DDcIE6SJaGjnn4Ksi4YKAzvNsqLXO3JXoqiAj-u13ny9u7o_Ehpltfz1a3oYcrc6WA5v5P89ah-iXe08E
+      Guardada: Antes de ir a YouTube
+Dominios: 72 | Páginas: 191 | Dominio actual: youtube.com | Páginas del dominio: 10
+Exploración finalizada
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

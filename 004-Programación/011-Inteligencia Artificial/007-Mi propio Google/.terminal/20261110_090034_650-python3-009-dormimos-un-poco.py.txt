@@ -1,0 +1,43 @@
+Datetime: 2026-11-10T08:00:34.650Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 009-dormimos\ un\ poco.py
+
+Result:
+Inspeccionando: https://josevicentecarratala.com
+  Inspeccionando: https://josevicentecarratala.com/
+    Inspeccionando: https://josevicentecarratala.com/?category=desarrollo+web
+      Inspeccionando: https://josevicentecarratala.com/?category=python
+      Inspeccionando: https://josevicentecarratala.com/?category=programaci%C3%B3n
+      Inspeccionando: https://josevicentecarratala.com/?category=bases+de+datos
+      Inspeccionando: https://josevicentecarratala.com/?category=modelado+3d
+      Inspeccionando: https://josevicentecarratala.com/?category=javascript
+      Inspeccionando: https://josevicentecarratala.com/?category=css
+      Inspeccionando: https://josevicentecarratala.com/?category=html
+      Inspeccionando: https://josevicentecarratala.com/?category=seguridad
+      Inspeccionando: https://josevicentecarratala.com/?category=php
+      Inspeccionando: https://josevicentecarratala.com/?category=blender
+      Inspeccionando: https://josevicentecarratala.com/?category=dise%C3%B1o+web
+      Inspeccionando: https://josevicentecarratala.com/?category=desarrollo+de+software
+      Inspeccionando: https://josevicentecarratala.com/?category=wordpress
+      Inspeccionando: https://josevicentecarratala.com/?category=sql
+      Inspeccionando: https://facebook.com/carratala
+      Inspeccionando: https://www.instagram.com/jvcarratala/
+      Inspeccionando: https://github.com/jocarsa
+      Inspeccionando: https://www.linkedin.com/in/jvcarratala/
+      Inspeccionando: https://wa.me/34620891718
+      Inspeccionando: https://www.youtube.com/@VicenteCarratala
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 46, in <module>
+    inspecciona(url)
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 19, in inspecciona
+    time.sleep(2)
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

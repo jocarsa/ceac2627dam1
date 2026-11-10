@@ -1,0 +1,211 @@
+Datetime: 2026-11-10T08:14:16.878Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 012-guardar\ en\ base\ de\ datos.py
+
+Result:
+Inspeccionando: https://www.ceac.es/
+Guardada: CEAC | Cursos, FP y Oposiciones | Presencial y A distancia
+  Inspeccionando: https://www.ceac.es/sobre-ceac
+  Guardada: ¿Quiénes somos? Descubre en qué puede ayudarte CEAC
+    Inspeccionando: https://www.ceac.es/metodologia
+    Guardada: Aprende con una metodología flexible y práctica | CEAC
+      Inspeccionando: https://www.ceac.es/opiniones
+      Guardada: Opiniones reales: la voz de nuestros alumnos | CEAC
+      Inspeccionando: https://www.ceac.es/contacto
+      Guardada: Hablemos: contáctanos | CEAC
+      Inspeccionando: https://www.ceac.es/trabaja-con-nosotros
+      Guardada: Únete al equipo CEAC: oportunidades laborales | CEAC
+      Inspeccionando: https://www.ceac.es/faqs
+      Guardada: FAQ: resuelve tus dudas al instante | CEAC
+      Inspeccionando: https://www.ceac.es/empresas-colaboradoras
+      Guardada: Empresas colaboradoras CEAC: talento real | CEAC
+      Inspeccionando: https://www.ceac.es/blog
+      Guardada: Blog: consulta aquí las últimas noticias | CEAC
+      Inspeccionando: https://micampus.ceac.com/
+      Guardada: CEAC Cursos
+      Inspeccionando: https://campus.ceacfp.com/
+Error: 403 Client Error: Forbidden for url: https://campus.ceacfp.es/
+      Inspeccionando: https://www.ceac.es/fp-administracion-gestion
+      Guardada: FP de Administración y Gestión | ¡Impulsa tu carrera profesional! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-instalacion-mantenimiento
+      Guardada: FP de Instalación y Mantenimiento | ¡Fórmate para el sector! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-servicios-socioculturales
+      Guardada: FP de Servicios Socioculturales y a la Comunidad | ¡Especialízate! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-comercio-marketing
+      Guardada: FP de Comercio y Marketing | ¡Impulsa tu carrera! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-sanidad
+      Guardada: FP de Sanidad | ¡Adéntrate en el sector! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-informatica-comunicaciones
+      Guardada: FP Informática y Comunicaciones | ¡Encuentra la tuya! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-hosteleria-turismo
+      Guardada: FP en Hostelería y Turismo | ¡Mejora tu perfil profesional! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/arte
+      Guardada: Cursos en diseño: ¡descúbrelos y fórmate! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/educacion
+      Guardada: Cursos de Educación online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/entrenamiento
+      Guardada: Cursos de Entrenamiento y Nutrición Deportiva 🏁 Online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/turismo-y-hosteleria
+      Guardada: Cursos de Hostelería y Turismo online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/imagen-sonido
+      Guardada: Cursos de Imagen y Sonido | Fórmate en audiovisuales | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/mantenimiento-instalaciones
+      Guardada: Cursos Técnicos Mantenimiento e Instalaciones 2026 | ¡Fórmate!
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/veterinaria
+      Guardada: Especialízate en Veterinaria | ¡Fórmate online! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/sostenibilidad
+      Guardada: Cursos online de sostenibilidad | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/comercio-marketing
+      Guardada: Estudia Marketing desde casa con CEAC con los cursos online
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/informatica-tecnologia
+      Guardada: Cursos de Informática y Tecnología | ¡Fórmate! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/sanidad
+      Guardada: Cursos de Sanidad Online: ¡empieza ya a formarte con CEAC!
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/administracion-gestion/asistencia-direccion
+      Guardada: Curso de Asistencia a la Dirección Online | Fórmate con CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/informatica-tecnologia/robotica
+      Guardada: Curso de Robótica online | Aprende desde cero con CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/imagen-personal/cuidados-esteticos-manos-pies
+      Guardada: Curso Cuidado Estético de Manos y Pies Online | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/administracion-archivo
+      Guardada: Oposiciones Administración y Archivo 2026 | 100% online
+      Inspeccionando: https://www.ceac.es/oposiciones/ferroviarias
+      Guardada: Oposiciones Ferroviarias a distancia | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/cuerpos-fuerzas-seguridad
+      Guardada: Oposiciones Cuerpos y Fuerzas de Seguridad del Estado 2026 | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/hacienda
+      Guardada: Oposiciones Hacienda | Prepárate online | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/justicia
+      Guardada: Oposiciones Justicia: consigue tu plaza | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/educacion/tecnico-educacion-infantil
+      Guardada: Oposiciones Técnico Educación Infantil | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/correos/personal-laboral-fijo
+      Guardada: Oposiciones Correos | Prepárate para Personal Fijo con CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/servicios-sociales/trabajo-social
+      Guardada: Prepárate las Oposiciones a Trabajo Social Online con CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/cuerpos-fuerzas-seguridad/ayudante-instituciones-penitenciarias
+      Guardada: Oposiciones Ayudante Instituciones Penitenciarias 2026 | CEAC
+      Inspeccionando: https://www.ceac.es/formacion-profesional/grados-superiores
+      Guardada: FP de Grados Superiores | 80% tasa ocupación | CEAC
+      Inspeccionando: https://www.ceac.es/formacion-profesional/grados-medios
+      Guardada: FP de Grado Medio | Accede al mercado laboral | CEAC
+      Inspeccionando: https://www.ceac.es/fp-especializaciones
+      Guardada: Especializaciones FP: dale un plus a tu perfil | CEAC
+      Inspeccionando: https://www.ceac.es/fp-presencial
+      Guardada: FP Presencial: todas las formaciones | CEAC
+      Inspeccionando: https://www.ceac.es/fp-distancia
+      Guardada: FP a distancia: formación flexible para el empleo | CEAC
+      Inspeccionando: https://www.ceac.es/fp-b-learning
+      Guardada: FP B-Learning: todas las formaciones oficiales | CEAC
+      Inspeccionando: https://www.ceac.es/fp-oficial-madrid
+      Guardada: FP Oficial - Madrid: ¡la mejor formación te espera! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-oficial-barcelona
+      Guardada: FP Oficial Barcelona: impulsa tu futuro | CEAC
+      Inspeccionando: https://www.ceac.es/fp-oficial-valencia
+      Guardada: Instituto Oficial de Formación Profesional CEAC | Valencia
+      Inspeccionando: https://www.ceac.es/institutos
+      Guardada: Institutos CEAC: las mejores centros para formarte | ¡Infórmate!
+      Inspeccionando: https://www.ceac.es/plan-amigo
+      Guardada: Entra y descubre el plan amigo de CEAC: ¡lo mejor para formarte!
+      Inspeccionando: https://www.ceac.es/practicas-y-empleo
+      Guardada: Prácticas y empleo: ¡haz despegar tu futuro con CEAC!
+      Inspeccionando: https://www.ceac.es/becas
+      Guardada: Becas: toda la información que necesitas | CEAC
+      Inspeccionando: https://www.ceac.es/metodo-learning-by-doing
+      Guardada: Método Learning by Doing | CEAC
+      Inspeccionando: https://www.ceac.es/fp-oficial
+      Guardada: FP Oficial: ¡descubre la mejor formación y títulate! | CEAC
+      Inspeccionando: https://www.ceac.es/pruebas-libres
+      Guardada: Pruebas Libres de FP | ¡Fórmate a tu ritmo! | CEAC
+      Inspeccionando: https://www.ceac.es/fp-en-febrero
+      Guardada: FP en febrero: descubre la nueva convocatoria y ¡fórmate! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/programa-especialista
+      Guardada: Programas Especialistas: ¡conoce los packs de cursos! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica/certificados-profesionalidad
+      Guardada: Cursos para obtener Certificados de Profesionalidad: ¡aquí! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/graduado-en-eso
+      Guardada: Curso de Graduado en ESO online: ¡consigue el título! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/bachillerato
+      Guardada: Curso de Pruebas Libres de Bachillerato online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/acceso-universidad-25
+      Guardada: Curso Acceso Universidad para mayores de 25 online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/acceso-grado-superior
+      Guardada: Curso para la prueba de acceso a Grado Superior Online | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion
+      Guardada: Cursos de acceso a estudios reglados online | CEAC
+      Inspeccionando: https://www.ceac.es/empresas
+      Guardada: Empresas CEAC: accede al mejor talento | CEAC
+      Inspeccionando: https://www.ceac.es/metodo-a-distancia
+      Guardada: Método a distancia: ¡descubre cómo te vas a formar en CEAC!
+      Inspeccionando: https://www.ceac.es/convocatorias
+      Guardada: Convocatorias para oposiciones | ¡Consúltalas aquí! | CEAC
+      Inspeccionando: https://www.ceac.es/metodo-avanza-oposiciones
+      Guardada: Método Avanza – Oposiciones | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones/cursos-baremables/ofimatica
+      Guardada: Curso online de Ofimática para oposiciones | CEAC
+      Inspeccionando: https://www.ceac.es/formacion-profesional
+      Guardada: Títulos de Formación Profesional | ¡Mejora tu futuro! | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/formacion-tecnica
+      Guardada: Cursos | Formación Técnica | CEAC
+      Inspeccionando: https://www.ceac.es/oposiciones
+      Guardada: Oposiciones 2026 | 100% online | CEAC
+      Inspeccionando: https://northius.com/plataforma/escuelas-y-proyectos/
+      Guardada: Escuelas y proyectos educativos | Northius
+      Inspeccionando: https://www.ceac.es/politica-de-privacidad
+      Guardada: Política de privacidad | CEAC
+      Inspeccionando: https://www.instagram.com/cursosceac/
+      Guardada: CEAC (@cursosceac) • Instagram photos and videos
+      Inspeccionando: https://es-es.facebook.com/CEAC/
+      Guardada: CEAC
+      Inspeccionando: https://www.linkedin.com/company/ceac
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/company/ceac
+      Inspeccionando: https://www.tiktok.com/@ceacoficial
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@ceacoficial
+      Inspeccionando: https://www.youtube.com/user/CursosCEAC
+      Guardada: CEAC - YouTube
+      Inspeccionando: https://www.instagram.com/ceac_fp/
+      Guardada: CEAC FP Oficial (@ceac_fp) • Instagram photos and videos
+      Inspeccionando: https://www.facebook.com/CEACFP/
+      Guardada: CEAC FP
+      Inspeccionando: https://www.tiktok.com/@ceac_fp
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@ceac_fp
+      Inspeccionando: https://www.threads.net/@ceac_fp
+      Guardada: CEAC FP Oficial (@ceac_fp) â¢ Threads, Say more
+      Inspeccionando: https://northius.integrityline.com/
+      Guardada: EQS Integrity Line
+      Inspeccionando: https://www.ceac.es/aviso-legal
+      Guardada: Aviso Legal | CEAC
+      Inspeccionando: https://www.ceac.es/politica-de-cookies
+      Guardada: Política de Cookies | CEAC
+      Inspeccionando: https://www.ceac.es/mapa-web
+      Guardada: Mapa de sitio: descubre todas las páginas y navega por CEAC
+    Inspeccionando: https://www.ceac.es/blog/acceso-a-estudios-reglados/pruebas-libres-bachillerato-2023-madrid
+    Guardada: Pruebas Libres de Bachillerato Madrid 2026: así son | CEAC
+      Inspeccionando: https://www.ceac.es/blog/author/andrea-perez-mosquera
+      Guardada: Andrea Pérez Mosquera | Perfil de autora en CEAC
+      Inspeccionando: https://www.bocm.es/boletin/CM_Orden_BOCM/2026/02/03/BOCM-20260203-25.PDF
+      Guardada: 
+      Inspeccionando: https://www.bocm.es/boletin/CM_Orden_BOCM/2026/02/26/BOCM-20260226-16.PDF
+      Guardada: 
+      Inspeccionando: https://www.comunidad.madrid/educacion/regulacion-pruebas-libres
+      Guardada: Regulación de Pruebas libres | Comunidad de Madrid
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/bachillerato/tipos
+      Guardada: Tipos de Bachiller en España: guía completa | CEAC
+      Inspeccionando: https://www.ceac.es/cursos/acceso-estudios/educacion/bachillerato/temario-pruebas-libres
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/012-guardar en base de datos.py", line 82, in <module>
+    inspecciona(url)                                 # Comienza la inspección recursiva
+    ^^^^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/012-guardar en base de datos.py", line 69, in inspecciona
+    inspecciona(                         # Llama de nuevo a la función
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/012-guardar en base de datos.py", line 69, in inspecciona
+    inspecciona(                         # Llama de nuevo a la función
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/012-guardar en base de datos.py", line 69, in inspecciona
+    inspecciona(                         # Llama de nuevo a la función
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/012-guardar en base de datos.py", line 35, in inspecciona
+    time.sleep(2)                                # Espera 2 segundos
+    ^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

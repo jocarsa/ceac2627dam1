@@ -1,0 +1,68 @@
+Datetime: 2026-11-10T08:02:35.614Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 010-cojo\ un\ periodico.py
+
+Result:
+Inspeccionando: https://elmundo.es
+  Inspeccionando: https://www.elmundo.es/ultimas-noticias.html
+    Inspeccionando: https://www.elmundo.es/television/momentvs/2026/11/10/6af2b058fdddff954d8b4575.html
+      Inspeccionando: https://www.elmundo.es/espana/2026/11/09/6af2456bfc6c8308488b458a.html
+      Inspeccionando: https://www.elmundo.es/television/2026/11/09/6af24135e4d4d805368b45a4.html
+      Inspeccionando: https://www.elmundo.es/television/2026/11/10/6af2c467fc6c8398168b4584.html
+      Inspeccionando: https://www.elmundo.es/opinion/2026/11/10/6af1f70921efa0a7258b45aa.html
+      Inspeccionando: https://www.elmundo.es/economia/2026/11/10/6af1e473e4d4d805368b458b.html
+      Inspeccionando: https://www.elmundo.es/madrid/2026/11/10/6af2b45cfdddff60378b4587.html
+      Inspeccionando: https://www.elmundo.es/cataluna/2026/11/10/6af2b73be4d4d8e6268b4596.html
+      Inspeccionando: https://www.elmundo.es/espana/2026/11/10/6af2c4acfc6c83526d8b457f.html
+      Inspeccionando: https://www.elmundo.es/metropoli/gastronomia/2026/11/10/6af1bf9be85ece64448b4570.html
+      Inspeccionando: https://www.elmundo.es/madrid/2026/11/10/6aea3925e4d4d816588b45c8.html
+      Inspeccionando: https://www.elmundo.es/yodona/belleza/2026/11/10/6ae38997e85ece2e178b458b.html
+      Inspeccionando: https://www.elmundo.es/yodona/moda/2026/11/10/6aeb116cfc6c830f738b45af.html
+      Inspeccionando: https://www.elmundo.es/yodona/actualidad/2026/11/10/6aec5f49e85ecebb458b4585.html
+      Inspeccionando: https://www.elmundo.es/como/2026/11/10/6af1dfb5fdddff244a8b457d.html
+      Inspeccionando: https://www.elmundo.es/como/2026/11/10/6af21d8dfc6c8332648b4579.html
+      Inspeccionando: https://www.elmundo.es/como/2026/11/10/6af1e4ebe85ece0c4a8b4570.html
+      Inspeccionando: https://www.elmundo.es/elecciones/elecciones-generales.html
+      Inspeccionando: https://www.elmundo.es/traductor/
+      Inspeccionando: https://www.elmundo.es/economia/bolsa/indices/ibex35_I.IB.html
+      Inspeccionando: https://www.elmundo.es/television/programacion-tv/
+      Inspeccionando: https://www.elmundo.es/loterias/loteria-navidad/comprobar-loteria.html
+      Inspeccionando: https://www.elmundo.es/loterias/loteria-del-nino/comprobar-premio.html
+      Inspeccionando: https://www.elmundo.es/
+      Inspeccionando: https://www.elmundo.es?intcmp=MENUMIGA01&s_kw=portada
+      Inspeccionando: https://www.elmundo.es
+      Inspeccionando: https://www.elmundo.es/suscripciones/
+      Inspeccionando: https://www.elmundo.es/espana.html
+      Inspeccionando: https://www.elmundo.es/madrid.html
+      Inspeccionando: https://www.elmundo.es/andalucia.html
+      Inspeccionando: https://www.elmundo.es/andalucia/sevilla.html
+      Inspeccionando: https://www.elmundo.es/andalucia/malaga.html
+      Inspeccionando: https://www.elmundo.es/aragon.html
+      Inspeccionando: https://www.elmundo.es/baleares.html
+      Inspeccionando: https://www.elmundo.es/baleares/ibiza.html
+      Inspeccionando: https://www.elmundo.es/cataluna.html
+      Inspeccionando: https://www.elmundo.es/comunidad-valenciana.html
+      Inspeccionando: https://www.elmundo.es/comunidad-valenciana/valencia.html
+      Inspeccionando: https://www.elmundo.es/comunidad-valenciana/alicante.html
+      Inspeccionando: https://castellonaldia.elmundo.es/
+      Inspeccionando: https://www.elmundo.es/galicia.html
+      Inspeccionando: https://www.elmundo.es/extremadura.html
+      Inspeccionando: https://www.elmundo.es/murcia.html
+      Inspeccionando: https://www.elmundo.es/pais-vasco.html
+      Inspeccionando: https://www.elmundo.es/espana/encuestas.html
+      Inspeccionando: https://www.elmundo.es/opinion.html
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/010-cojo un periodico.py", line 46, in <module>
+    inspecciona(url)
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/010-cojo un periodico.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/010-cojo un periodico.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/010-cojo un periodico.py", line 34, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/010-cojo un periodico.py", line 19, in inspecciona
+    time.sleep(2)
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

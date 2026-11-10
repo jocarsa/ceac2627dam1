@@ -1,0 +1,8 @@
+Datetime: 2026-11-10T08:40:13.995Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 018-le\ paso\ mi\ web\ a\ la\ ia.py
+
+Result:
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

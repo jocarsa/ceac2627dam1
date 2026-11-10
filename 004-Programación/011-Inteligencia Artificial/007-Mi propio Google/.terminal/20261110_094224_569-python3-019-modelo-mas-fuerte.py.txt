@@ -1,0 +1,26 @@
+Datetime: 2026-11-10T08:42:24.569Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 019-modelo\ mas\ fuerte.py
+
+Result:
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/019-modelo mas fuerte.py", line 9
+    pregunta = "Resume esta web en un solo párrafo: "+contenido.text+" - Importante, solo quiero un párrafo de texto como resumen.		# Elevo un prompt
+                                                                     ^
+SyntaxError: unterminated string literal (detected at line 9)
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+    return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 144, in apport_excepthook
+    os.open(pr_filename, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o640), "wb"
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/var/crash/_var_www_html_ceac2627dam1_004-Programación_011-Inteligencia Artificial_007-Mi propio Google_019-modelo mas fuerte.py.1000.crash'
+
+Original exception was:
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/019-modelo mas fuerte.py", line 9
+    pregunta = "Resume esta web en un solo párrafo: "+contenido.text+" - Importante, solo quiero un párrafo de texto como resumen.		# Elevo un prompt
+                                                                     ^
+SyntaxError: unterminated string literal (detected at line 9)
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

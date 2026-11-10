@@ -1,0 +1,216 @@
+Datetime: 2026-11-10T07:59:12.774Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 008-timeout\ y\ recursivo.py
+
+Result:
+Inspeccionando: https://josevicentecarratala.com
+  Inspeccionando: https://josevicentecarratala.com/
+    Inspeccionando: https://josevicentecarratala.com/?category=desarrollo+web
+      Inspeccionando: https://josevicentecarratala.com/?category=python
+      Inspeccionando: https://josevicentecarratala.com/?category=programaci%C3%B3n
+      Inspeccionando: https://josevicentecarratala.com/?category=bases+de+datos
+      Inspeccionando: https://josevicentecarratala.com/?category=modelado+3d
+      Inspeccionando: https://josevicentecarratala.com/?category=javascript
+      Inspeccionando: https://josevicentecarratala.com/?category=css
+      Inspeccionando: https://josevicentecarratala.com/?category=html
+      Inspeccionando: https://josevicentecarratala.com/?category=seguridad
+      Inspeccionando: https://josevicentecarratala.com/?category=php
+      Inspeccionando: https://josevicentecarratala.com/?category=blender
+      Inspeccionando: https://josevicentecarratala.com/?category=dise%C3%B1o+web
+      Inspeccionando: https://josevicentecarratala.com/?category=desarrollo+de+software
+      Inspeccionando: https://josevicentecarratala.com/?category=wordpress
+      Inspeccionando: https://josevicentecarratala.com/?category=sql
+      Inspeccionando: https://facebook.com/carratala
+      Inspeccionando: https://www.instagram.com/jvcarratala/
+      Inspeccionando: https://github.com/jocarsa
+      Inspeccionando: https://www.linkedin.com/in/jvcarratala/
+      Inspeccionando: https://wa.me/34620891718
+      Inspeccionando: https://www.youtube.com/@VicenteCarratala
+      Inspeccionando: https://www.amazon.es/s?k=jose+vicente+carratala+sanchis&i=stripbooks&__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1005B2W4SHW3M&sprefix=jose+vicente+carratala+sanch%2Cstripbooks%2C268&ref=nb_sb_noss_1
+Error: 503 Server Error: Service Unavailable for url: https://www.amazon.es/s?k=jose+vicente+carratala+sanchis&i=stripbooks&__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1005B2W4SHW3M&sprefix=jose+vicente+carratala+sanch%2Cstripbooks%2C268&ref=nb_sb_noss_1
+      Inspeccionando: https://comoprogramar.es/
+Error: HTTPSConnectionPool(host='comoprogramar.es', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1000)')))
+      Inspeccionando: https://cursoia.es/
+      Inspeccionando: https://screensaver.es/
+      Inspeccionando: https://cursoia.es
+      Inspeccionando: https://josevicentecarratala.com/?section=blog
+      Inspeccionando: https://josevicentecarratala.com/?section=projects
+      Inspeccionando: https://josevicentecarratala.com/?section=contact
+      Inspeccionando: https://josevicentecarratala.com/articulo/2722/como-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2722%2Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos&text=C%C3%B3mo+Utilizar+el+Tag+%3Ctextarea%3E+para+Recoger+Comentarios+Longos+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2722%2Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2722%2Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F2722%252Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2722%2Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Utilizar+el+Tag+%3Ctextarea%3E+para+Recoger+Comentarios+Longos+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2722%2Fcomo-utilizar-el-tag-textarea-para-recoger-comentarios-longos
+      Inspeccionando: https://josevicentecarratala.com/articulo/5230/como-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5230%2Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores&text=C%C3%B3mo+Utilizar+console.table%28%29+Para+Mejorar+La+Depuraci%C3%B3n+En+Navegadores+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5230%2Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5230%2Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F5230%252Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5230%2Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Utilizar+console.table%28%29+Para+Mejorar+La+Depuraci%C3%B3n+En+Navegadores+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5230%2Fcomo-utilizar-console-table-para-mejorar-la-depuracion-en-navegadores
+      Inspeccionando: https://josevicentecarratala.com/articulo/613/como-declarar-y-acceder-a-matrices-bidimensionales-en-php
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F613%2Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php&text=C%C3%B3mo+declarar+y+acceder+a+matrices+bidimensionales+en+PHP+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F613%2Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F613%2Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F613%252Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F613%2Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+declarar+y+acceder+a+matrices+bidimensionales+en+PHP+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F613%2Fcomo-declarar-y-acceder-a-matrices-bidimensionales-en-php
+      Inspeccionando: https://josevicentecarratala.com/articulo/700/como-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F700%2Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web&text=C%C3%B3mo+utilizar+eficazmente+el+editor+de+CSS+en+WordPress+para+personalizar+tu+sitio+web+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F700%2Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F700%2Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F700%252Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F700%2Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+utilizar+eficazmente+el+editor+de+CSS+en+WordPress+para+personalizar+tu+sitio+web+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F700%2Fcomo-utilizar-eficazmente-el-editor-de-css-en-wordpress-para-personalizar-tu-sitio-web
+      Inspeccionando: https://josevicentecarratala.com/articulo/5832/integrar-componentes-personalizados-en-react-con-jsx
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5832%2Fintegrar-componentes-personalizados-en-react-con-jsx&text=Integrar+Componentes+Personalizados+en+React+con+JSX+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5832%2Fintegrar-componentes-personalizados-en-react-con-jsx
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5832%2Fintegrar-componentes-personalizados-en-react-con-jsx
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F5832%252Fintegrar-componentes-personalizados-en-react-con-jsx
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5832%2Fintegrar-componentes-personalizados-en-react-con-jsx
+      Inspeccionando: https://wa.me/?text=Integrar+Componentes+Personalizados+en+React+con+JSX+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5832%2Fintegrar-componentes-personalizados-en-react-con-jsx
+      Inspeccionando: https://josevicentecarratala.com/articulo/5716/como-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5716%2Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo&text=C%C3%B3mo+Crear+un+Proyecto+NUEVO+en+tu+Entorno+de+Desarrollo+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5716%2Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5716%2Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F5716%252Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5716%2Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Crear+un+Proyecto+NUEVO+en+tu+Entorno+de+Desarrollo+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5716%2Fcomo-crear-un-proyecto-nuevo-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://josevicentecarratala.com/articulo/1414/como-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1414%2Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad&text=C%C3%B3mo+Utilizar+el+Coloreado+del+Codigo+en+Entornos+de+Desarrollo+para+Mejorar+la+Productividad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1414%2Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1414%2Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F1414%252Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1414%2Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Utilizar+el+Coloreado+del+Codigo+en+Entornos+de+Desarrollo+para+Mejorar+la+Productividad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1414%2Fcomo-utilizar-el-coloreado-del-codigo-en-entornos-de-desarrollo-para-mejorar-la-productividad
+      Inspeccionando: https://josevicentecarratala.com/articulo/5676/iniciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5676%2Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas&text=Iniciando+el+Servidor+de+Desarrollo%3A+Un+Paso+Crucial+para+Pruebas+R%C3%A1pidas+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5676%2Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5676%2Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F5676%252Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5676%2Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+      Inspeccionando: https://wa.me/?text=Iniciando+el+Servidor+de+Desarrollo%3A+Un+Paso+Crucial+para+Pruebas+R%C3%A1pidas+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5676%2Finiciando-el-servidor-de-desarrollo-un-paso-crucial-para-pruebas-rapidas
+      Inspeccionando: https://josevicentecarratala.com/articulo/384/como-usar-el-metodo-append-para-anadir-contenido-en-html
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F384%2Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html&text=C%C3%B3mo+usar+el+m%C3%A9todo+append+para+a%C3%B1adir+contenido+en+HTML+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F384%2Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F384%2Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F384%252Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F384%2Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+usar+el+m%C3%A9todo+append+para+a%C3%B1adir+contenido+en+HTML+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F384%2Fcomo-usar-el-metodo-append-para-anadir-contenido-en-html
+      Inspeccionando: https://josevicentecarratala.com/articulo/3043/como-mejorar-la-apariencia-de-un-formulario-html-con-css
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3043%2Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css&text=C%C3%B3mo+mejorar+la+apariencia+de+un+formulario+HTML+con+CSS+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3043%2Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3043%2Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F3043%252Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3043%2Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+mejorar+la+apariencia+de+un+formulario+HTML+con+CSS+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3043%2Fcomo-mejorar-la-apariencia-de-un-formulario-html-con-css
+      Inspeccionando: https://josevicentecarratala.com/?section=blog&category=desarrollo+web&offset=10
+    Inspeccionando: https://josevicentecarratala.com/articulo/4645/como-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://www.amazon.com/dp/B0F9B5MGB2
+Error: 500 Server Error: Internal Server Error for url: https://www.amazon.com/dp/B0F9B5MGB2
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F4645%2Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo&text=C%C3%B3mo+Distinguir+entre+Python+y+Python3+en+tu+Entorno+de+Desarrollo+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F4645%2Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F4645%2Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F4645%252Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F4645%2Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Distinguir+entre+Python+y+Python3+en+tu+Entorno+de+Desarrollo+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F4645%2Fcomo-distinguir-entre-python-y-python3-en-tu-entorno-de-desarrollo
+    Inspeccionando: https://josevicentecarratala.com/articulo/2593/como-elegir-una-fuente-legible-para-tu-diseno-web
+      Inspeccionando: https://www.youtube.com/watch?v=XxuJ_uvdhpU
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2593%2Fcomo-elegir-una-fuente-legible-para-tu-diseno-web&text=C%C3%B3mo+elegir+una+fuente+legible+para+tu+dise%C3%B1o+web+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2593%2Fcomo-elegir-una-fuente-legible-para-tu-diseno-web
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2593%2Fcomo-elegir-una-fuente-legible-para-tu-diseno-web
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F2593%252Fcomo-elegir-una-fuente-legible-para-tu-diseno-web
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2593%2Fcomo-elegir-una-fuente-legible-para-tu-diseno-web
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+elegir+una+fuente+legible+para+tu+dise%C3%B1o+web+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2593%2Fcomo-elegir-una-fuente-legible-para-tu-diseno-web
+    Inspeccionando: https://josevicentecarratala.com/articulo/578/como-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+      Inspeccionando: https://www.youtube.com/watch?v=LDVOFXIDvrw
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F578%2Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos&text=C%C3%B3mo+Distribuir+Pilas+Correctamente+para+Un+Sistemas+Autom%C3%A1ticos+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F578%2Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F578%2Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F578%252Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F578%2Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Distribuir+Pilas+Correctamente+para+Un+Sistemas+Autom%C3%A1ticos+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F578%2Fcomo-distribuir-pilas-correctamente-para-un-sistemas-automaticos
+    Inspeccionando: https://josevicentecarratala.com/articulo/1496/como-configurar-correctamente-la-ventana-de-parametros-en-blender
+      Inspeccionando: https://www.youtube.com/watch?v=sXRFvp5nbwE
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1496%2Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender&text=C%C3%B3mo+Configurar+Correctamente+la+Ventana+de+Par%C3%A1metros+en+Blender+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1496%2Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1496%2Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F1496%252Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1496%2Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Configurar+Correctamente+la+Ventana+de+Par%C3%A1metros+en+Blender+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F1496%2Fcomo-configurar-correctamente-la-ventana-de-parametros-en-blender
+    Inspeccionando: https://josevicentecarratala.com/articulo/3906/mariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+      Inspeccionando: https://www.amazon.com/dp/B0DK5474F1
+Error: 503 Server Error: Service Unavailable for url: https://www.amazon.com/dp/B0DK5474F1
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3906%2Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad&text=MariaDB%3A+Una+Opci%C3%B3n+Innovadora+y+Controlada+por+la+Comunidad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3906%2Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3906%2Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F3906%252Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3906%2Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+      Inspeccionando: https://wa.me/?text=MariaDB%3A+Una+Opci%C3%B3n+Innovadora+y+Controlada+por+la+Comunidad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F3906%2Fmariadb-una-opcion-innovadora-y-controlada-por-la-comunidad
+    Inspeccionando: https://josevicentecarratala.com/articulo/2684/como-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+      Inspeccionando: https://www.youtube.com/watch?v=_uRNt0WSQGQ
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2684%2Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente&text=C%C3%B3mo+ajustar+las+unidades+en+Blender+para+trabajar+m%C3%A1s+eficientemente+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2684%2Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2684%2Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F2684%252Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2684%2Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+ajustar+las+unidades+en+Blender+para+trabajar+m%C3%A1s+eficientemente+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F2684%2Fcomo-ajustar-las-unidades-en-blender-para-trabajar-mas-eficientemente
+    Inspeccionando: https://josevicentecarratala.com/articulo/135/como-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+      Inspeccionando: https://www.youtube.com/watch?v=4YNDmzftbZg
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F135%2Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad&text=C%C3%B3mo+controlar+eficientemente+la+interfaz+de+Unreal+Engine+para+maximizar+productividad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F135%2Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F135%2Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F135%252Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F135%2Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+controlar+eficientemente+la+interfaz+de+Unreal+Engine+para+maximizar+productividad+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F135%2Fcomo-controlar-eficientemente-la-interfaz-de-unreal-engine-para-maximizar-productividad
+    Inspeccionando: https://josevicentecarratala.com/?section=blog&offset=10
+      Inspeccionando: https://josevicentecarratala.com/articulo/379/como-formular-fechas-en-php-usando-funciones-predefinidas
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F379%2Fcomo-formular-fechas-en-php-usando-funciones-predefinidas&text=C%C3%B3mo+Formular+Fechas+en+PHP+Usando+Funciones+Predefinidas+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F379%2Fcomo-formular-fechas-en-php-usando-funciones-predefinidas
+      Inspeccionando: https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F379%2Fcomo-formular-fechas-en-php-usando-funciones-predefinidas
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2FshareArticle%2F%3Furl%3Dhttps%253A%252F%252Fjosevicentecarratala.com%252Farticulo%252F379%252Fcomo-formular-fechas-en-php-usando-funciones-predefinidas
+      Inspeccionando: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F379%2Fcomo-formular-fechas-en-php-usando-funciones-predefinidas
+      Inspeccionando: https://wa.me/?text=C%C3%B3mo+Formular+Fechas+en+PHP+Usando+Funciones+Predefinidas+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F379%2Fcomo-formular-fechas-en-php-usando-funciones-predefinidas
+      Inspeccionando: https://josevicentecarratala.com/articulo/5429/como-implementar-un-patron-de-diseno-para-mejorar-la-legibilidad-del-codigo
+      Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5429%2Fcomo-implementar-un-patron-de-diseno-para-mejorar-la-legibilidad-del-codigo&text=C%C3%B3mo+implementar+un+patr%C3%B3n+de+dise%C3%B1o+para+mejorar+la+legibilidad+del+c%C3%B3digo+-+https%3A%2F%2Fjosevicentecarratala.com%2Farticulo%2F5429%2Fcomo-implementar-un-patron-de-diseno-para-mejorar-la-legibilidad-del-codigo
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/008-timeout y recursivo.py", line 41, in <module>
+    inspecciona(url)
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/008-timeout y recursivo.py", line 29, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/008-timeout y recursivo.py", line 29, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/008-timeout y recursivo.py", line 29, in inspecciona
+    inspecciona(
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/008-timeout y recursivo.py", line 15, in inspecciona
+    contenido = requests.get(url, timeout=10)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connection.py", line 461, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1252, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

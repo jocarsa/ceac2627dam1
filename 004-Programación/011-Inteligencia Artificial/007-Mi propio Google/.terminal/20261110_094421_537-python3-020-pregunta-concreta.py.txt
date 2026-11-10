@@ -1,0 +1,8 @@
+Datetime: 2026-11-10T08:44:21.537Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 020-pregunta\ concreta.py
+
+Result:
+Sí.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

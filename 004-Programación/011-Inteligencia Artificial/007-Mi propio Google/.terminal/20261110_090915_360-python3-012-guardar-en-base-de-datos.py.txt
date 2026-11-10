@@ -1,0 +1,9 @@
+Datetime: 2026-11-10T08:09:15.360Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 012-guardar\ en\ base\ de\ datos.py
+
+Result:
+Inspeccionando: https://elmundo.es
+Error: 404 Client Error: Not Found for url: https://www.elmundo.es/
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

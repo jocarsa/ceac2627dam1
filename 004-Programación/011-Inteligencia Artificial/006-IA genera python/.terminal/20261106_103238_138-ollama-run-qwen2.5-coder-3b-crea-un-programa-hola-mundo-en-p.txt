@@ -1,0 +1,8 @@
+Datetime: 2026-11-06T09:32:38.138Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: ollama run qwen2.5-coder:3b "crea un programa hola mundo en python"
+
+Result:
+ollama run qwen2.5-coder:3b "crea un programa hola mundo en python"
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera p
+ython$ 

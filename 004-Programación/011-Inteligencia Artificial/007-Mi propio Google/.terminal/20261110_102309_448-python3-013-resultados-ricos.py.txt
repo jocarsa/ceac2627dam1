@@ -1,0 +1,13 @@
+Datetime: 2026-11-10T09:23:09.448Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 013-resultados\ ricos.py
+
+Result:
+Introduce la url del punto de entrada: ^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/013-resultados ricos.py", line 156, in <module>
+    url = input("Introduce la url del punto de entrada: ") # Indica la página inicial
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteli
+gencia Artificial/007-Mi propio Google$ 

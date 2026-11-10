@@ -1,0 +1,12 @@
+Datetime: 2026-11-05T07:55:48.285Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL
+Command: python3 004-ahora\ interactivo.py
+
+Result:
+
+SQL para contar cuantos clientes tengo:
+```
+SELECT COUNT(*) FROM clientes;
+```
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011
+-Inteligencia Artificial/005-IA y SQL$ 

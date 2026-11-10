@@ -1,0 +1,8 @@
+Datetime: 2026-11-06T09:55:08.491Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 006-ia\ con\ ia.py
+
+Result:
+Archivo miprograma.py generado correctamente.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

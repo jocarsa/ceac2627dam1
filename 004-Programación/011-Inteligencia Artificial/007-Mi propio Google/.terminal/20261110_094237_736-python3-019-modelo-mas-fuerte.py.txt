@@ -1,0 +1,8 @@
+Datetime: 2026-11-10T08:42:37.736Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 019-modelo\ mas\ fuerte.py
+
+Result:
+La página web de JOCARSA presenta soluciones tecnológicas para empresas, incluyendo desarrollo a medida, software SaaS, IA como servicio, servicios gestionados, consultoría tecnológica y formación empresarial. La página también incluye ejemplos de casos de éxito, testimonios de clientes, información sobre las tecnologías que utilizan y un formulario de contacto para hacer consultas.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

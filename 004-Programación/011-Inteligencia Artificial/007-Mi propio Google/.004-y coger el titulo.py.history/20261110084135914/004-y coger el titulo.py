@@ -1,0 +1,13 @@
+import requests
+from lxml import html
+
+url = "https://jocarsa.com"
+
+contenido = requests.get(url, timeout=10)
+contenido.raise_for_status()
+
+arbol = html.fromstring(contenido.content)
+
+titulo = arbol.xpath("//title/text()")
+
+print(titulo[0].strip() if titulo else "Sin título")

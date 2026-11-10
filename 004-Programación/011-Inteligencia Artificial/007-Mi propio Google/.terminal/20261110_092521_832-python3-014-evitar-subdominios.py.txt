@@ -1,0 +1,36 @@
+Datetime: 2026-11-10T08:25:21.832Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 014-evitar\ subdominios.py
+
+Result:
+Páginas existentes: 102
+Dominios existentes: 43
+Inspeccionando: https://www.ceac.es/
+Exploración finalizada
+Traceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/014-evitar subdominios.py", line 321, in <module>
+    inspecciona()                                          # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/014-evitar subdominios.py", line 279, in inspecciona
+    cursor.execute("""                         # Inserta la página en SQLite
+sqlite3.OperationalError: unrecognized token: "#"
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 228, in partial_apport_excepthook
+    return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 144, in apport_excepthook
+    os.open(pr_filename, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o640), "wb"
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '/var/crash/_var_www_html_ceac2627dam1_004-Programación_011-Inteligencia Artificial_007-Mi propio Google_014-evitar subdominios.py.1000.crash'
+
+Original exception was:
+Traceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/014-evitar subdominios.py", line 321, in <module>
+    inspecciona()                                          # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/014-evitar subdominios.py", line 279, in inspecciona
+    cursor.execute("""                         # Inserta la página en SQLite
+sqlite3.OperationalError: unrecognized token: "#"
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

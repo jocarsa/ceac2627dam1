@@ -1,0 +1,15 @@
+Datetime: 2026-11-10T08:00:50.568Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 009-dormimos\ un\ poco.py
+
+Result:
+Inspeccionando: https://josevicentecarratala.com
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 46, in <module>
+    inspecciona(url)
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/009-dormimos un poco.py", line 19, in inspecciona
+    time.sleep(2)
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

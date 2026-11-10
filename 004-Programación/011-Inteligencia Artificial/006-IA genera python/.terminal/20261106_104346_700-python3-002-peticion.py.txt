@@ -1,0 +1,19 @@
+Datetime: 2026-11-06T09:43:46.700Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 002-peticion.py
+
+Result:
+
+```
+def calcular_iva(precio):
+    return precio * 0.21
+```
+Ejemplo de uso:
+```
+precio = float(input("Ingrese el precio del producto: "))
+iva = calcular_iva(precio)
+print("El precio con IVA es de:", iva)
+```
+Nota: Este código asume que el precio del producto es un número decimal. Si el precio es un número entero, debe convertirse a un número decimal antes de pasarlo a la función `calcular_iva`.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

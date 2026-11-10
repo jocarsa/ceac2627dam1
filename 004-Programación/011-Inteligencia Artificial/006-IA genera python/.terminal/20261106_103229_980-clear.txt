@@ -1,0 +1,7 @@
+Datetime: 2026-11-06T09:32:29.980Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: clear
+
+Result:
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera p
+ython$ 

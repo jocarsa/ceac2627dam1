@@ -1,0 +1,22 @@
+Datetime: 2026-11-06T09:50:11.947Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 miprograma.py
+
+Result:
+ * Serving Flask app 'miprograma'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 154-183-378
+127.0.0.1 - - [06/Nov/2026 10:49:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Nov/2026 10:49:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Nov/2026 10:49:45] "POST / HTTP/1.1" 200 -
+ * Detected change in '/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python/005-ahora le pongo css.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 154-183-378
+^Cjosevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

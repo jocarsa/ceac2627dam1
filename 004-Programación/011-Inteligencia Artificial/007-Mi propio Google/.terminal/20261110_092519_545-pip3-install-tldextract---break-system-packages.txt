@@ -1,0 +1,21 @@
+Datetime: 2026-11-10T08:25:19.545Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: pip3 install tldextract --break-system-packages
+
+Result:
+Defaulting to user installation because normal site-packages is not writeable
+Collecting tldextract
+  Downloading tldextract-5.4.0-py3-none-any.whl.metadata (9.2 kB)
+Requirement already satisfied: idna in /usr/lib/python3/dist-packages (from tldextract) (3.6)
+Requirement already satisfied: requests>=2.1.0 in /usr/local/lib/python3.12/dist-packages (from tldextract) (2.32.3)
+Requirement already satisfied: requests-file>=1.4 in /usr/lib/python3/dist-packages (from tldextract) (1.5.1)
+Requirement already satisfied: filelock>=3.0.8 in /usr/lib/python3/dist-packages (from tldextract) (3.13.1)
+Requirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.12/dist-packages (from requests>=2.1.0->tldextract) (3.4.0)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/lib/python3/dist-packages (from requests>=2.1.0->tldextract) (2.0.7)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/lib/python3/dist-packages (from requests>=2.1.0->tldextract) (2023.11.17)
+Downloading tldextract-5.4.0-py3-none-any.whl (107 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0.0/107.5 kB ? eta -:--:--   ━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30.7/107.5 kB 2.7 MB/s eta 0:00:01   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╺━ 102.4/107.5 kB 1.6 MB/s eta 0:00:01   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 107.5/107.5 kB 1.6 MB/s eta 0:00:00
+Installing collected packages: tldextract
+Successfully installed tldextract-5.4.0
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

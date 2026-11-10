@@ -1,0 +1,10 @@
+Datetime: 2026-11-10T08:29:35.990Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 016-respetuoso.py
+
+Result:
+Páginas existentes: 217
+Dominios existentes: 98
+Exploración finalizada
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

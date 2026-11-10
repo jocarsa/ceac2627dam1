@@ -1,0 +1,544 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jocarsa | consultas IA</title>
+
+<style>
+:root {
+    --fondo: #f5f7fb;
+    --panel: #ffffff;
+    --texto: #243247;
+    --muted: #738095;
+    --borde: #e4e9f0;
+    --acento: #3b82f6;
+    --suave: #eff6ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    height: 100dvh;
+}
+
+aside {
+    background: #172338;
+    color: white;
+    padding: 24px 16px;
+    overflow-y: auto;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.logo span { color: #87cefa; }
+
+aside h3 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #95a6c0;
+}
+
+.historial-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    color: #dce5f3;
+    padding: 12px;
+    margin: 4px 0;
+    border-radius: 9px;
+    cursor: pointer;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.historial-item:hover {
+    background: #2a3b56;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+header {
+    background: white;
+    padding: 17px 28px;
+    border-bottom: 1px solid var(--borde);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header strong { font-size: 16px; }
+
+.modelo {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.contenido {
+    flex: 1;
+    overflow-y: auto;
+    padding: 28px;
+}
+
+.bienvenida {
+    max-width: 650px;
+    margin: 10vh auto 0;
+    text-align: center;
+}
+
+.bienvenida h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.bienvenida p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.ejemplos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.ejemplos button {
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    color: var(--texto);
+}
+
+.ejemplos button:hover {
+    border-color: var(--acento);
+    background: var(--suave);
+}
+
+.consulta {
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.pregunta {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.tarjeta {
+    background: var(--panel);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #17233808;
+}
+
+.tarjeta-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--borde);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sql {
+    padding: 20px;
+    background: #172338;
+    color: #c8e7ff;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+.tabla-scroll {
+    overflow: auto;
+    max-height: 55vh;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+th {
+    position: sticky;
+    top: 0;
+    background: #f2f6fc;
+    padding: 13px 17px;
+    color: #52647d;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+td {
+    padding: 12px 17px;
+    border-top: 1px solid var(--borde);
+    white-space: nowrap;
+}
+
+tr:hover td {
+    background: #f7faff;
+}
+
+.total {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+button {
+    font: inherit;
+}
+
+.btn {
+    border: 1px solid var(--borde);
+    background: white;
+    padding: 7px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn:hover { background: var(--suave); }
+
+.prompt-area {
+    padding: 15px 28px 22px;
+    background: linear-gradient(
+        transparent, var(--fondo) 20%
+    );
+}
+
+.prompt {
+    max-width: 1100px;
+    margin: auto;
+    background: white;
+    border: 1px solid var(--borde);
+    border-radius: 17px;
+    box-shadow: 0 5px 25px #17233812;
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+    gap: 10px;
+}
+
+textarea {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    resize: none;
+    font: inherit;
+    padding: 12px;
+    max-height: 150px;
+}
+
+.enviar {
+    background: var(--acento);
+    color: white;
+    border: 0;
+    border-radius: 11px;
+    padding: 13px 19px;
+    cursor: pointer;
+}
+
+.enviar:disabled {
+    opacity: .5;
+    cursor: wait;
+}
+
+.estado {
+    max-width: 1100px;
+    margin: 0 auto 8px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.error {
+    padding: 20px;
+    background: #fff1f2;
+    color: #be123c;
+    border-radius: 12px;
+}
+
+@media(max-width: 750px) {
+    .layout { grid-template-columns: 1fr; }
+    aside { display: none; }
+    header, .contenido { padding: 18px; }
+    .prompt-area { padding: 12px; }
+    .bienvenida h1 { font-size: 23px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="layout">
+
+<aside>
+    <div class="logo">jocarsa <span>| consultas IA</span></div>
+    <h3>Historial de consultas</h3>
+    <div id="historial"></div>
+</aside>
+
+<main>
+    <header>
+        <strong>Consultas inteligentes</strong>
+        <span class="modelo">{{ modelo }} · SQLite</span>
+    </header>
+
+    <div class="contenido" id="contenido">
+        <div class="bienvenida" id="bienvenida">
+            <h1>¿Qué quieres saber de tus datos?</h1>
+            <p>
+                Consulta tu base de datos utilizando lenguaje natural.
+                La inteligencia artificial generará SQL y presentará
+                los resultados automáticamente.
+            </p>
+
+            <div class="ejemplos">
+                <button onclick="ejemplo('Muéstrame todos los clientes')">
+                    Todos los clientes
+                </button>
+                <button onclick="ejemplo('Clientes de Valencia')">
+                    Clientes de Valencia
+                </button>
+                <button onclick="ejemplo('Cuántos clientes hay por provincia')">
+                    Clientes por provincia
+                </button>
+                <button onclick="ejemplo('Los 10 primeros clientes ordenados por apellido')">
+                    Primeros 10 clientes
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="prompt-area">
+        <div class="estado" id="estado"></div>
+
+        <form class="prompt" id="formulario">
+            <textarea
+                id="pregunta"
+                rows="1"
+                placeholder="Pregunta algo sobre tu base de datos..."
+                required
+            ></textarea>
+            <button class="enviar" id="enviar" type="submit">
+                Consultar
+            </button>
+        </form>
+    </div>
+</main>
+
+</div>
+
+<script>
+const contenido = document.getElementById("contenido");
+const historial = document.getElementById("historial");
+const pregunta = document.getElementById("pregunta");
+const enviar = document.getElementById("enviar");
+const estado = document.getElementById("estado");
+
+let consultas = [];
+
+function ejemplo(texto) {
+    pregunta.value = texto;
+    document.getElementById("formulario").requestSubmit();
+}
+
+function crearElemento(etiqueta, texto, clase) {
+    const elemento = document.createElement(etiqueta);
+    if (texto !== undefined) elemento.textContent = texto;
+    if (clase) elemento.className = clase;
+    return elemento;
+}
+
+function tarjeta(titulo) {
+    const contenedor = crearElemento("div", "", "tarjeta");
+    const cabecera = crearElemento(
+        "div", titulo, "tarjeta-cabecera"
+    );
+    contenedor.appendChild(cabecera);
+    return { contenedor, cabecera };
+}
+
+function mostrarResultado(datos) {
+    document.getElementById("bienvenida")?.remove();
+
+    const bloque = crearElemento("section", "", "consulta");
+    bloque.appendChild(
+        crearElemento("div", datos.pregunta, "pregunta")
+    );
+
+    const sqlCard = tarjeta("SQL generado");
+
+    const copiar = crearElemento("button", "Copiar SQL", "btn");
+    copiar.type = "button";
+    copiar.onclick = () => navigator.clipboard.writeText(datos.sql);
+    sqlCard.cabecera.appendChild(copiar);
+
+    sqlCard.contenedor.appendChild(
+        crearElemento("div", datos.sql, "sql")
+    );
+    bloque.appendChild(sqlCard.contenedor);
+
+    const tablaCard = tarjeta("Resultados");
+
+    const total = crearElemento(
+        "span",
+        datos.total + " registros" +
+        (datos.limitado ? " · primeros 500" : ""),
+        "total"
+    );
+    tablaCard.cabecera.appendChild(total);
+
+    const scroll = crearElemento("div", "", "tabla-scroll");
+    const tabla = document.createElement("table");
+    const thead = document.createElement("thead");
+    const trCabecera = document.createElement("tr");
+
+    datos.columnas.forEach(columna => {
+        trCabecera.appendChild(crearElemento("th", columna));
+    });
+
+    thead.appendChild(trCabecera);
+    tabla.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+
+    datos.filas.forEach(fila => {
+        const tr = document.createElement("tr");
+
+        fila.forEach(valor => {
+            tr.appendChild(
+                crearElemento("td", valor === null ? "—" : String(valor))
+            );
+        });
+
+        tbody.appendChild(tr);
+    });
+
+    tabla.appendChild(tbody);
+    scroll.appendChild(tabla);
+    tablaCard.contenedor.appendChild(scroll);
+
+    if (datos.total === 0) {
+        tablaCard.contenedor.appendChild(
+            crearElemento("p", "No se encontraron registros.")
+        );
+    }
+
+    bloque.appendChild(tablaCard.contenedor);
+    contenido.appendChild(bloque);
+    contenido.scrollTop = contenido.scrollHeight;
+
+    consultas.push(datos);
+    actualizarHistorial();
+}
+
+function actualizarHistorial() {
+    historial.replaceChildren();
+
+    consultas.forEach((consulta, indice) => {
+        const boton = crearElemento(
+            "button",
+            consulta.pregunta,
+            "historial-item"
+        );
+
+        boton.title = consulta.pregunta;
+        boton.onclick = () => {
+            pregunta.value = consulta.pregunta;
+            pregunta.focus();
+        };
+
+        historial.appendChild(boton);
+    });
+}
+
+function mostrarError(mensaje) {
+    const error = crearElemento("div", mensaje, "error");
+    contenido.appendChild(error);
+    contenido.scrollTop = contenido.scrollHeight;
+}
+
+document.getElementById("formulario").addEventListener(
+    "submit",
+    async function(evento) {
+        evento.preventDefault();
+
+        const texto = pregunta.value.trim();
+        if (!texto) return;
+
+        enviar.disabled = true;
+        estado.textContent = "Generando SQL y consultando SQLite...";
+
+        try {
+            const respuesta = await fetch("/api/consultar", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ pregunta: texto })
+            });
+
+            const datos = await respuesta.json();
+
+            if (!respuesta.ok) {
+                throw new Error(datos.error || "Error desconocido");
+            }
+
+            mostrarResultado(datos);
+            pregunta.value = "";
+
+        } catch (error) {
+            mostrarError(error.message);
+        } finally {
+            enviar.disabled = false;
+            estado.textContent = "";
+            pregunta.focus();
+        }
+    }
+);
+
+pregunta.addEventListener("keydown", evento => {
+    if (evento.key === "Enter" && !evento.shiftKey) {
+        evento.preventDefault();
+        document.getElementById("formulario").requestSubmit();
+    }
+});
+</script>
+
+</body>
+</html>

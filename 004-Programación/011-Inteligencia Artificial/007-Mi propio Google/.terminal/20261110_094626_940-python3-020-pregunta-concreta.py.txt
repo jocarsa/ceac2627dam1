@@ -1,0 +1,10 @@
+Datetime: 2026-11-10T08:46:26.940Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 020-pregunta\ concreta.py
+
+Result:
+Si
+
+La página contiene un formulario de contacto que permite enviar una consulta de manera segura, lo cual indica que los datos proporcionados serán tratados con el fin de responder a la consulta solicitada.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

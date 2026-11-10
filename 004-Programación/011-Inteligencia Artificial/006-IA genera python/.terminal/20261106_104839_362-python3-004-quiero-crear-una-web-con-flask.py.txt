@@ -1,0 +1,48 @@
+Datetime: 2026-11-06T09:48:39.362Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 004-quiero\ crear\ una\ web\ con\ flask.py
+
+Result:
+```python
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+@app.route("/", methods=["GET", "POST"])
+def home():
+    if request.method == "POST":
+        precio = float(request.form["precio"])
+        iva = float(request.form["iva"])
+        precio_con_iva = precio * (1 + iva / 100)
+        return render_template("index.html", precio=precio, iva=iva, precio_con_iva=precio_con_iva)
+    return render_template("index.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)
+```
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora de IVA</title>
+</head>
+<body>
+    <h1>Calculadora de IVA</h1>
+    <form method="POST">
+        <label for="precio">Precio:</label>
+        <input type="number" name="precio" required>
+        <label for="iva">IVA:</label>
+        <input type="number" name="iva" required>
+        <input type="submit" value="Calcular">
+    </form>
+    {% if precio and iva and precio_con_iva %}
+        <p>Precio sin IVA: {{ precio }}</p>
+        <p>IVA: {{ iva }}%</p>
+        <p>Precio con IVA: {{ precio_con_iva }}</p>
+    {% endif %}
+</body>
+</html>
+```
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

@@ -1,0 +1,681 @@
+Datetime: 2026-11-10T08:36:10.199Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 016-respetuoso.py
+
+Result:
+Páginas existentes: 217
+Dominios existentes: 98
+Inspeccionando: https://blender.org/
+Esperando 1.82s para blender.org
+Inspeccionando: https://www.blender.org/
+Esperando 1.83s para www.blender.org
+Guardada: Blender - The Free and Open Source 3D Creation Software — blender.org
+Dominios: 99 | Páginas: 218 | Dominio actual: blender.org | Páginas del dominio: 1
+  Inspeccionando: https://youtu.be/mHrHLqQj7Ts?si=e3-vlpE50NSiUPWA
+Esperando 1.85s para youtu.be
+No permitido por robots.txt: https://khronos.org/
+  Inspeccionando: https://www.linuxfoundation.org/
+Esperando 1.70s para www.linuxfoundation.org
+  Guardada: Linux Foundation - Decentralized innovation, built with trust
+Dominios: 100 | Páginas: 219 | Dominio actual: linuxfoundation.org | Páginas del dominio: 1
+  Inspeccionando: https://openinventionnetwork.com/
+Esperando 1.70s para openinventionnetwork.com
+  Guardada: Home - Open Invention Network
+Dominios: 101 | Páginas: 220 | Dominio actual: openinventionnetwork.com | Páginas del dominio: 1
+  Inspeccionando: https://www.aswf.io/
+Esperando 1.68s para www.aswf.io
+  Guardada: Academy Software Foundation
+Dominios: 102 | Páginas: 221 | Dominio actual: aswf.io | Páginas del dominio: 1
+  Inspeccionando: https://mastodon.social/tags/geometrynodes
+Esperando 1.70s para mastodon.social
+  Guardada: Mastodon.social
+Dominios: 103 | Páginas: 222 | Dominio actual: mastodon.social | Páginas del dominio: 1
+  Inspeccionando: https://bsky.app/profile/blender.org
+Esperando 1.24s para bsky.app
+  Guardada: @blender.org on Bluesky
+Dominios: 104 | Páginas: 223 | Dominio actual: bsky.app | Páginas del dominio: 1
+No permitido por robots.txt: https://www.linkedin.com/company/blender-org/
+No permitido por robots.txt: https://space.bilibili.com/3546814074587443
+    Inspeccionando: https://app.lfx.dev/
+Esperando 0.97s para app.lfx.dev
+    Inspeccionando: https://linuxfoundation.smapply.io/
+Esperando 1.00s para linuxfoundation.smapply.io
+    Guardada: LF Event CFP Dashboard
+Dominios: 105 | Páginas: 224 | Dominio actual: smapply.io | Páginas del dominio: 1
+    Inspeccionando: https://openprofile.dev/
+Esperando 1.51s para openprofile.dev
+    Guardada: Individual Dashboard | The Linux Foundation
+Dominios: 106 | Páginas: 225 | Dominio actual: openprofile.dev | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/linuxfoundation
+No permitido por robots.txt: https://www.linkedin.com/company/208777
+    Inspeccionando: https://github.com/LF-Engineering
+Esperando 1.84s para github.com
+    Guardada: Linux Foundation Engineering · GitHub
+Dominios: 107 | Páginas: 226 | Dominio actual: github.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.linuxfoundation.jp/
+    Inspeccionando: https://linuxfoundation.eu/?hsLang=en
+Esperando 1.72s para linuxfoundation.eu
+    Guardada: Linux Foundation Europe
+Dominios: 108 | Páginas: 227 | Dominio actual: linuxfoundation.eu | Páginas del dominio: 1
+    Inspeccionando: https://www.cncf.io/
+Esperando 0.42s para www.cncf.io
+    Guardada: Cloud Native Computing Foundation
+Dominios: 109 | Páginas: 228 | Dominio actual: cncf.io | Páginas del dominio: 1
+    Inspeccionando: https://www.kernel.org/
+Esperando 1.82s para www.kernel.org
+    Guardada: The Linux Kernel Archives
+Dominios: 110 | Páginas: 229 | Dominio actual: kernel.org | Páginas del dominio: 1
+    Inspeccionando: https://openssf.org/?hsLang=en
+Esperando 1.79s para openssf.org
+    Guardada: Open Source Security Foundation – Linux Foundation Projects
+Dominios: 111 | Páginas: 230 | Dominio actual: openssf.org | Páginas del dominio: 1
+No permitido por robots.txt: https://finos.org/
+    Inspeccionando: https://lfnetworking.org/
+Esperando 1.62s para lfnetworking.org
+    Guardada: Home - LF Networking
+Dominios: 112 | Páginas: 231 | Dominio actual: lfnetworking.org | Páginas del dominio: 1
+    Inspeccionando: https://openjsf.org/
+Esperando 1.69s para openjsf.org
+    Guardada: A safe and modern home for JavaScript technologies | OpenJS Foundation
+Dominios: 113 | Páginas: 232 | Dominio actual: openjsf.org | Páginas del dominio: 1
+    Inspeccionando: https://riscv.org/
+Esperando 1.56s para riscv.org
+    Guardada: Home - RISC-V International
+Dominios: 114 | Páginas: 233 | Dominio actual: riscv.org | Páginas del dominio: 1
+No permitido por robots.txt: https://chipsalliance.org/
+    Inspeccionando: https://clusterduckprotocol.org/
+Esperando 1.31s para clusterduckprotocol.org
+    Guardada: The ClusterDuck Protocol
+Dominios: 115 | Páginas: 234 | Dominio actual: clusterduckprotocol.org | Páginas del dominio: 1
+    Inspeccionando: https://pixhawk.org/
+Esperando 1.44s para pixhawk.org
+    Guardada: Homepage - Pixhawk
+Dominios: 116 | Páginas: 235 | Dominio actual: pixhawk.org | Páginas del dominio: 1
+    Inspeccionando: https://openpowerfoundation.org/
+Esperando 0.73s para openpowerfoundation.org
+    Guardada: Home - OpenPOWER Foundation
+Dominios: 117 | Páginas: 236 | Dominio actual: openpowerfoundation.org | Páginas del dominio: 1
+No permitido por robots.txt: https://open19.org/
+    Inspeccionando: https://aomedia.org/
+Esperando 1.69s para aomedia.org
+    Guardada: Alliance for Open Media
+Dominios: 118 | Páginas: 237 | Dominio actual: aomedia.org | Páginas del dominio: 1
+    Inspeccionando: https://c2pa.org/
+Esperando 1.70s para c2pa.org
+    Guardada: C2PA | Verifying Media Content Sources
+Dominios: 119 | Páginas: 238 | Dominio actual: c2pa.org | Páginas del dominio: 1
+    Inspeccionando: https://3mf.io/
+Esperando 1.69s para 3mf.io
+    Guardada: 3MF Consortium – The File Format for 3D Printing
+Dominios: 120 | Páginas: 239 | Dominio actual: 3mf.io | Páginas del dominio: 1
+    Inspeccionando: https://margo.org/
+Esperando 1.70s para margo.org
+    Guardada: Margo - Edge interoperability for industrial automation ecosystems
+Dominios: 121 | Páginas: 240 | Dominio actual: margo.org | Páginas del dominio: 1
+    Inspeccionando: https://identity.foundation/
+Esperando 1.29s para identity.foundation
+    Guardada: DIF - Decentralized Identity Foundation
+Dominios: 122 | Páginas: 241 | Dominio actual: identity.foundation | Páginas del dominio: 1
+    Inspeccionando: https://spdx.dev/
+Esperando 1.70s para spdx.dev
+    Guardada: SPDX – Linux Foundation Projects Site
+Dominios: 123 | Páginas: 242 | Dominio actual: spdx.dev | Páginas del dominio: 1
+No permitido por robots.txt: https://os-climate.org/
+    Inspeccionando: https://marquezproject.github.io/marquez/
+Esperando 1.69s para marquezproject.github.io
+No permitido por robots.txt: https://www.lfenergy.org/projects/carbon-data-specification-cds/
+    Inspeccionando: https://milvus.io/
+Esperando 1.20s para milvus.io
+Error consultando robots.txt: HTTPSConnectionPool(host='www.openbytes.io', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x781818a9a930>: Failed to resolve 'www.openbytes.io' ([Errno -2] Name or service not known)"))
+No permitido por robots.txt: https://www.openbytes.io/
+    Inspeccionando: https://egeria-project.org/
+Esperando 1.54s para egeria-project.org
+    Guardada: Egeria Project - Open metadata and governance for enterprises
+Dominios: 124 | Páginas: 243 | Dominio actual: egeria-project.org | Páginas del dominio: 1
+    Inspeccionando: https://linuxfoundation.store/
+Esperando 1.70s para linuxfoundation.store
+    Guardada: Linux Foundation
+ – Linux Foundation Store
+Dominios: 125 | Páginas: 244 | Dominio actual: linuxfoundation.store | Páginas del dominio: 1
+No permitido por robots.txt: https://insights.lfx.dev/
+    Inspeccionando: http://linkedin.com/company/openinventionnetwork
+Esperando 1.82s para linkedin.com
+    Guardada: Checking your browser - reCAPTCHA
+Dominios: 126 | Páginas: 245 | Dominio actual: linkedin.com | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/AcademySwf
+    Inspeccionando: https://www.slideshare.net/AcademySoftwareFoundation
+Esperando 1.75s para www.slideshare.net
+    Guardada: Academysoftwarefoundation presentations
+Dominios: 127 | Páginas: 246 | Dominio actual: slideshare.net | Páginas del dominio: 1
+    Inspeccionando: https://join.slack.com/t/academysoftwarefdn/shared_invite/zt-3vrwgz5ti-5wTvNH~zn90WCNRDe7163g
+Esperando 1.70s para join.slack.com
+    Inspeccionando: https://joinmastodon.org/apps
+Esperando 1.59s para joinmastodon.org
+    Guardada: Get an app for Mastodon - Mastodon
+Dominios: 128 | Páginas: 247 | Dominio actual: joinmastodon.org | Páginas del dominio: 1
+    Inspeccionando: https://bsky.social/
+Esperando 1.33s para bsky.social
+    Inspeccionando: https://atproto.com/
+Esperando 1.61s para atproto.com
+    Guardada: AT Protocol
+Dominios: 129 | Páginas: 248 | Dominio actual: atproto.com | Páginas del dominio: 1
+      Inspeccionando: https://help.surveymonkey.com/en/apply/faqs/
+Esperando 1.06s para help.surveymonkey.com
+      Guardada: FAQs and Troubleshooting | Apply Help
+Dominios: 130 | Páginas: 249 | Dominio actual: surveymonkey.com | Páginas del dominio: 1
+      Inspeccionando: https://github.blog/changelog/
+Esperando 1.83s para github.blog
+      Guardada: GitHub Changelog
+Dominios: 131 | Páginas: 250 | Dominio actual: github.blog | Páginas del dominio: 1
+      Inspeccionando: https://www.githubstatus.com/
+Esperando 1.79s para www.githubstatus.com
+      Guardada: GitHub Status
+Dominios: 132 | Páginas: 251 | Dominio actual: githubstatus.com | Páginas del dominio: 1
+      Inspeccionando: https://githubuniverse.com/
+Esperando 1.86s para githubuniverse.com
+      Guardada: GitHub Universe 2026
+Dominios: 133 | Páginas: 252 | Dominio actual: githubuniverse.com | Páginas del dominio: 1
+      Inspeccionando: https://gin-gonic.github.io/gin/
+Esperando 1.77s para gin-gonic.github.io
+Error de conexión: 404 Client Error: Not Found for url: https://gin-gonic.github.io/gin/
+No permitido por robots.txt: https://github.community/
+      Inspeccionando: https://www.lfdecentralizedtrust.org/?hsLang=en
+Esperando 1.71s para www.lfdecentralizedtrust.org
+      Guardada: LF Decentralized Trust - The open source foundation for decentralized technologies
+Dominios: 134 | Páginas: 253 | Dominio actual: lfdecentralizedtrust.org | Páginas del dominio: 1
+      Inspeccionando: https://www.automotivelinux.org/
+Esperando 1.54s para www.automotivelinux.org
+      Guardada: Automotive Grade Linux
+Dominios: 135 | Páginas: 254 | Dominio actual: automotivelinux.org | Páginas del dominio: 1
+      Inspeccionando: https://www.finos.org/
+Esperando 1.69s para www.finos.org
+      Guardada: FINOS, Fintech Open Source Foundation
+Dominios: 136 | Páginas: 255 | Dominio actual: finos.org | Páginas del dominio: 1
+      Inspeccionando: https://www.finops.org/
+Esperando 1.41s para www.finops.org
+      Guardada: The FinOps Foundation
+Dominios: 137 | Páginas: 256 | Dominio actual: finops.org | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/LF_Europe
+      Inspeccionando: https://discord.gg/Yb42EYuYNE
+Esperando 1.92s para discord.gg
+No permitido por robots.txt: https://www.flickr.com/photos/143247548@N03/albums/
+No permitido por robots.txt: https://twitter.com/cloudnativefdn
+No permitido por robots.txt: https://www.flickr.com/photos/143247548@N03/albums
+      Inspeccionando: https://www.ietf.org/rfc/rfc2616.txt
+Esperando 1.90s para www.ietf.org
+      Inspeccionando: https://git-scm.com/
+Esperando 1.64s para git-scm.com
+      Guardada: Git
+Dominios: 138 | Páginas: 257 | Dominio actual: git-scm.com | Páginas del dominio: 1
+      Inspeccionando: https://rsync.samba.org/
+Esperando 1.43s para rsync.samba.org
+      Guardada: rsync
+Dominios: 139 | Páginas: 258 | Dominio actual: samba.org | Páginas del dominio: 1
+      Inspeccionando: https://www.linux.com/
+Esperando 0.34s para www.linux.com
+      Guardada: Linux.com - News For Open Source Professionals
+Dominios: 140 | Páginas: 259 | Dominio actual: linux.com | Páginas del dominio: 1
+      Inspeccionando: https://www.akamai.com/
+Esperando 1.89s para www.akamai.com
+No permitido por robots.txt: https://www.constellix.com/
+      Inspeccionando: https://www.fastly.com/
+Esperando 1.82s para www.fastly.com
+      Guardada: Powering the best of the internet | Fastly
+Dominios: 141 | Páginas: 260 | Dominio actual: fastly.com | Páginas del dominio: 1
+No permitido por robots.txt: https://servers.com/
+      Inspeccionando: https://www.redhat.com/
+Esperando 1.86s para www.redhat.com
+No permitido por robots.txt: https://openssf.myspreadshop.com/
+      Inspeccionando: https://join.slack.com/t/openssf/shared_invite/zt-281bkuel1-mjmQsLmfBWsFmBYKBnyN1w
+      Inspeccionando: https://overcast.fm/itunes1739606867
+Esperando 1.09s para overcast.fm
+      Inspeccionando: https://pca.st/podcast/ead8a040-ce6e-013c-9bee-0e76eb17ac61
+Esperando 1.76s para pca.st
+      Inspeccionando: https://social.lfx.dev/@openssf
+Esperando 1.57s para social.lfx.dev
+      Guardada: OpenSSF (@openssf@social.lfx.dev) - social.lfx.dev
+Dominios: 142 | Páginas: 261 | Dominio actual: lfx.dev | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/openssf
+No permitido por robots.txt: https://www.reddit.com/user/OpenSSF_Official/
+      Inspeccionando: https://anuket.io/
+Esperando 1.67s para anuket.io
+      Guardada: Anuket
+Dominios: 143 | Páginas: 262 | Dominio actual: anuket.io | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='essedum.org', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://essedum.org/
+      Inspeccionando: https://fd.io/
+Esperando 1.57s para fd.io
+      Guardada: FDio - The Universal Dataplane
+Dominios: 144 | Páginas: 263 | Dominio actual: fd.io | Páginas del dominio: 1
+      Inspeccionando: https://l3af.io/
+Esperando 1.71s para l3af.io
+      Guardada: L3AF
+Dominios: 145 | Páginas: 264 | Dominio actual: l3af.io | Páginas del dominio: 1
+      Inspeccionando: https://nephio.org/
+Esperando 1.43s para nephio.org
+      Guardada: Nephio – Linux Foundation Project
+Dominios: 146 | Páginas: 265 | Dominio actual: nephio.org | Páginas del dominio: 1
+No permitido por robots.txt: https://www.onap.org/
+No permitido por robots.txt: https://www.opendaylight.org/
+      Inspeccionando: https://openan.dev/
+Esperando 1.60s para openan.dev
+      Guardada: OpenAN - Open Autonomous Networks for Telecom
+Dominios: 147 | Páginas: 266 | Dominio actual: openan.dev | Páginas del dominio: 1
+      Inspeccionando: https://o-ran-sc.org/
+Esperando 1.69s para o-ran-sc.org
+      Guardada: O-RAN Software Community
+Dominios: 148 | Páginas: 267 | Dominio actual: o-ran-sc.org | Páginas del dominio: 1
+      Inspeccionando: https://paragliderproject.io/
+Esperando 1.61s para paragliderproject.io
+      Guardada: Paraglider documentation
+Dominios: 149 | Páginas: 268 | Dominio actual: paragliderproject.io | Páginas del dominio: 1
+      Inspeccionando: https://www.stratoweave.org/
+Esperando 1.63s para www.stratoweave.org
+      Guardada: StratoWeave Orchestration Platform | StratoWeave
+Dominios: 150 | Páginas: 269 | Dominio actual: stratoweave.org | Páginas del dominio: 1
+      Inspeccionando: https://www.renderatl.com/node
+Esperando 1.29s para www.renderatl.com
+      Guardada: NodeJS Interactive at RenderATL
+Dominios: 151 | Páginas: 270 | Dominio actual: renderatl.com | Páginas del dominio: 1
+No permitido por robots.txt: https://javascriptlandia.com/
+      Inspeccionando: https://www.openvisualization.org/
+Esperando 1.35s para www.openvisualization.org
+      Guardada: Open Source tools for powerful visualization on the web | Open Visualization
+Dominios: 152 | Páginas: 271 | Dominio actual: openvisualization.org | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/openjsf
+      Inspeccionando: https://riscvnasummit.com/2027
+Esperando 1.56s para riscvnasummit.com
+      Guardada: Home | RISC-V 2027 NA Summit
+Dominios: 153 | Páginas: 272 | Dominio actual: riscvnasummit.com | Páginas del dominio: 1
+No permitido por robots.txt: https://forms.gle/dysrAYT1Q32FhxT77
+      Inspeccionando: https://lf-riscv.atlassian.net/wiki/spaces/HOME/overview?mode=global
+Esperando 1.79s para lf-riscv.atlassian.net
+      Inspeccionando: https://riscv.github.io/adm-riscv-software-ecosystem/
+Esperando 1.54s para riscv.github.io
+      Guardada: RISC-V Dashboard
+Dominios: 154 | Páginas: 273 | Dominio actual: github.io | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/risc_v
+No permitido por robots.txt: https://www.flickr.com/people/194299101@N07/
+No permitido por robots.txt: https://risc-v-international.slack.com/join/shared_invite/zt-2y1w69wde-PdoN3fXovLlzoni~UaPrBA
+      Inspeccionando: https://riscv-summit-china.org/
+Esperando 1.66s para riscv-summit-china.org
+      Guardada: RISC-V 中国峰会 2026
+Dominios: 155 | Páginas: 274 | Dominio actual: riscv-summit-china.org | Páginas del dominio: 1
+      Inspeccionando: https://risc-v-store.myshopify.com/
+Esperando 1.80s para risc-v-store.myshopify.com
+      Guardada: RISC-V-store
+Dominios: 156 | Páginas: 275 | Dominio actual: myshopify.com | Páginas del dominio: 1
+      Inspeccionando: https://medium.com/clusterduck-protocol
+Esperando 1.92s para medium.com
+Error de conexión: 403 Client Error: Forbidden for url: https://medium.com/clusterduck-protocol
+      Inspeccionando: https://discord.gg/EcHZrtmj3W
+      Inspeccionando: https://developer.ibm.com/code-and-response/blogs/project-owl-open-sources-iot-firmware-through-code-and-response
+Esperando 1.62s para developer.ibm.com
+      Inspeccionando: https://www.smartcitiesworld.net/news/news/linux-announces-open-source-project-to-aid-disaster-relief-5102
+Esperando 1.57s para www.smartcitiesworld.net
+      Inspeccionando: https://www.techrepublic.com/article/ibm-code-challenge-winner-uses-open-source-and-iot-for-disaster-relief/
+Esperando 1.83s para www.techrepublic.com
+Error de conexión: 403 Client Error: Forbidden for url: https://www.techrepublic.com/article/ibm-code-challenge-winner-uses-open-source-and-iot-for-disaster-relief/
+No permitido por robots.txt: https://containerjournal.com/news/news-releases/the-linux-foundation-open-sources-hardware-of-disaster-relief-project-that-won-first-call-for-code-global-challenge-led-by-ibm/
+      Inspeccionando: https://www.amazon.com/MakerFocus-Development-Bluetooth-0-96inch-Display/dp/B076MSLFC9/ref=sr_1_5
+Esperando 1.79s para www.amazon.com
+      Guardada: Amazon.com
+Dominios: 157 | Páginas: 276 | Dominio actual: amazon.com | Páginas del dominio: 1
+      Inspeccionando: https://platformio.org/
+Esperando 1.62s para platformio.org
+      Guardada: Your Gateway to Embedded Software Development Excellence · PlatformIO
+Dominios: 158 | Páginas: 277 | Dominio actual: platformio.org | Páginas del dominio: 1
+      Inspeccionando: https://www.owlintegrations.com/starter-kits
+Esperando 1.76s para www.owlintegrations.com
+      Guardada: Starter Kits
+Dominios: 159 | Páginas: 278 | Dominio actual: owlintegrations.com | Páginas del dominio: 1
+      Inspeccionando: https://developer.ibm.com/callforcode/
+      Inspeccionando: https://discuss.px4.io/c/pixhawk/
+Esperando 0.97s para discuss.px4.io
+      Inspeccionando: https://auterion.com/the-history-of-pixhawk
+Esperando 1.41s para auterion.com
+      Inspeccionando: https://discord.gg/dronecode
+      Inspeccionando: https://discuss.px4.io/
+      Guardada: Dronecode Forum | Open Source Drone Development - The open source drone developer community.
+Dominios: 160 | Páginas: 279 | Dominio actual: px4.io | Páginas del dominio: 1
+      Inspeccionando: https://lists.dronecode.org/g/pixhawk
+Esperando 0.36s para lists.dronecode.org
+      Guardada: pixhawk@lists.dronecode.org | Home
+Dominios: 161 | Páginas: 280 | Dominio actual: dronecode.org | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/dronecode
+      Inspeccionando: https://wordpress.org/
+Esperando 1.46s para wordpress.org
+      Guardada: Blog Tool, Publishing Platform, and CMS | WordPress.org
+Dominios: 162 | Páginas: 281 | Dominio actual: wordpress.org | Páginas del dominio: 1
+No permitido por robots.txt: http://www.elegantthemes.com/
+      Inspeccionando: https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A
+      Inspeccionando: https://gitlab.com/OpenPOWERFoundation
+Esperando 1.68s para gitlab.com
+No permitido por robots.txt: https://twitter.com/OpenPOWERorg
+No permitido por robots.txt: http://weixin.qq.com/r/2DrD20PEWx4krQe492-K
+      Inspeccionando: https://osuosl.org/
+Esperando 0.81s para osuosl.org
+      Guardada: OSU Open Source Lab
+Dominios: 163 | Páginas: 282 | Dominio actual: osuosl.org | Páginas del dominio: 1
+No permitido por robots.txt: https://www.reddit.com/user/AllianceforOpenMedia/
+No permitido por robots.txt: http://www.jointdevelopment.org/
+      Inspeccionando: https://contentcredentials.org/
+Esperando 1.80s para contentcredentials.org
+      Guardada: Content Credentials | Verify Media Authenticity
+Dominios: 164 | Páginas: 283 | Dominio actual: contentcredentials.org | Páginas del dominio: 1
+No permitido por robots.txt: http://adobe.com/
+No permitido por robots.txt: http://bbc.co.uk/
+No permitido por robots.txt: http://meta.com/
+No permitido por robots.txt: http://openai.com/
+No permitido por robots.txt: http://publicisgroupe.com/
+No permitido por robots.txt: http://sony.com/en/
+No permitido por robots.txt: http://truepic.com/
+      Inspeccionando: https://jointdevelopment.org/
+Esperando 1.39s para jointdevelopment.org
+      Guardada: Joint Development Foundation
+Dominios: 165 | Páginas: 284 | Dominio actual: jointdevelopment.org | Páginas del dominio: 1
+      Inspeccionando: https://3mfviewer.com/
+Esperando 1.59s para 3mfviewer.com
+      Guardada: 3MF Viewer
+Dominios: 166 | Páginas: 285 | Dominio actual: 3mfviewer.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.iso.org/standard/90283.html
+No permitido por robots.txt: https://twitter.com/3MFconsortium
+      Inspeccionando: https://container-registry.com/
+Esperando 1.73s para container-registry.com
+      Guardada: Container Registry - Harbor based Container Image Management Solution for teams and organizations.
+Dominios: 167 | Páginas: 286 | Dominio actual: container-registry.com | Páginas del dominio: 1
+      Inspeccionando: https://global.abb/
+Esperando 1.13s para global.abb
+No permitido por robots.txt: https://www.armada.ai/
+      Inspeccionando: https://www.atym.io/
+Esperando 1.73s para www.atym.io
+      Guardada: Atym | Revolutionizing Embedded
+Dominios: 168 | Páginas: 287 | Dominio actual: atym.io | Páginas del dominio: 1
+      Inspeccionando: https://avassa.io/
+Esperando 1.48s para avassa.io
+      Guardada: Avassa | Edge Application Management & Operations Platform
+Dominios: 169 | Páginas: 288 | Dominio actual: avassa.io | Páginas del dominio: 1
+      Inspeccionando: https://www.beckhoff.com/en-gb/
+Esperando 1.70s para www.beckhoff.com
+      Guardada: Beckhoff | New Automation Technology | Beckhoff United Kingdom
+Dominios: 170 | Páginas: 289 | Dominio actual: beckhoff.com | Páginas del dominio: 1
+      Inspeccionando: https://www.belden.com/
+Esperando 1.74s para www.belden.com
+Error de conexión: 403 Client Error: Forbidden for url: https://www.belden.com/
+      Inspeccionando: https://www.boehringer-ingelheim.com/
+Esperando 1.72s para www.boehringer-ingelheim.com
+      Guardada: 
+Dominios: 171 | Páginas: 290 | Dominio actual: boehringer-ingelheim.com | Páginas del dominio: 1
+      Inspeccionando: https://www.capgemini.com/
+Esperando 1.85s para www.capgemini.com
+      Guardada: Capgemini - Make it real.
+Dominios: 172 | Páginas: 291 | Dominio actual: capgemini.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.codesys.com/
+      Inspeccionando: https://www.copadata.com/en/
+Esperando 1.68s para www.copadata.com
+      Guardada: Automation software & energy software | zenon by COPA-DATA
+Dominios: 173 | Páginas: 292 | Dominio actual: copadata.com | Páginas del dominio: 1
+      Inspeccionando: https://cosmonic.com/
+Esperando 1.24s para cosmonic.com
+      Guardada: Cosmonic: Sandbox AI agents and tools
+Dominios: 174 | Páginas: 293 | Dominio actual: cosmonic.com | Páginas del dominio: 1
+      Inspeccionando: https://www.dell.com/
+Esperando 1.59s para www.dell.com
+      Inspeccionando: https://www.denso.com/global/en/
+Esperando 1.09s para www.denso.com
+      Guardada: DENSO Global Website
+Dominios: 175 | Páginas: 294 | Dominio actual: denso.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='dianomic.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'dianomic.com'. (_ssl.c:1000)")))
+No permitido por robots.txt: https://dianomic.com/
+      Inspeccionando: https://edgenaut.io/
+      Guardada: Edgenaut – Virtual PLCs. Real-time Results. Engineered for the Edge.
+Dominios: 176 | Páginas: 295 | Dominio actual: edgenaut.io | Páginas del dominio: 1
+      Inspeccionando: https://www.emerson.com/en-us/global
+Esperando 1.11s para www.emerson.com
+      Inspeccionando: https://www.endress.com/en
+Esperando 1.37s para www.endress.com
+      Guardada: Flow, level, liquid analysis, optical analysis, pressure, temperature measurement, software and system products | Endress+Hauser
+Dominios: 177 | Páginas: 296 | Dominio actual: endress.com | Páginas del dominio: 1
+      Inspeccionando: https://flecs.tech/
+Esperando 0.44s para flecs.tech
+      Guardada: FLECS | The Shared Software Layer for Industrial Automation
+Dominios: 178 | Páginas: 297 | Dominio actual: flecs.tech | Páginas del dominio: 1
+      Inspeccionando: https://galeo.tech/
+Esperando 1.85s para galeo.tech
+      Guardada: Galeo Chip to Cloud - Driving Value to Your Digital Journey
+Dominios: 179 | Páginas: 298 | Dominio actual: galeo.tech | Páginas del dominio: 1
+No permitido por robots.txt: https://www.globant.com/
+      Inspeccionando: https://www.hilscher.com/
+Esperando 1.63s para www.hilscher.com
+      Guardada: Hilscher: The expert in industrial communication | Hilscher
+Dominios: 180 | Páginas: 299 | Dominio actual: hilscher.com | Páginas del dominio: 1
+      Inspeccionando: https://ignisforma.com/
+      Guardada: Ignisforma Pvt Ltd - Powering Innovation
+Dominios: 181 | Páginas: 300 | Dominio actual: ignisforma.com | Páginas del dominio: 1
+      Inspeccionando: https://www.intel.com/content/www/us/en/homepage.html
+Esperando 1.79s para www.intel.com
+      Guardada: Intel Inside - Built for AI
+Dominios: 182 | Páginas: 301 | Dominio actual: intel.com | Páginas del dominio: 1
+      Inspeccionando: https://iotechsys.com/company/
+Esperando 0.88s para iotechsys.com
+      Guardada: Our Company | IOTech Systems, Open Edge Software
+Dominios: 183 | Páginas: 302 | Dominio actual: iotechsys.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.ironflock.com/
+      Inspeccionando: https://kalkitech.com/
+Esperando 1.06s para kalkitech.com
+      Guardada: Kalkitech - Accelerating Digital Transformation For Utilities & Industries
+Dominios: 184 | Páginas: 303 | Dominio actual: kalkitech.com | Páginas del dominio: 1
+      Inspeccionando: https://www.keb-automation.com/en-uk
+Esperando 1.63s para www.keb-automation.com
+      Guardada: Your partner for automation technology | KEB Automation KG
+Dominios: 185 | Páginas: 304 | Dominio actual: keb-automation.com | Páginas del dominio: 1
+      Inspeccionando: https://www.kubermatic.com/
+Esperando 1.44s para www.kubermatic.com
+      Guardada: Multi Cloud Kubernetes Management Platform | Kubermatic
+Dominios: 186 | Páginas: 305 | Dominio actual: kubermatic.com | Páginas del dominio: 1
+      Inspeccionando: https://logiccloud.com/en/
+Esperando 1.44s para logiccloud.com
+      Guardada: Vendor-neutral software-defined automation — logiccloud
+Dominios: 187 | Páginas: 306 | Dominio actual: logiccloud.com | Páginas del dominio: 1
+      Inspeccionando: https://www.mitsubishielectric.com/
+Esperando 1.80s para www.mitsubishielectric.com
+      Inspeccionando: https://portainer.io/
+Esperando 1.77s para portainer.io
+      Guardada: Portainer — One platform, not twelve tools — Portainer
+Dominios: 188 | Páginas: 307 | Dominio actual: portainer.io | Páginas del dominio: 1
+      Inspeccionando: https://www.redhat.com/en
+      Guardada: Red Hat - We make open source technologies for the enterprise
+Dominios: 189 | Páginas: 308 | Dominio actual: redhat.com | Páginas del dominio: 1
+      Inspeccionando: https://www.rockwellautomation.com/
+Esperando 1.87s para www.rockwellautomation.com
+      Guardada: Select a Region | Rockwell Automation
+Dominios: 190 | Páginas: 309 | Dominio actual: rockwellautomation.com | Páginas del dominio: 1
+      Inspeccionando: https://www.salz-automation.com/
+Esperando 1.69s para www.salz-automation.com
+      Guardada: SALZ Automation | Industrial Automation, Embedded Systems & Functional Safety - SALZ Automation GmbH
+Dominios: 191 | Páginas: 310 | Dominio actual: salz-automation.com | Páginas del dominio: 1
+      Inspeccionando: https://www.se.com/
+Esperando 1.91s para www.se.com
+No permitido por robots.txt: https://siemens.com/
+      Inspeccionando: https://www.global.supcon.com/
+Esperando 1.70s para www.global.supcon.com
+      Guardada: SUPCON Global | Industrial Automation & Digital Solutions
+Dominios: 192 | Páginas: 311 | Dominio actual: supcon.com | Páginas del dominio: 1
+      Inspeccionando: https://www.suse.com/
+Esperando 1.82s para www.suse.com
+      Guardada: Open Source Software Solutions for Enterprise Servers & Cloud | SUSE
+Dominios: 193 | Páginas: 312 | Dominio actual: suse.com | Páginas del dominio: 1
+      Inspeccionando: https://symmera.com/
+Esperando 0.40s para symmera.com
+      Guardada: Home - Symmera
+Dominios: 194 | Páginas: 313 | Dominio actual: symmera.com | Páginas del dominio: 1
+      Inspeccionando: https://tricloud.dk/
+Esperando 1.54s para tricloud.dk
+      Guardada: Home | Tricloud Nexus
+Dominios: 195 | Páginas: 314 | Dominio actual: tricloud.dk | Páginas del dominio: 1
+      Inspeccionando: https://ubicity.com/
+Esperando 0.89s para ubicity.com
+      Guardada: Ubicity—Tosca Tools and Orchestration
+Dominios: 196 | Páginas: 315 | Dominio actual: ubicity.com | Páginas del dominio: 1
+      Inspeccionando: https://utthunga.com/
+Esperando 1.43s para utthunga.com
+      Guardada: Product Engineering Services | Industrial Solutions | Digital Engineering Services | Utthunga
+Dominios: 197 | Páginas: 316 | Dominio actual: utthunga.com | Páginas del dominio: 1
+No permitido por robots.txt: https://www.welotec.com/
+      Inspeccionando: https://www.wibu.com/
+Esperando 1.54s para www.wibu.com
+      Guardada: Wibu-Systems | Software Protection, Software Licensing, Access Protection, Document Protection - Wibu-Systems
+Dominios: 198 | Páginas: 317 | Dominio actual: wibu.com | Páginas del dominio: 1
+      Inspeccionando: https://www.windriver.com/
+Esperando 1.59s para www.windriver.com
+      Guardada: Wind River Software | Safe, Secure, Reliable
+Dominios: 199 | Páginas: 318 | Dominio actual: windriver.com | Páginas del dominio: 1
+      Inspeccionando: https://www.xeeed.io/
+Esperando 0.92s para www.xeeed.io
+      Guardada: Xeeed IO · Industrial Energy Intelligence Super Stack
+Dominios: 200 | Páginas: 319 | Dominio actual: xeeed.io | Páginas del dominio: 1
+      Inspeccionando: https://xentara.io/
+Esperando 1.16s para xentara.io
+      Guardada: Software-Defined Automation | Xentara by Embedded Ocean
+Dominios: 201 | Páginas: 320 | Dominio actual: xentara.io | Páginas del dominio: 1
+      Inspeccionando: https://www.yokogawa.com/
+      Guardada: Yokogawa Electric Corporation
+Dominios: 202 | Páginas: 321 | Dominio actual: yokogawa.com | Páginas del dominio: 1
+      Inspeccionando: https://zededa.com/
+Esperando 1.26s para zededa.com
+      Guardada: ZEDEDA Home
+Dominios: 203 | Páginas: 322 | Dominio actual: zededa.com | Páginas del dominio: 1
+No permitido por robots.txt: https://twitter.com/DecentralizedID
+      Inspeccionando: https://www.kyndryl.com/
+Esperando 1.75s para www.kyndryl.com
+      Inspeccionando: https://www.adobe.com/
+Esperando 1.85s para www.adobe.com
+      Guardada: Adobe: Creative, marketing and document management solutions
+Dominios: 204 | Páginas: 323 | Dominio actual: adobe.com | Páginas del dominio: 1
+      Inspeccionando: https://www.identita.com/
+Esperando 1.08s para www.identita.com
+Error de conexión: 403 Client Error: Forbidden for url: https://www.identita.com/
+No permitido por robots.txt: https://mesh.xyz/
+      Inspeccionando: https://castlabs.com/
+Esperando 1.27s para castlabs.com
+      Guardada: Making media possible. - Castlabs
+Dominios: 205 | Páginas: 324 | Dominio actual: castlabs.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='devolution.capital', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+No permitido por robots.txt: https://devolution.capital/
+      Inspeccionando: https://www.vess.id/en-us/
+Esperando 0.86s para www.vess.id
+      Guardada: VESS Labs Inc.
+Dominios: 206 | Páginas: 325 | Dominio actual: vess.id | Páginas del dominio: 1
+No permitido por robots.txt: https://avenhospitality.com/
+No permitido por robots.txt: https://hiro.so/
+No permitido por robots.txt: https://www.solidus.network/
+      Inspeccionando: https://danubetech.com/
+Esperando 1.27s para danubetech.com
+      Guardada: 
+Dominios: 207 | Páginas: 326 | Dominio actual: danubetech.com | Páginas del dominio: 1
+Error consultando robots.txt: HTTPSConnectionPool(host='blockchainfoundry.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'blockchainfoundry.com'. (_ssl.c:1000)")))
+No permitido por robots.txt: https://blockchainfoundry.com/
+No permitido por robots.txt: https://validatedid.com/
+      Inspeccionando: https://taqanu.com/
+Esperando 1.59s para taqanu.com
+      Guardada: Digital Trust
+Dominios: 208 | Páginas: 327 | Dominio actual: taqanu.com | Páginas del dominio: 1
+No permitido por robots.txt: https://blockpass.org/
+      Inspeccionando: https://nuid.io/
+Esperando 1.56s para nuid.io
+      Guardada: NuID: Trustless Authentication for Decentralized Identity
+Dominios: 209 | Páginas: 328 | Dominio actual: nuid.io | Páginas del dominio: 1
+No permitido por robots.txt: https://gs1us.org/
+No permitido por robots.txt: https://nuggets.life/
+Error consultando robots.txt: HTTPSConnectionPool(host='ceramic.network', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)')))
+No permitido por robots.txt: https://ceramic.network/
+      Inspeccionando: https://hedera.com/
+Esperando 1.56s para hedera.com
+      Guardada: A future built on enterprise trust | Hedera
+Dominios: 210 | Páginas: 329 | Dominio actual: hedera.com | Páginas del dominio: 1
+      Inspeccionando: https://thehumanizedinternet.com/
+Esperando 1.16s para thehumanizedinternet.com
+      Guardada: The Humanized Internet
+Dominios: 211 | Páginas: 330 | Dominio actual: thehumanizedinternet.com | Páginas del dominio: 1
+No permitido por robots.txt: https://jolocom.io/
+      Inspeccionando: https://auth0.com/
+Esperando 1.76s para auth0.com
+      Guardada: Secure Authentication & Ship Faster | Auth0
+Dominios: 212 | Páginas: 331 | Dominio actual: auth0.com | Páginas del dominio: 1
+No permitido por robots.txt: https://gendigital.com/
+Error consultando robots.txt: HTTPSConnectionPool(host='diwala.io', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)')))
+No permitido por robots.txt: https://diwala.io/
+Error consultando robots.txt: HTTPSConnectionPool(host='botlabs.org', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000)')))
+No permitido por robots.txt: https://botlabs.org/
+      Inspeccionando: https://entethalliance.org/
+Esperando 1.79s para entethalliance.org
+      Guardada: Enterprise Ethereum Alliance | Institutional Ethereum
+Dominios: 213 | Páginas: 332 | Dominio actual: entethalliance.org | Páginas del dominio: 1
+No permitido por robots.txt: https://transmute.industries/
+      Inspeccionando: https://finema.co/
+Esperando 1.61s para finema.co
+      Guardada: Finema
+Dominios: 214 | Páginas: 333 | Dominio actual: finema.co | Páginas del dominio: 1
+      Inspeccionando: https://webank.com/
+Esperando 0.80s para webank.com
+      Guardada: WeBankå¾®ä¼é¶è¡
+Dominios: 215 | Páginas: 334 | Dominio actual: webank.com | Páginas del dominio: 1
+      Inspeccionando: https://unifysolutions.net/
+Esperando 0.03s para unifysolutions.net
+      Guardada: UNIFY Solutions: Identity, Access, Security, Governance
+Dominios: 216 | Páginas: 335 | Dominio actual: unifysolutions.net | Páginas del dominio: 1
+      Inspeccionando: https://metadium.com/
+Esperando 0.14s para metadium.com
+^CExploración finalizada
+Traceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/016-respetuoso.py", line 347, in <module>
+    inspecciona()                                          # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/016-respetuoso.py", line 270, in inspecciona
+    respuesta = peticion_respetuosa(url)           # Descarga respetando la pausa por servidor
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/016-respetuoso.py", line 127, in peticion_respetuosa
+    respuesta = sesion.get(                               # Realiza la petición HTTP
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 791, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 537, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/connection.py", line 461, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 1457, in getresponse
+    response.begin()
+  File "/usr/lib/python3.12/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1252, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

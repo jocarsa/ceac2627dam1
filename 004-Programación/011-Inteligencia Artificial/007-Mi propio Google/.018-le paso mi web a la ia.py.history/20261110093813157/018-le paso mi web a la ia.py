@@ -1,0 +1,10 @@
+import requests
+
+url = "https://jocarsa.com"
+
+contenido = requests.get(url, timeout=10)
+
+print(contenido.text)
+
+ruta = "http://localhost:11434/api/generate"		# La ruta donde ollama escucha
+

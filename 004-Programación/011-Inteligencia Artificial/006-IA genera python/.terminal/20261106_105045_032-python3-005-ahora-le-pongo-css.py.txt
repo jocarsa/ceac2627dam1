@@ -1,0 +1,84 @@
+Datetime: 2026-11-06T09:50:45.032Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 005-ahora\ le\ pongo\ css.py
+
+Result:
+```python
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+@app.route('/', methods=['GET', 'POST'])
+def index():
+    if request.method == 'POST':
+        precio = float(request.form['precio'])
+        porcentaje_iva = float(request.form['porcentaje_iva'])
+        iva = precio * porcentaje_iva / 100
+        precio_con_iva = precio + iva
+        return render_template('index.html', precio=precio, porcentaje_iva=porcentaje_iva, iva=iva, precio_con_iva=precio_con_iva)
+    return render_template('index.html')
+
+if __name__ == '__main__':
+    app.run(debug=True)
+```
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora de IVA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Calculadora de IVA</h1>
+    <form action="/" method="POST">
+        <label for="precio">Precio:</label>
+        <input type="number" name="precio" required>
+        <label for="porcentaje_iva">Porcentaje de IVA:</label>
+        <input type="number" name="porcentaje_iva" required>
+        <button type="submit">Calcular</button>
+    </form>
+    {% if precio and porcentaje_iva %}
+        <p>Precio: {{ precio }}</p>
+        <p>Porcentaje de IVA: {{ porcentaje_iva }}</p>
+        <p>IVA: {{ iva }}</p>
+        <p>Precio con IVA: {{ precio_con_iva }}</p>
+    {% endif %}
+</body>
+</html>
+```
+
+```css
+body {
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #eee;
+}
+```
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

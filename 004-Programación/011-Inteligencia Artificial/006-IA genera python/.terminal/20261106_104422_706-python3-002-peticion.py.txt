@@ -1,0 +1,18 @@
+Datetime: 2026-11-06T09:44:22.706Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/006-IA genera python
+Command: python3 002-peticion.py
+
+Result:
+```python
+def calcular_iva(base_imponible):
+    tasa_iva = 0.21
+    iva = base_imponible * tasa_iva
+    total = base_imponible + iva
+    return total
+
+base_imponible = float(input("Ingresa la base imponble: "))
+total = calcular_iva(base_imponible)
+print("El total con IVA es:", total)
+```
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Int
+eligencia Artificial/006-IA genera python$ 

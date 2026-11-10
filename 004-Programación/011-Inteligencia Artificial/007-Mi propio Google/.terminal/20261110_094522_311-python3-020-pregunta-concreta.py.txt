@@ -1,0 +1,8 @@
+Datetime: 2026-11-10T08:45:22.311Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 020-pregunta\ concreta.py
+
+Result:
+Sí, podemos adaptar un producto a tu empresa. La adaptabilidad se basa en la evaluación de funcionalidades, interfaces, integraciones y flujos de trabajo.
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

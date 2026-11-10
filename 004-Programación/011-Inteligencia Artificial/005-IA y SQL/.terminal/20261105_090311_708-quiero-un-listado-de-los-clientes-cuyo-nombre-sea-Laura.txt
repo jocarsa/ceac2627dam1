@@ -1,0 +1,8 @@
+Datetime: 2026-11-05T08:03:11.708Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL
+Command: quiero un listado de los clientes cuyo nombre sea Laura
+
+Result:
+quiero: no se encontró la orden
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Pr
+ogramación/011-Inteligencia Artificial/005-IA y SQL$ 

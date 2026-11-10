@@ -1,0 +1,13 @@
+Datetime: 2026-11-05T08:02:57.865Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL
+Command: python3 005-ahora\ lanzamos\ contra\ la\ base\ de\ datos.py
+
+Result:
+  ```
+SELECT COUNT(*)
+FROM clientes
+WHERE ciudad = 'Valencia';
+```
+(158,)
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Pr
+ogramación/011-Inteligencia Artificial/005-IA y SQL$ 

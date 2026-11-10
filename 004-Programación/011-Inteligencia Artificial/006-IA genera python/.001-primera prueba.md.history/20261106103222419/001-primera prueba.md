@@ -1,0 +1,1 @@
+ollama run qwen2.5-coder:3b "crea un programa hola mundo en python"

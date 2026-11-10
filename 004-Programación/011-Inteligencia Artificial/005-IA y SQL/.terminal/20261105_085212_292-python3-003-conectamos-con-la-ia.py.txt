@@ -1,0 +1,28 @@
+Datetime: 2026-11-05T07:52:12.292Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL
+Command: python3 003-conectamos\ con\ la\ ia.py
+
+Result:
+
+Aquí te dejo los SQL para cada una de las consultas:
+
+* Listar todos los clientes de Valencia:
+```
+SELECT * FROM clientes WHERE ciudad = 'Valencia';
+```
+* La estructura de la tabla es esta:
+```
+CREATE TABLE clientes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nombre TEXT,
+    apellidos TEXT,
+    email TEXT,
+    telefono TEXT,
+    ciudad TEXT,
+    provincia TEXT,
+    direccionpostal TEXT
+);
+```
+Espero que esto te haya ayudado. ¡Si necesitas algo más, no dudes en preguntar!
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011
+-Inteligencia Artificial/005-IA y SQL$ 

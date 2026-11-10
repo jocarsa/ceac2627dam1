@@ -1,0 +1,365 @@
+Datetime: 2026-11-10T08:23:46.234Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 013-resultados\ ricos.py
+
+Result:
+Inspeccionando: https://elmundo.es
+Guardada: EL MUNDO - Diario online líder de información en español
+Dominios: 1 | Páginas: 1
+  Inspeccionando: https://ariadna.elmundo.es/buscador/archivo.html
+  Guardada: EL MUNDO - Diario online líder de información en español
+Dominios: 1 | Páginas: 2
+  Inspeccionando: https://castellonaldia.elmundo.es/
+  Guardada: Portada Castellón al Día
+Dominios: 2 | Páginas: 3
+  Inspeccionando: https://cooking.elmundo.es/
+  Guardada: Cooking. Recetas de Cocina
+Dominios: 3 | Páginas: 4
+  Inspeccionando: https://www.mundoamerica.com/
+  Guardada: EL MUNDO AMERICA: Breaking News, US, Entertainment and Celebrity
+Dominios: 4 | Páginas: 5
+  Inspeccionando: https://entradas.elmundo.es/
+  Guardada: Comprar Entradas Para Deportes, Conciertos, Festivales Y MáS | EL MUNDO
+Dominios: 5 | Páginas: 6
+  Inspeccionando: https://mibebeyyo.elmundo.es/
+  Guardada: Mibebeyyo.com | Embarazo, parto, bebés, lactancia y niños
+Dominios: 6 | Páginas: 7
+  Inspeccionando: https://saposyprincesas.elmundo.es/
+  Guardada: Sapos y Princesas: Artículos, actividades y planes en familia
+Dominios: 7 | Páginas: 8
+  Inspeccionando: https://recetasdecocina.elmundo.es/
+Error: 403 Client Error: Forbidden for url: https://recetasdecocina.elmundo.es/
+  Inspeccionando: https://eltiempodelasmujeres.elmundo.es/
+  Guardada: El tiempo de las Mujeres | Yo Dona - El tiempo de las Mujeres
+Dominios: 8 | Páginas: 9
+  Inspeccionando: https://www.uesyndication.com/
+  Guardada: UE Syndication | Servicio de venta de contenidos de Unidad Editorial
+Dominios: 9 | Páginas: 10
+  Inspeccionando: http://www.unidadeditorial.com/publicidad
+  Guardada: Portal de Publicidad. Unidad Editorial.
+Dominios: 10 | Páginas: 11
+  Inspeccionando: http://www.ojd.es/
+  Guardada: OJD: Auditoría Independiente de Medios y Publicidad en España
+Dominios: 11 | Páginas: 12
+  Inspeccionando: https://compartiendoconocimiento.elmundo.es/impulsar-la-agricultura-de-precision-en-espana-podria-aumentar-la-produccion-agricola-en-mas-de-54-000-millones-de-euros-hasta-2050
+  Guardada: Impulsar la agricultura de precisión en España podría aumentar la producción agrícola en más de 54.000 millones de euros hasta 2050 ~ Compartiendo Conocimiento | El Mundo
+Dominios: 12 | Páginas: 13
+  Inspeccionando: https://www.telva.com/uestudio/2026/10/29/6ae3500702136e68638b457d.html
+  Guardada: House of Wunder: el arte de convertir el lujo contemporáneo en una expresión personal en movimiento | Telva.com
+Dominios: 13 | Páginas: 14
+  Inspeccionando: https://inversioninteligente.expansion.com/como-invertir-con-criterio-en-tiempos-de-incertidumbre.html
+  Guardada: Cómo invertir con criterio en tiempos de incertidumbre
+Dominios: 14 | Páginas: 15
+  Inspeccionando: http://quiosco.orbyt.es/
+  Guardada: Orbyt - Tu quiosco de suscripción digital online.
+Dominios: 15 | Páginas: 16
+  Inspeccionando: https://cuidateplus.marca.com/
+  Guardada: CuÃ­datePlus | Portal especializado en enfermedades y salud
+Dominios: 16 | Páginas: 17
+  Inspeccionando: https://www.diariomedico.com/
+  Guardada: Diario MÃ©dico
+Dominios: 17 | Páginas: 18
+  Inspeccionando: https://www.expansion.com/
+  Guardada: Expansión - Diario Económico e información de mercados
+Dominios: 18 | Páginas: 19
+  Inspeccionando: https://www.marca.com
+  Guardada: MARCA - Diario online líder en información deportiva
+Dominios: 19 | Páginas: 20
+  Inspeccionando: https://www.escuelaunidadeditorial.es/
+  Guardada: ESUE Escuela de Unidad Editorial
+Dominios: 20 | Páginas: 21
+  Inspeccionando: http://www.reverso.net/
+Error: 403 Client Error: Forbidden for url: http://www.reverso.net/
+  Inspeccionando: https://twitter.com/elmundoes
+  Guardada: EL MUNDO (@elmundoes) / X
+Dominios: 21 | Páginas: 22
+  Inspeccionando: https://www.facebook.com/elmundo
+  Guardada: El Mundo
+Dominios: 22 | Páginas: 23
+    Inspeccionando: http://quiosco.elmundo.orbyt.es/
+    Guardada: El Mundo en Orbyt - SuscripciÃ³n digital online.
+Dominios: 23 | Páginas: 24
+    Inspeccionando: https://www.instagram.com/cooking_elmundo/
+    Guardada: Cooking (@cooking_elmundo) • Instagram photos and videos
+Dominios: 24 | Páginas: 25
+    Inspeccionando: https://www.tiktok.com/@cookingelmundo
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@cookingelmundo
+    Inspeccionando: https://seguro.elmundo.es/ueregistro/v1/oauth/servidor/solicitud-autorizacion?response_type=code&client_id=10630&redirect_uri=https://cooking.elmundo.es/login/callback
+    Guardada: UeUserAccount
+Dominios: 24 | Páginas: 26
+    Inspeccionando: https://twitter.com/elmundo_america
+    Guardada: elmundoamerica (@elmundo_america) / X
+Dominios: 24 | Páginas: 27
+    Inspeccionando: https://www.youtube.com/@gigsbergtickets
+    Guardada: Gigsberg - YouTube
+Dominios: 25 | Páginas: 28
+    Inspeccionando: https://www.linkedin.com/company/102629547
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/company/102629547
+    Inspeccionando: https://www.tiktok.com/@gigsberg_tickets
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@gigsberg_tickets
+    Inspeccionando: https://registro.mibebeyyo.com/suscripcion/mibb?ref=LOGIN_PC
+    Guardada: Revista Mi bebé y yo | Suscríbete Gratis
+Dominios: 26 | Páginas: 29
+    Inspeccionando: https://tienda.mibebeyyo.com/?utm_source=web_sfera&utm_medium=boton_sfera&utm_campaign=sfera_boton
+    Guardada: Tienda Mi bebé y yo
+Dominios: 27 | Páginas: 30
+    Inspeccionando: https://luckymistercasino.com/
+Error: HTTPSConnectionPool(host='luckymistercasino.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+    Inspeccionando: https://uniquecasinoenligne.net/
+Error: HTTPSConnectionPool(host='uniquecasinoenligne.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1000)')))
+    Inspeccionando: https://win-ma-chance.org/
+Error: HTTPSConnectionPool(host='win-ma-chance.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+    Inspeccionando: https://www.feriabebe.com/
+Error: HTTPSConnectionPool(host='www.mibebeyyoferia.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+    Inspeccionando: https://quimamme.corriere.it
+    Guardada: Quimamme | Gravidanza, parto, bambini e allattamento
+Dominios: 28 | Páginas: 31
+    Inspeccionando: https://www.omeubebe.com
+    Guardada: 
+Dominios: 29 | Páginas: 32
+    Inspeccionando: https://bebesetmamans.20minutes.fr/index.php
+    Guardada: Grossesse, bébé et magazine Bébés et Mamans gratuit - Bébés et Mamans
+Dominios: 30 | Páginas: 33
+    Inspeccionando: https://www.tiktok.com/@mibebeyyoes
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@mibebeyyoes
+    Inspeccionando: https://open.spotify.com/show/6jwpKk8mKDAYrkfiwMDKpj
+    Guardada: Mi bebé y yo: Embarazo, bebés y familias | Listen to the Podcast on Spotify
+Dominios: 31 | Páginas: 34
+    Inspeccionando: https://encuentratuplan.saposyprincesas.com/?utm_source=saposyprincesas&utm_medium=web&utm_campaign=organic&utm_content=home_page
+    Guardada: Encuentra tu Plan - Sapos y Princesas
+Dominios: 32 | Páginas: 35
+    Inspeccionando: https://gostudyaus.es/?utm_campaign=55915311-SP%20-%20Partnership%20Sapos%20y%20Princesas&utm_source=partnership_saposyprincesas&utm_medium=partnership_saposyprincesas_art&utm_term=partnership_saposyprincesas_art&utm_content=partnership_saposyprincesas_art
+Error: 403 Client Error: Forbidden for url: https://gostudyaus.es/?utm_campaign=55915311-SP%20-%20Partnership%20Sapos%20y%20Princesas&utm_source=partnership_saposyprincesas&utm_medium=partnership_saposyprincesas_art&utm_term=partnership_saposyprincesas_art&utm_content=partnership_saposyprincesas_art
+    Inspeccionando: https://www.whatsapp.com/channel/0029VaDtHqzBlHpZVKYTzJ2t
+    Guardada: Sapos y Princesas - WhatsApp channel
+Dominios: 33 | Páginas: 36
+    Inspeccionando: https://t.me/saposyprincesas
+    Guardada: Telegram: View @saposyprincesas
+Dominios: 34 | Páginas: 37
+    Inspeccionando: https://twitter.com/SaposyPrincesas
+    Guardada: Sapos y Princesas (@SaposyPrincesas) / X
+Dominios: 34 | Páginas: 38
+    Inspeccionando: https://www.linkedin.com/company/sapos-y-princesas/
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/company/sapos-y-princesas/
+    Inspeccionando: https://www.tiktok.com/@sapos_y_princesas
+Error: 403 Client Error: Forbidden for url: https://www.tiktok.com/@sapos_y_princesas
+    Inspeccionando: https://www.telefonica.es/es/
+    Guardada: TelefÃ³nica: compaÃ±Ã­a lÃ­der en telecomunicaciones
+Dominios: 35 | Páginas: 39
+    Inspeccionando: https://www.segurcaixaadeslas.es/
+    Guardada: ▷ Seguros de salud Adeslas: las mejores coberturas médicas
+Dominios: 36 | Páginas: 40
+    Inspeccionando: https://www.astrazeneca.es/
+Error: 403 Client Error: Forbidden for url: https://www.astrazeneca.es/
+    Inspeccionando: https://www.cantabrialabs.es/
+    Guardada: Cantabria Labs España | Ciencia que se pone en tu piel
+Dominios: 37 | Páginas: 41
+    Inspeccionando: https://fundacionlacaixa.org/
+Error: 403 Client Error: Forbidden for url: https://fundacionlacaixa.org/
+    Inspeccionando: https://www.renault.es/
+    Guardada: Renault EspaÃ±a - Compra tu vehÃ­culo nuevo - PÃ¡gina web oficial
+Dominios: 38 | Páginas: 42
+    Inspeccionando: https://www.santander.com/
+    Guardada: Santander Corporate Website
+Dominios: 39 | Páginas: 43
+    Inspeccionando: https://unidadeditorial.my.canva.site/media-kit-ue-innovacion
+    Guardada: Media Kit UE Innovacion
+Dominios: 40 | Páginas: 44
+    Inspeccionando: https://ojdinteractiva.ojd.es/acceso
+    Guardada: Audiencia de medios digitales en España | OJDinteractiva
+Dominios: 41 | Páginas: 45
+    Inspeccionando: https://ami.info/
+    Guardada: AMI - Asociación de Medios de Información
+Dominios: 42 | Páginas: 46
+    Inspeccionando: https://amic.media/
+    Guardada: AMIC
+Dominios: 43 | Páginas: 47
+    Inspeccionando: https://www.anunciantes.com/
+    Guardada: 
+Dominios: 44 | Páginas: 48
+    Inspeccionando: https://www.revistasari.es/
+    Guardada: ARI AsociaciÃ³n de Revistas |
+            
+              
+                Home
+Dominios: 45 | Páginas: 49
+    Inspeccionando: https://clabe.org/
+    Guardada: CLABE.org
+Dominios: 46 | Páginas: 50
+    Inspeccionando: https://coneqtia.com/
+    Guardada: Asociación de Prensa Profesional - CONEQTIA
+Dominios: 47 | Páginas: 51
+    Inspeccionando: https://www.lafede.es/
+    Guardada: La AsociaciÃ³n de Empresas de la ComunicaciÃ³n |  La FEDE
+Dominios: 48 | Páginas: 52
+    Inspeccionando: https://iabspain.es/
+    Guardada: IAB Spain
+Dominios: 49 | Páginas: 53
+    Inspeccionando: https://www.linkedin.com/company/ojd-espa%C3%B1a/
+Error: 403 Client Error: Forbidden for url: https://www.linkedin.com/company/ojd-espa%C3%B1a/
+    Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Fcompartiendoconocimiento.elmundo.es%2Fimpulsar-la-agricultura-de-precision-en-espana-podria-aumentar-la-produccion-agricola-en-mas-de-54-000-millones-de-euros-hasta-2050%3Fcid%3DSMBOSO22801%26s_kw%3DBC-twitter&text=Impulsar la agricultura de precisión en España podría aumentar la producción agrícola en más de 54.000 millones de euros hasta 2050&wrap_links=true
+    Guardada: X - The Everything App / X
+Dominios: 49 | Páginas: 54
+    Inspeccionando: https://www.bbva.es/empresas.html
+Error: 403 Client Error: Forbidden for url: https://www.bbva.es/empresas.html
+    Inspeccionando: https://agrarium.es/
+    Guardada: Agrarium - Agrarium
+Dominios: 50 | Páginas: 55
+    Inspeccionando: https://twitter.com/telva
+    Guardada: Telva (@telva) / X
+Dominios: 50 | Páginas: 56
+    Inspeccionando: https://www.abanca.com/es/inversion/inversion-inteligente/
+    Guardada: Podcast InversiÃ³n Inteligente: InversiÃ³n con Finect Talks y ABANCA
+Dominios: 51 | Páginas: 57
+    Inspeccionando: https://twitter.com/intent/tweet?url=https%3A%2F%2Finversioninteligente.expansion.com%2Fcomo-invertir-con-criterio-en-tiempos-de-incertidumbre.html&text=C%C3%B3mo%20invertir%20con%20criterio%20en%20tiempos%20de%20incertidumbre&via=uestudio_es
+    Guardada: X - The Everything App / X
+Dominios: 51 | Páginas: 58
+    Inspeccionando: https://music.amazon.es/podcasts/ead1db04-c4a3-43da-ac33-10611b027f38/episodes/02eaab9d-8450-4a8b-83e6-fd806f7e9a68/inversin-inteligente-de-abanca-inversiones-invierte-seguro-con-guendalina-bolis--inversin-inteligente?ref=dm_sh_lLgoGFPwzHdWLATYyQcN43Mup
+    Guardada: 
+Dominios: 52 | Páginas: 59
+    Inspeccionando: https://podcasts.apple.com/es/podcast/invierte-seguro-con-guendalina-bolis-inversi%C3%B3n-inteligente/id1820221609?i=1000799578797
+    Guardada: Invierte seguro con Guendalina... - Inversión Inteligente de ABANCA Inversiones - Apple Podcasts
+Dominios: 53 | Páginas: 60
+    Inspeccionando: https://youtu.be/UMKLWPjAQgA
+    Guardada: Invierte seguro con Guendalina Bolis | InversiÃ³n Inteligente - YouTube
+Dominios: 53 | Páginas: 61
+    Inspeccionando: https://www.ivoox.com/como-invertir-criterio-tiempos-incertidumbre-audios-mp3_rf_183190015_1.html
+Error: 429 Client Error: Too Many Requests for url: https://www.ivoox.com/como-invertir-criterio-tiempos-incertidumbre-audios-mp3_rf_183190015_1.html
+    Inspeccionando: https://youtu.be/UMKLWPjAQgA 
+    Guardada: Invierte seguro con Guendalina Bolis | InversiÃ³n Inteligente - YouTube
+Dominios: 53 | Páginas: 62
+    Inspeccionando: http://uestudio.es/
+    Guardada: UE Studio
+Dominios: 54 | Páginas: 63
+    Inspeccionando: https://orbyt.custhelp.com
+    Guardada: Orbyt – Ayuda
+Dominios: 55 | Páginas: 64
+    Inspeccionando: http://orbyt.es/que-es-orbyt
+    Guardada: ¿Qué es Orbyt?
+Dominios: 56 | Páginas: 65
+    Inspeccionando: https://registro-quiosco.orbyt.es/micuenta/v1/es/auth?view=signup&url_redirect=https://quiosco.orbyt.es/
+    Guardada: UeUserAccount
+Dominios: 57 | Páginas: 66
+    Inspeccionando: https://promociones.orbyt.es/orbyt/index.html
+    Guardada: Orbyt - Tu quiosco de suscripción digital online.
+Dominios: 57 | Páginas: 67
+    Inspeccionando: https://quiosco.expansionpro.orbyt.es/
+    Guardada: ExpansiÃ³n en Orbyt - SuscripciÃ³n digital online.
+Dominios: 58 | Páginas: 68
+    Inspeccionando: https://quiosco.elperiodico.orbyt.es/
+    Guardada: El Periódico - Tu quiosco de suscripción digital online.
+Dominios: 59 | Páginas: 69
+    Inspeccionando: https://quiosco.larazon.orbyt.es/
+    Guardada: Orbyt La RazÃ³n - Tu quiosco de suscripciÃ³n digital online.
+Dominios: 60 | Páginas: 70
+    Inspeccionando: https://quiosco.periodicodeespana.orbyt.es/
+    Guardada: El Periodico de España - Tu quiosco de suscripción digital online.
+Dominios: 61 | Páginas: 71
+    Inspeccionando: https://quiosco.marca.orbyt.es/
+    Guardada: Marca en Orbyt - SuscripciÃ³n digital online.
+Dominios: 62 | Páginas: 72
+    Inspeccionando: https://quiosco.sport.orbyt.es/
+    Guardada: Sport - Tu quiosco de suscripción digital online.
+Dominios: 63 | Páginas: 73
+    Inspeccionando: https://quiosco.estadiodeportivo.orbyt.es/
+    Guardada: Estadio deportivo - Tu quiosco de suscripción digital online.
+Dominios: 64 | Páginas: 74
+    Inspeccionando: https://quiosco.diaridegirona.orbyt.es/
+    Guardada: Diari de Girona- Tu quiosco de suscripción digital online.
+Dominios: 65 | Páginas: 75
+    Inspeccionando: https://quiosco.elperiodicocordoba.orbyt.es/
+    Guardada: El Periódico de Córdoba - Tu quiosco de suscripción digital online.
+Dominios: 66 | Páginas: 76
+    Inspeccionando: https://quiosco.diariodeibiza.orbyt.es/
+    Guardada: Diario Ibiza - Tu quiosco de suscripción digital online.
+Dominios: 67 | Páginas: 77
+    Inspeccionando: https://quiosco.diariodemallorca.orbyt.es/
+    Guardada: Diario de Mallorca - Tu quiosco de suscripción digital online.
+Dominios: 68 | Páginas: 78
+    Inspeccionando: https://quiosco.elcorreogallego.orbyt.es/
+    Guardada: Orbyt El Correo Gallego - Tu quiosco de suscripción digital online.
+Dominios: 69 | Páginas: 79
+    Inspeccionando: https://quiosco.laopinion.orbyt.es/
+    Guardada: La OpiniÃ³n de Tenerife - Tu quiosco de suscripciÃ³n digital online.
+Dominios: 70 | Páginas: 80
+    Inspeccionando: https://quiosco.elperiodicoaragon.orbyt.es/
+    Guardada: El Periódico de Aragón - Tu quiosco de suscripción digital online.
+Dominios: 71 | Páginas: 81
+    Inspeccionando: https://quiosco.elperiodicoextremadura.orbyt.es/
+    Guardada: El Periódico de Extremadura - Tu quiosco de suscripción digital online.
+Dominios: 72 | Páginas: 82
+    Inspeccionando: https://quiosco.emporda.orbyt.es/
+    Guardada: Emporda - Tu quiosco de suscripción digital online.
+Dominios: 73 | Páginas: 83
+    Inspeccionando: https://quiosco.elfarodeceuta.orbyt.es/
+    Guardada: Orbyt El Faro de Ceuta - Tu quiosco de suscripción digital online.
+Dominios: 74 | Páginas: 84
+    Inspeccionando: https://quiosco.farodevigo.orbyt.es/
+    Guardada: Faro de vigo - Tu quiosco de suscripción digital online.
+Dominios: 75 | Páginas: 85
+    Inspeccionando: https://quiosco.elfarodemelilla.orbyt.es/
+    Guardada: Orbyt El Faro de Melilla - Tu quiosco de suscripción digital online.
+Dominios: 76 | Páginas: 86
+    Inspeccionando: https://quiosco.lagacetadesalamanca.orbyt.es/
+    Guardada: Orbyt La Gaceta de Salamanca - Tu quiosco de suscripción digital online
+Dominios: 77 | Páginas: 87
+    Inspeccionando: https://quiosco.diarioinformacion.orbyt.es/
+    Guardada: Diario Información - Tu quiosco de suscripción digital online.
+Dominios: 78 | Páginas: 88
+    Inspeccionando: https://quiosco.lne.orbyt.es/
+    Guardada: La Nueva EspaÃ±a - Tu quiosco de suscripciÃ³n digital online.
+Dominios: 79 | Páginas: 89
+    Inspeccionando: https://quiosco.laopinioncoruna.orbyt.es/
+    Guardada: La OpiniÃ³n de la CoruÃ±a - Tu quiosco de suscripciÃ³n digital online.
+Dominios: 80 | Páginas: 90
+    Inspeccionando: https://quiosco.laopiniondemalaga.orbyt.es/
+    Guardada: La Opinión de Málaga - Tu quiosco de suscripción digital online.
+Dominios: 81 | Páginas: 91
+    Inspeccionando: https://quiosco.laopiniondemurcia.orbyt.es/
+    Guardada: La OpiniÃ³n de Murcia - Tu quiosco de suscripciÃ³n digital online.
+Dominios: 82 | Páginas: 92
+    Inspeccionando: https://quiosco.laopiniondezamora.orbyt.es/
+    Guardada: La Opinión de Zamora - Tu quiosco de suscripción digital online.
+Dominios: 83 | Páginas: 93
+    Inspeccionando: https://quiosco.laprovincia.orbyt.es/
+    Guardada: La Provincia - Tu quiosco de suscripción digital online.
+Dominios: 84 | Páginas: 94
+    Inspeccionando: https://quiosco.levante-emv.orbyt.es/
+    Guardada: Levante-emv - Tu quiosco de suscripción digital online.
+Dominios: 85 | Páginas: 95
+    Inspeccionando: https://quiosco.mallorcazeitung.orbyt.es/
+    Guardada: Mallorca Zeitung - Tu quiosco de suscripción digital online.
+Dominios: 86 | Páginas: 96
+    Inspeccionando: https://quiosco.mediterraneo.orbyt.es/
+    Guardada: El Periódico Mediterráneo - Tu quiosco de suscripción digital online.
+Dominios: 87 | Páginas: 97
+    Inspeccionando: https://quiosco.regio7.orbyt.es/
+    Guardada: Regió 7 - Tu quiosco de suscripción digital online.
+Dominios: 88 | Páginas: 98
+    Inspeccionando: https://quiosco.telva.orbyt.es/
+    Guardada: Telva en Orbyt - SuscripciÃ³n digital online.
+Dominios: 89 | Páginas: 99
+    Inspeccionando: https://quiosco.telvanovias.orbyt.es/
+    Guardada: Orbyt - Telva Novias
+Dominios: 90 | Páginas: 100
+    Inspeccionando: https://quiosco.telvaliving.orbyt.es/
+    Guardada: Orbyt - Telva Living
+Dominios: 91 | Páginas: 101
+    Inspeccionando: https://quiosco.yodona.orbyt.es/
+    Guardada: Orbyt - Yodona
+Dominios: 92 | Páginas: 102
+    Inspeccionando: https://quiosco.fueradeserie.orbyt.es/
+    Guardada: Orbyt - Fuera de Serie
+Dominios: 93 | Páginas: 103
+    Inspeccionando: https://quiosco.guiasmarca.orbyt.es/
+^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/013-resultados ricos.py", line 160, in <module>
+    inspecciona()                                      # Comienza la exploración
+    ^^^^^^^^^^^^^
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/013-resultados ricos.py", line 100, in inspecciona
+    time.sleep(2)                              # Espera dos segundos
+    ^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligenci
+a Artificial/007-Mi propio Google$ 

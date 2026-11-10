@@ -1,0 +1,11 @@
+Datetime: 2026-11-10T08:54:07.609Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 021-fusionamos.py
+
+Result:
+Páginas existentes: 0
+Dominios existentes: 0
+No permitido por robots.txt: https://elmundo.es/
+Exploración finalizada
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteli
+gencia Artificial/007-Mi propio Google$ 
