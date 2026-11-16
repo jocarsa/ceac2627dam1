@@ -1,2 +1,0 @@
-# Placas base. Formatos
-

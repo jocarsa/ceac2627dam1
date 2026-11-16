@@ -1,2 +1,0 @@
-# Edición de programas
-

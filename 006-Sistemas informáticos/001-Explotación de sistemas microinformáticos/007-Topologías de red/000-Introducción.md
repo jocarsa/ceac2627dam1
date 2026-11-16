@@ -1,2 +1,0 @@
-# Topologías de red
-

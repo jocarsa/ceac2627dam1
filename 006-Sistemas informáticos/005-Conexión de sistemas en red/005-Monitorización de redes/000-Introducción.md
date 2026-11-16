@@ -1,2 +1,0 @@
-# Monitorización de redes
-

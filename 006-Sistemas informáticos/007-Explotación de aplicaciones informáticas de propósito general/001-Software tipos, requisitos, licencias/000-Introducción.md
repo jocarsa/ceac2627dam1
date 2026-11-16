@@ -1,2 +1,0 @@
-# Software tipos, requisitos, licencias
-

@@ -1,2 +1,0 @@
-# Analizadores de código
-

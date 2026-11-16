@@ -1,2 +1,0 @@
-# Procedimiento de instalación
-

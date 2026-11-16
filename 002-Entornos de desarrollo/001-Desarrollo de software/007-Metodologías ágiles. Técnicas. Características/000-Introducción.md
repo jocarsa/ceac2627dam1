@@ -1,2 +1,0 @@
-# Metodologías ágiles. Técnicas. Características
-

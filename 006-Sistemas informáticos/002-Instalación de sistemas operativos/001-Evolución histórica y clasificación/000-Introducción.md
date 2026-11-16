@@ -1,2 +1,0 @@
-# Evolución histórica y clasificación
-

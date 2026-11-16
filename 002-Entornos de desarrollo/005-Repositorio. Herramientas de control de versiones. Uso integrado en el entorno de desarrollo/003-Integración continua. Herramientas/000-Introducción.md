@@ -1,2 +1,0 @@
-# Integración continua. Herramientas
-

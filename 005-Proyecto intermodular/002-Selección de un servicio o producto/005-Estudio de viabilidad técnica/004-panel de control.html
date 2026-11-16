@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clientes × Productos · Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#151e30;--line:#2c3952;--text:#edf2ff;--muted:#9aabc7;--pink:#e879b3;--green:#48dca3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:13px system-ui,Arial,sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;background:#263651;color:var(--text);border:1px solid #40506c;border-radius:6px;padding:6px 10px}button:hover{filter:brightness(1.18)}button.primary{background:var(--pink);color:#251522;border-color:var(--pink);font-weight:700}button.danger{color:#ff9ba6}button.icon{padding:3px 7px;font-size:13px}
+input,select{background:#10192b;color:var(--text);border:1px solid #384966;border-radius:5px;padding:5px 7px;min-width:0}
+input[type=checkbox]{accent-color:var(--green);width:17px;height:17px;cursor:pointer}
+input[type=month]{width:135px}input[type=search]{width:190px}
+.app{height:100dvh;min-height:500px;display:flex;flex-direction:column;gap:9px;padding:12px 16px;max-width:1920px;margin:auto}
+header,.toolbar,.metrics,.chartbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;flex:none}
+h1{font-size:18px;margin:0;letter-spacing:-.3px}h2{font-size:14px;margin:0}small,.muted{color:var(--muted)}
+.metrics{flex:none}.metric{flex:1;min-width:130px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.metric strong{font-size:19px}.metric span{font-size:11px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:9px 11px;min-height:0}
+.tablepanel{flex:1 1 42%;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.toolbar{flex:none}.toolbar .right{margin-left:auto;display:flex;gap:7px;align-items:center}
+.tablewrap{min-height:0;flex:1;overflow:auto;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:620px}
+th,td{border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center;padding:4px 6px;height:33px;white-space:nowrap}
+th{background:#202e47;position:sticky;top:0;z-index:2;height:52px}
+th:first-child,td:first-child{position:sticky;left:0;text-align:left;z-index:1;background:#19263b;min-width:190px;width:210px}
+th:first-child{z-index:3;background:#202e47}th:last-child,td:last-child{border-right:0}tfoot td{position:sticky;bottom:0;background:#25364d!important;font-weight:750;color:#b7e6d1;z-index:2;height:36px}tfoot td:first-child{z-index:3}
+.product-head{display:flex;align-items:center;justify-content:center;gap:5px}.product-title{font-weight:650}.product-price{color:var(--green);font-size:11px;margin-top:2px}
+.clientrow{display:flex;align-items:center;gap:6px}.clientname{flex:1;overflow:hidden;text-overflow:ellipsis;max-width:175px}
+.checkcell{display:flex;align-items:center;justify-content:center;gap:7px}
+.datebtn{font-size:10px;padding:3px 5px;color:var(--muted);background:#18273a}.datebtn.active{color:#ccefe0}
+.total{font-weight:700;color:var(--green)}
+.expensespanel{flex:0 0 19%;min-height:105px;display:flex;flex-direction:column;gap:6px;overflow:hidden}.expensespanel .tablewrap{flex:1;min-height:0}.expenses-table th{height:28px}.expenses-table th:first-child,.expenses-table td:first-child{width:auto;min-width:160px}.expenses-table td{height:29px}.chartpanel{flex:1 1 35%;min-height:185px;display:flex;flex-direction:column;gap:5px}
+.chartbar{justify-content:space-between;flex:none}.chartcontrols{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.legend{display:flex;gap:12px;font-size:11px;color:var(--muted)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+canvas{width:100%;flex:1;min-height:90px;display:block}.chartnote{font-size:11px;color:var(--muted);flex:none}
+dialog{border:1px solid #42516d;border-radius:11px;background:#18243a;color:var(--text);padding:16px;width:min(340px,calc(100vw - 30px));box-shadow:0 18px 65px #0009}
+dialog::backdrop{background:#0009}dialog h2{font-size:17px;margin:0 0 12px}dialog label{display:block;color:var(--muted);font-size:12px;margin:9px 0 4px}dialog input{width:100%}dialog menu{padding:0;margin:15px 0 0;display:flex;justify-content:flex-end;gap:8px}
+@media(max-width:750px){.app{height:auto;min-height:100dvh}.tablepanel{height:52vh;flex:auto}.expensespanel{height:200px;flex:auto}.chartpanel{height:280px;flex:auto}header{align-items:flex-start}.metric{min-width:45%}.toolbar .right{margin-left:0}}
+
+
+/* Identidad visual jocarsa-iu: paleta HSL, chaflanes y estructura compacta */
+:root{color-scheme:light;--tono:200;--saturacion:50%;--brillo:30%;--escalon:20%;--color0:hsl(200 50% 12%);--color:hsl(200 50% 30%);--color2:hsl(200 50% 50%);--color3:hsl(200 50% 92%);--chaflan:11px;--bg:#e7f1f6;--panel:#fff;--line:#c7d9e4;--text:#173d56;--muted:#567286;--pink:#285e7b;--green:#16704e}
+body{font-family:Ubuntu,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.app{max-width:none;padding:9px 12px;gap:7px}
+.app>header{background:linear-gradient(105deg,var(--color0),var(--color));color:white;padding:10px 14px;border-bottom:3px solid var(--color2);clip-path:polygon(0 0,calc(100% - var(--chaflan)) 0,100% var(--chaflan),100% 100%,0 100%)}
+.app>header h1{color:white;font-size:18px}.app>header small{color:#d5e9f4}
+button{background:#e2edf4;color:#17435e;border:1px solid #adc9d9;border-radius:0;clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,0 100%)}
+button.primary{background:var(--color);border-color:var(--color);color:white}button.danger{color:#a3273d}
+.app>header button{background:#f1f7fa;color:#17435e;border-color:#bdd5e2}
+input,select{background:#f7fafd;color:#173d56;border:1px solid #b9cbd9;border-radius:0;clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,0 100%)}
+input[type=checkbox]{accent-color:var(--color)}
+.metric{background:white;border:1px solid var(--line);border-left:3px solid var(--color2);border-radius:0;padding:7px 10px;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%)}
+.metric strong{color:var(--color0);font-size:17px}.metric span{color:#55758a}
+.panel{border-radius:0;border:1px solid var(--line);border-left:3px solid var(--color2);background:white;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}
+.tablewrap{border-radius:0;border-color:var(--line)}
+th{background:var(--color);color:white}th:first-child{background:var(--color)}
+th,td{border-color:#d9e6ed}td:first-child{background:#f0f7fa}tbody tr:nth-child(even) td{background:#f4f9fc}tbody tr:hover td{background:#dceef7}
+tfoot td{background:#d9eaf3!important;color:#164e69!important}
+.product-price,.total{color:#16704e}.datebtn{background:#e3f0f6;color:#285e7b}.datebtn.active{color:#135e7a}
+.chartnote,.legend,small,.muted{color:#567286}
+dialog{border:2px solid var(--color2);border-radius:0;background:white;color:#173d56;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+dialog label{color:#466b80}dialog input{background:#f7fafd;color:#173d56}
+:where(button,input,select):focus-visible{outline:3px solid #dba92f;outline-offset:2px}
+
+/* Dos columnas: gastos y gráfica a la izquierda, balance a la derecha */
+.bottom-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;flex:1 1 54%;min-height:0}
+.bottom-left{display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0}
+.bottom-left .expensespanel{flex:0 0 39%;min-height:100px}
+.bottom-left .chartpanel{flex:1 1 61%;min-height:150px}
+.monthlypanel{display:flex;flex-direction:column;gap:7px;min-width:0;overflow:hidden}
+.monthlypanel .tablewrap{flex:1;min-height:0}
+.monthly-table{min-width:0}
+.monthly-table th{height:34px}
+.monthly-table th:first-child,.monthly-table td:first-child{min-width:85px;width:auto}
+.monthly-table td{height:31px;font-variant-numeric:tabular-nums}
+.monthly-table .negative{color:#b52c43;font-weight:700}
+.monthly-table .positive{color:#16704e;font-weight:700}
+@media(max-width:900px){.app{height:auto;min-height:100dvh}.bottom-layout{grid-template-columns:1fr;flex:auto}.bottom-left .expensespanel{height:210px;flex:auto}.bottom-left .chartpanel{height:290px;flex:auto}.monthlypanel{height:340px}}
+</style></head>
+<body><main class="app">
+<header><div><h1>jocarsa | rentabilidad</h1><small>Clientes, productos y gastos · panel de rentabilidad</small></div><div><button id="export">Exportar CSV</button> <button id="reset" class="danger">Restablecer demo</button></div></header>
+<div class="metrics"><div class="metric"><span>Clientes</span><strong id="mClients">0</strong></div><div class="metric"><span>Productos</span><strong id="mProducts">0</strong></div><div class="metric"><span>Contrataciones activas</span><strong id="mSubs">0</strong></div><div class="metric"><span>Facturación mensual</span><strong id="mMrr">0 €</strong></div><div class="metric"><span>Ingresos acumulados</span><strong id="mTotal">0 €</strong></div><div class="metric"><span>Gastos acumulados</span><strong id="mExpenses">0 €</strong></div><div class="metric"><span>Beneficio neto</span><strong id="mProfit">0 €</strong></div></div>
+<section class="panel tablepanel"><div class="toolbar"><button class="primary" id="addClient">+ Cliente</button><button id="addProduct">+ Producto</button><button id="editCosts">⚙ Inversión inicial</button><input id="search" type="search" placeholder="Buscar cliente…"><div class="right"><small id="status"></small></div></div>
+<div class="tablewrap"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody><tfoot id="tfoot"></tfoot></table></div></section>
+<div class="bottom-layout"><div class="bottom-left"><section class="panel expensespanel"><div class="toolbar"><h2>Gastos mensuales</h2><button class="primary" id="addExpense">+ Gasto</button><small class="muted">Importes recurrentes desde la fecha indicada</small><div class="right"><strong id="expenseNow"></strong></div></div><div class="tablewrap"><table class="expenses-table"><thead><tr><th>Gasto</th><th>Importe / mes</th><th>Desde</th><th>Acciones</th></tr></thead><tbody id="expenseBody"></tbody><tfoot><tr><td>TOTAL GASTOS ACTIVOS / MES</td><td id="expenseSum"></td><td colspan="2"></td></tr></tfoot></table></div></section>
+<section class="panel chartpanel"><div class="chartbar"><div><h2>Evolución de ingresos</h2><div class="legend"><span><i class="dot" style="background:#bc477d"></i>Mensual</span><span><i class="dot" style="background:#18875e"></i>Acumulado</span><span><i class="dot" style="background:#d18925"></i>Gastos</span><span><i class="dot" style="background:#285e9c"></i>Beneficio</span></div></div><div class="chartcontrols"><label>Desde <input id="from" type="month"></label><label>Hasta <input id="to" type="month"></label><select id="chartMode"><option value="both">Ambas</option><option value="monthly">Mensual</option><option value="cumulative">Acumulado</option><option value="profit">Beneficio</option></select></div></div><canvas id="chart"></canvas><div class="chartnote" id="chartNote"></div></section></div><section class="panel monthlypanel"><div class="toolbar"><h2>Balance mensual</h2><small class="muted">Detalle del periodo seleccionado</small></div><div class="tablewrap"><table class="monthly-table"><thead><tr><th>Mes</th><th>Ingresos</th><th>Gastos</th><th>Balance</th></tr></thead><tbody id="monthlyBody"></tbody><tfoot><tr><td>TOTAL</td><td id="monthlyIncomeTotal"></td><td id="monthlySpentTotal"></td><td id="monthlyBalanceTotal"></td></tr></tfoot></table></div></section></div>
+</main>
+<dialog id="editor"><form method="dialog" id="editorForm"><h2 id="editorTitle"></h2><div id="editorFields"></div><menu><button type="button" class="danger" id="editorDelete" hidden>Eliminar</button><button type="button" id="editorCancel">Cancelar</button><button class="primary" id="editorSave" value="save">Guardar</button></menu></form></dialog>
+<script>
+'use strict';
+const KEY='jocarsa-clientes-productos-v1',UIKEY='jocarsa-clientes-productos-ui-v2';
+const $=id=>document.getElementById(id),eur=new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR'});
+const localDate=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const month=(y,m)=>`${y}-${String(m+1).padStart(2,'0')}`;
+const demo=()=>({products:[{id:'p1',name:'Producto A',price:29},{id:'p2',name:'Producto B',price:49},{id:'p3',name:'Producto C',price:79},{id:'p4',name:'Producto D',price:119}],clients:['Ana García','Carlos López','Lucía Martínez','David Pérez','Elena Ruiz','Pablo Sánchez','Marta Torres','Javier Gómez'].map((name,i)=>({id:'c'+i,name})),purchases:[{c:'c0',p:'p1',date:'2026-01-10'},{c:'c0',p:'p2',date:'2026-03-01'},{c:'c1',p:'p2',date:'2026-02-12'},{c:'c2',p:'p3',date:'2026-04-05'},{c:'c3',p:'p1',date:'2026-01-19'},{c:'c3',p:'p4',date:'2026-06-01'},{c:'c4',p:'p1',date:'2026-05-14'},{c:'c5',p:'p2',date:'2026-07-01'},{c:'c6',p:'p3',date:'2026-02-03'},{c:'c7',p:'p4',date:'2026-08-15'}]});
+let data;try{data=JSON.parse(localStorage.getItem(KEY))||demo();if(!Array.isArray(data.clients)||!Array.isArray(data.products)||!Array.isArray(data.purchases))throw Error('Datos inválidos')}catch{data=demo()}
+if(!data.costs||typeof data.costs!=='object')data.costs={monthly:0,initial:0};
+if(!Array.isArray(data.expenses)){data.expenses=[];if(Number(data.costs.monthly)>0)data.expenses.push({id:'legacy-monthly',name:'Gastos fijos anteriores',amount:Number(data.costs.monthly),date:'2000-01-01'});data.costs.monthly=0;localStorage.setItem(KEY,JSON.stringify(data))}
+let ui={};try{ui=JSON.parse(localStorage.getItem(UIKEY))||{}}catch{}
+const save=()=>{localStorage.setItem(KEY,JSON.stringify(data));renderAll()},saveUI=()=>localStorage.setItem(UIKEY,JSON.stringify({from:$('from').value,to:$('to').value,mode:$('chartMode').value,search:$('search').value}));
+const id=()=>globalThis.crypto?.randomUUID?.()||'id'+Date.now()+Math.random().toString(36).slice(2);
+const purchase=(c,p)=>data.purchases.find(x=>x.c===c&&x.p===p);
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+function btn(label,fn,cls='icon',title=''){const b=el('button',cls,label);b.type='button';b.title=title||label;b.onclick=fn;return b}
+function renderTable(){
+ const head=$('thead'),body=$('tbody'),foot=$('tfoot');head.replaceChildren();body.replaceChildren();foot.replaceChildren();
+ head.append(el('th','','Cliente / editar'));
+ for(const p of data.products){const th=el('th');const line=el('div','product-head');line.append(el('span','product-title',p.name),btn('✎',()=>openEditor('product',p.id),'icon','Editar producto'));th.append(line,el('div','product-price',eur.format(p.price)+'/mes'));head.append(th)}
+ head.append(el('th','','Total / mes'));
+ const q=$('search').value.trim().toLocaleLowerCase('es');let visible=0;const colTotals=data.products.map(()=>0);let grandTotal=0;
+ for(const c of data.clients){if(!c.name.toLocaleLowerCase('es').includes(q))continue;visible++;
+ const tr=el('tr'),td=el('td'),name=el('div','clientrow');
+ name.append(el('span','clientname',c.name),btn('✎',()=>openEditor('client',c.id),'icon','Editar cliente'));td.append(name);tr.append(td);
+ let total=0;
+ for(const [pi,p] of data.products.entries()){const td=el('td'),wrap=el('div','checkcell'),x=purchase(c.id,p.id);
+ const cb=document.createElement('input');cb.type='checkbox';cb.checked=!!x;cb.setAttribute('aria-label',`${c.name}: ${p.name}`);cb.onchange=()=>{if(cb.checked)data.purchases.push({c:c.id,p:p.id,date:localDate()});else data.purchases=data.purchases.filter(a=>!(a.c===c.id&&a.p===p.id));save()};
+ wrap.append(cb);
+ if(x){if(x.date<=localDate()){total+=Number(p.price)||0;colTotals[pi]+=Number(p.price)||0;}wrap.append(btn(x.date.slice(5).split('-').reverse().join('/'),()=>openEditor('date',c.id,p.id),'datebtn active','Fecha de inicio: '+x.date))}
+ td.append(wrap);tr.append(td)}
+ tr.append(el('td','total',eur.format(total)));grandTotal+=total;body.append(tr)}
+ if(!visible){const tr=el('tr'),td=el('td','','Sin clientes');td.colSpan=data.products.length+2;tr.append(td);body.append(tr)}
+ const trf=el('tr');trf.append(el('td','','TOTAL INGRESOS / MES'));colTotals.forEach(v=>trf.append(el('td','',eur.format(v))));trf.append(el('td','',eur.format(grandTotal)));foot.append(trf);
+ $('status').textContent=`${visible} de ${data.clients.length} clientes`;
+}
+function renderExpenses(){const body=$('expenseBody');body.replaceChildren();let sum=0;for(const x of data.expenses){const tr=el('tr');tr.append(el('td','',x.name),el('td','',eur.format(x.amount)),el('td','',x.date));const actions=el('td');actions.append(btn('✎',()=>openEditor('expense',x.id),'icon','Editar gasto'),btn('×',()=>deleteExpense(x.id),'icon danger','Eliminar gasto'));tr.append(actions);body.append(tr);if(x.date<=localDate())sum+=Number(x.amount)||0}if(!data.expenses.length){const tr=el('tr'),td=el('td','','No hay gastos. Pulsa + Gasto.');td.colSpan=4;tr.append(td);body.append(tr)}$('expenseSum').textContent=eur.format(sum);$('expenseNow').textContent='Hoy: '+eur.format(sum)+'/mes'}
+function deleteExpense(expenseId){if(!confirm('¿Eliminar este gasto mensual?'))return;data.expenses=data.expenses.filter(x=>x.id!==expenseId);save()}
+function rows(){const a=$('from').value,b=$('to').value;if(!a||!b||a>b)return[];
+ const [sy,sm]=a.split('-').map(Number),[ey,em]=b.split('-').map(Number);let cumulative=0,expenseTotal=Number(data.costs.initial)||0,out=[];
+ for(let y=sy,m=sm-1;y<ey||(y===ey&&m<=em-1);m++){if(m===12){m=0;y++}
+ const key=month(y,m),monthly=data.purchases.reduce((sum,x)=>sum+(x.date.slice(0,7)<=key?(Number(data.products.find(p=>p.id===x.p)?.price)||0):0),0);
+ cumulative+=monthly;expenseTotal+=data.expenses.reduce((sum,x)=>sum+(x.date.slice(0,7)<=key?(Number(x.amount)||0):0),0);const expenses=expenseTotal;out.push({key,monthly,cumulative,expenses,profit:cumulative-expenses});if(out.length>=120)break}return out}
+function renderMetrics(){const today=localDate(),r=rows();$('mClients').textContent=data.clients.length;$('mProducts').textContent=data.products.length;
+ $('mSubs').textContent=data.purchases.filter(x=>x.date<=today).length;
+ $('mMrr').textContent=eur.format(data.purchases.reduce((s,x)=>s+(x.date<=today?(Number(data.products.find(p=>p.id===x.p)?.price)||0):0),0));
+ $('mTotal').textContent=eur.format(r.at(-1)?.cumulative||0);$('mExpenses').textContent=eur.format(r.at(-1)?.expenses||0);$('mProfit').textContent=eur.format(r.at(-1)?.profit||0);$('mProfit').style.color=(r.at(-1)?.profit||0)<0?'#b52c43':'#16704e'}
+function renderChart(){const canvas=$('chart'),rect=canvas.getBoundingClientRect(),w=Math.max(250,rect.width),h=Math.max(90,rect.height),dpr=devicePixelRatio||1;
+ canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const ctx=canvas.getContext('2d');ctx.scale(dpr,dpr);
+ const r=rows(),mode=$('chartMode').value,p={l:65,r:15,t:12,b:29},pw=w-p.l-p.r,ph=h-p.t-p.b;
+ if(!r.length){ctx.fillStyle='#55758a';ctx.fillText('Selecciona un periodo válido',20,30);$('chartNote').textContent='';return}
+ const series=mode==='monthly'?['monthly']:mode==='cumulative'?['cumulative']:mode==='profit'?['profit']:['monthly','cumulative','expenses','profit'];const values=r.flatMap(x=>series.map(k=>x[k]));const max=Math.max(1,...values)*1.08,min=Math.min(0,...values)*1.08,range=max-min;
+ ctx.font='11px system-ui';ctx.textBaseline='middle';
+ for(let i=0;i<=4;i++){const y=p.t+ph*i/4;ctx.strokeStyle='#d7e5ed';ctx.beginPath();ctx.moveTo(p.l,y);ctx.lineTo(w-p.r,y);ctx.stroke();ctx.textAlign='right';ctx.fillStyle='#55758a';ctx.fillText(new Intl.NumberFormat('es-ES',{notation:'compact',maximumFractionDigits:1}).format((max-range*i/4))+' €',p.l-7,y)}
+ const X=i=>p.l+(r.length===1?pw/2:i*pw/(r.length-1)),Y=v=>p.t+ph-(v-min)/range*ph;
+ const step=Math.max(1,Math.ceil(r.length/Math.max(2,Math.floor(pw/65))));ctx.textAlign='center';ctx.textBaseline='top';
+ r.forEach((x,i)=>{if(i%step===0||i===r.length-1)ctx.fillText(x.key.slice(5)+'/'+x.key.slice(2,4),X(i),h-p.b+7)});
+ function line(key,color){ctx.strokeStyle=color;ctx.lineWidth=2.5;ctx.beginPath();r.forEach((x,i)=>i?ctx.lineTo(X(i),Y(x[key])):ctx.moveTo(X(i),Y(x[key])));ctx.stroke()}
+ if(series.includes('monthly'))line('monthly','#bc477d');if(series.includes('cumulative'))line('cumulative','#18875e');if(series.includes('expenses'))line('expenses','#d18925');if(series.includes('profit'))line('profit','#285e9c');
+ $('chartNote').textContent=`${r.length} meses · Último mes ${eur.format(r.at(-1).monthly)} · Acumulado ${eur.format(r.at(-1).cumulative)} · Gastos ${eur.format(r.at(-1).expenses)} · Beneficio ${eur.format(r.at(-1).profit)}`;
+}
+function renderMonthly(){
+ const body=$('monthlyBody');body.replaceChildren();const r=rows();let previousExpenses=Number(data.costs.initial)||0;
+ for(const x of r){const spent=x.expenses-previousExpenses;previousExpenses=x.expenses;const balance=x.monthly-spent;
+ const tr=el('tr');tr.append(el('td','',new Date(x.key+'-01T12:00:00').toLocaleDateString('es-ES',{month:'short',year:'numeric'})),el('td','',eur.format(x.monthly)),el('td','',eur.format(spent)));
+ tr.append(el('td',balance<0?'negative':'positive',eur.format(balance)));body.append(tr)}
+ const income=r.at(-1)?.cumulative||0,spent=r.at(-1)?.expenses||0;
+ $('monthlyIncomeTotal').textContent=eur.format(income);$('monthlySpentTotal').textContent=eur.format(spent);
+ $('monthlyBalanceTotal').textContent=eur.format(income-spent);$('monthlyBalanceTotal').style.color=income-spent<0?'#b52c43':'#16704e';
+}
+function renderAll(){renderTable();renderExpenses();renderMetrics();renderChart();renderMonthly()}
+let edit={};
+function field(label,value,type='text'){const l=el('label','',label),i=document.createElement('input');i.type=type;i.value=value;i.required=true;l.htmlFor='field-'+label;i.id=l.htmlFor;$('editorFields').append(l,i);return i}
+function openEditor(kind,cid,pid){
+ edit={kind,cid,pid};$('editorFields').replaceChildren();$('editorDelete').hidden=kind==='date'||kind==='newClient'||kind==='newProduct'||kind==='costs'||kind==='newExpense';
+ if(kind==='costs'){$('editorTitle').textContent='Inversión inicial';edit.initial=field('Inversión / gasto inicial (€)',data.costs.initial,'number');for(const inp of [edit.initial]){inp.min='0';inp.step='0.01'}}
+ if(kind==='expense'||kind==='newExpense'){const x=data.expenses.find(x=>x.id===cid);$('editorTitle').textContent=kind==='expense'?'Editar gasto mensual':'Nuevo gasto mensual';edit.name=field('Concepto del gasto',x?.name||'');edit.amount=field('Importe mensual (€)',x?.amount??0,'number');edit.amount.min='0';edit.amount.step='0.01';edit.date=field('Fecha de inicio',x?.date||localDate(),'date')}
+ if(kind==='date'){const x=purchase(cid,pid);if(!x)return; $('editorTitle').textContent='Fecha de contratación';edit.date=field('Fecha de inicio',x.date,'date')}
+ if(kind==='client'||kind==='newClient'){$('editorTitle').textContent=kind==='client'?'Editar cliente':'Nuevo cliente';edit.name=field('Nombre',kind==='client'?data.clients.find(c=>c.id===cid)?.name||'':'')}
+ if(kind==='product'||kind==='newProduct'){const p=data.products.find(x=>x.id===cid);$('editorTitle').textContent=kind==='product'?'Editar producto':'Nuevo producto';edit.name=field('Nombre',p?.name||'');edit.price=field('Precio mensual (€)',p?.price??0,'number');edit.price.min='0';edit.price.step='0.01'}
+ $('editor').showModal();setTimeout(()=>($('editorFields').querySelector('input'))?.focus(),0)
+}
+$('editorForm').onsubmit=e=>{e.preventDefault();const k=edit.kind;
+ if(k==='costs'){data.costs.initial=Math.max(0,Number(edit.initial.value)||0)}
+ else if(k==='expense'||k==='newExpense'){const name=edit.name.value.trim(),amount=Number(edit.amount.value),date=edit.date.value;if(!name||!date||!Number.isFinite(amount)||amount<0)return;if(k==='expense')Object.assign(data.expenses.find(x=>x.id===edit.cid),{name,amount,date});else data.expenses.push({id:id(),name,amount,date})}
+ else if(k==='date'){const x=purchase(edit.cid,edit.pid);if(x&&edit.date.value)x.date=edit.date.value}
+ else if(k==='client'||k==='newClient'){const name=edit.name.value.trim();if(!name)return;if(k==='client')data.clients.find(x=>x.id===edit.cid).name=name;else data.clients.push({id:id(),name})}
+ else {const name=edit.name.value.trim(),price=Number(edit.price.value);if(!name||!Number.isFinite(price)||price<0)return;
+ if(k==='product')Object.assign(data.products.find(x=>x.id===edit.cid),{name,price});else data.products.push({id:id(),name,price})}
+ $('editor').close();save()};
+$('editorDelete').onclick=()=>{const k=edit.kind;if(k==='expense'){deleteExpense(edit.cid);$('editor').close();return}if(!confirm('¿Eliminar este '+(k==='client'?'cliente':'producto')+' y todas sus contrataciones?'))return;
+ if(k==='client'){data.clients=data.clients.filter(x=>x.id!==edit.cid);data.purchases=data.purchases.filter(x=>x.c!==edit.cid)}
+ if(k==='product'){data.products=data.products.filter(x=>x.id!==edit.cid);data.purchases=data.purchases.filter(x=>x.p!==edit.cid)}
+ $('editor').close();save()};
+$('editorCancel').onclick=()=>$('editor').close();
+$('addExpense').onclick=()=>openEditor('newExpense');
+$('editCosts').onclick=()=>openEditor('costs');
+$('addClient').onclick=()=>openEditor('newClient');$('addProduct').onclick=()=>openEditor('newProduct');
+$('search').oninput=()=>{saveUI();renderTable()};
+['from','to','chartMode'].forEach(k=>$(k).onchange=()=>{saveUI();renderMetrics();renderChart()});
+$('reset').onclick=()=>{if(confirm('¿Borrar los cambios y restaurar los datos de ejemplo?')){data=demo();data.costs={monthly:0,initial:0};data.expenses=[];save()}};
+$('export').onclick=()=>{const lines=[['Cliente',...data.products.map(p=>`${p.name} (${p.price} €/mes)`)]];for(const c of data.clients)lines.push([c.name,...data.products.map(p=>purchase(c.id,p.id)?.date||'')]);
+ lines.push(['TOTAL / MES',...data.products.map(p=>data.purchases.filter(x=>x.p===p.id&&x.date<=localDate()).length*p.price)]);lines.push(['GASTOS MENSUALES','Importe / mes','Desde']);for(const x of data.expenses)lines.push([x.name,x.amount,x.date]);lines.push(['Inversión inicial',data.costs.initial]);lines.push(['Beneficio del periodo',rows().at(-1)?.profit||0]);
+ const csv='\ufeff'+lines.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(';')).join('\r\n'),url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='clientes_productos.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+const d=new Date();$('from').value=ui.from||month(d.getFullYear()-1,d.getMonth());$('to').value=ui.to||month(d.getFullYear(),d.getMonth());$('chartMode').value=ui.mode||'both';$('search').value=ui.search||'';
+new ResizeObserver(()=>renderChart()).observe($('chart'));renderAll();
+</script></body></html>

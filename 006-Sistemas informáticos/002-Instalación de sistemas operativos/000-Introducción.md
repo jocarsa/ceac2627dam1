@@ -1,2 +1,0 @@
-# Instalación de sistemas operativos
-

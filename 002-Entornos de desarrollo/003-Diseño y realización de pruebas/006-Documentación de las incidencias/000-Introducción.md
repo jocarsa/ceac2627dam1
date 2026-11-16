@@ -1,2 +1,0 @@
-# Documentación de las incidencias
-

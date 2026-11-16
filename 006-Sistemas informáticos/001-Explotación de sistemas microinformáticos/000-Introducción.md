@@ -1,2 +1,0 @@
-# Explotación de sistemas microinformáticos
-

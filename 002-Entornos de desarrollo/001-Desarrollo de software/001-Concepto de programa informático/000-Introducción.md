@@ -1,2 +1,0 @@
-# Concepto de programa informático
-

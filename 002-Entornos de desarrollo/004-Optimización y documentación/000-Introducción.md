@@ -1,2 +1,0 @@
-# Optimización y documentación
-
