@@ -30,6 +30,10 @@ body {
     display: grid;
     grid-template-columns: 260px minmax(0, 1fr);
     height: 100dvh;
+    height: 100svh;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
 }
 
 aside {
@@ -37,6 +41,8 @@ aside {
     color: white;
     padding: 24px 16px;
     overflow-y: auto;
+    min-height: 0;
+    overscroll-behavior: contain;
 }
 
 .logo {
@@ -78,6 +84,8 @@ main {
     flex-direction: column;
     min-width: 0;
     height: 100%;
+    min-height: 0;
+    overflow: hidden;
 }
 
 header {
@@ -87,6 +95,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-shrink: 0;
 }
 
 header strong { font-size: 16px; }
@@ -99,6 +108,11 @@ header strong { font-size: 16px; }
 .contenido {
     flex: 1;
     overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 0;
+    min-width: 0;
+    overscroll-behavior: contain;
+    overflow-anchor: none;
     padding: 28px;
 }
 
@@ -141,8 +155,9 @@ header strong { font-size: 16px; }
 }
 
 .consulta {
-    max-width: 1200px;
-    margin: 0 auto 24px;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 24px;
 }
 
 .pregunta {
@@ -157,6 +172,7 @@ header strong { font-size: 16px; }
     border-radius: 14px;
     margin-bottom: 18px;
     overflow: hidden;
+    min-width: 0;
     box-shadow: 0 3px 12px #17233808;
 }
 
@@ -183,7 +199,9 @@ header strong { font-size: 16px; }
 
 .tabla-scroll {
     overflow: auto;
-    max-height: 55vh;
+    max-height: min(45dvh, 480px);
+    width: 100%;
+    overscroll-behavior: contain;
 }
 
 table {
@@ -235,13 +253,13 @@ button {
 
 .prompt-area {
     padding: 15px 28px 22px;
-    background: linear-gradient(
-        transparent, var(--fondo) 20%
-    );
+    background: var(--fondo);
+    flex-shrink: 0;
+    border-top: 1px solid var(--borde);
 }
 
 .prompt {
-    max-width: 1100px;
+    width: 100%;
     margin: auto;
     background: white;
     border: 1px solid var(--borde);
@@ -279,7 +297,7 @@ textarea {
 }
 
 .estado {
-    max-width: 1100px;
+    width: 100%;
     margin: 0 auto 8px;
     font-size: 12px;
     color: var(--muted);
@@ -298,7 +316,22 @@ textarea {
     header, .contenido { padding: 18px; }
     .prompt-area { padding: 12px; }
     .bienvenida h1 { font-size: 23px; }
+    .consulta { margin-bottom: 18px; }
 }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { overscroll-behavior: none; }
+#historial { min-height: 0; }
+.sql { overflow-wrap: anywhere; min-height: 55px; }
+.sql.escribiendo::after { content: "▋"; display: inline; color: #87cefa; animation: parpadeo .75s step-end infinite; }
+@keyframes parpadeo { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sql.escribiendo::after { animation: none; } }
+ .comentario-ia {
+    padding: 20px 22px;
+    font-size: 15px;
+    line-height: 1.75;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+ }
 </style>
 </head>
 
@@ -393,7 +426,64 @@ function tarjeta(titulo) {
     return { contenedor, cabecera };
 }
 
-function mostrarResultado(datos) {
+function escribirTexto(elemento, texto, duracion = 850) {
+    const reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reducir || !texto) { elemento.textContent = texto; return Promise.resolve(); }
+    elemento.classList.add('escribiendo');
+    return new Promise(resolve => {
+        let inicio = null;
+        function paso(ahora) {
+            if (inicio === null) inicio = ahora;
+            const avance = Math.min(1, (ahora - inicio) / duracion);
+            const cantidad = Math.floor(texto.length * avance);
+            elemento.textContent = texto.slice(0, cantidad);
+            if (avance < 1) requestAnimationFrame(paso);
+            else { elemento.textContent = texto; elemento.classList.remove('escribiendo'); resolve(); }
+        }
+        requestAnimationFrame(paso);
+    });
+}
+
+// Efecto write-on por filas: caracteres progresivos, con límite de tiempo total.
+// Se actualizan solo las filas del lote activo y se conserva el scroll manual.
+async function escribirTabla(tbody, filas) {
+    if (!filas.length) return;
+    const reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const lote = reducido ? 100 : 8;
+    const espera = ms => new Promise(resolve => setTimeout(resolve, ms));
+    const total = filas.length;
+    const tiempoPorLote = Math.max(25, Math.min(110, 2400 / Math.ceil(total / lote)));
+    for (let inicio = 0; inicio < total; inicio += lote) {
+        const grupo = filas.slice(inicio, inicio + lote);
+        const celdas = [];
+        const fragmento = document.createDocumentFragment();
+        for (const fila of grupo) {
+            const tr = document.createElement('tr');
+            for (const valor of fila) {
+                const td = document.createElement('td');
+                const texto = valor === null ? '—' : String(valor);
+                td.title = texto;
+                tr.appendChild(td);
+                celdas.push({ td, texto });
+            }
+            fragmento.appendChild(tr);
+        }
+        tbody.appendChild(fragmento);
+        if (!reducido) {
+            const pasos = 4;
+            for (let paso = 1; paso <= pasos; paso++) {
+                for (const {td, texto} of celdas) {
+                    td.textContent = texto.slice(0, Math.ceil(texto.length * paso / pasos));
+                }
+                await espera(tiempoPorLote / pasos);
+            }
+        }
+        for (const {td, texto} of celdas) td.textContent = texto;
+        if (reducido) await espera(0);
+    }
+}
+
+async function mostrarResultado(datos) {
     document.getElementById("bienvenida")?.remove();
 
     const bloque = crearElemento("section", "", "consulta");
@@ -408,19 +498,20 @@ function mostrarResultado(datos) {
     copiar.onclick = () => navigator.clipboard.writeText(datos.sql);
     sqlCard.cabecera.appendChild(copiar);
 
-    sqlCard.contenedor.appendChild(
-        crearElemento("div", datos.sql, "sql")
-    );
+    const sqlTexto = crearElemento("div", "", "sql");
+    sqlCard.contenedor.appendChild(sqlTexto);
     bloque.appendChild(sqlCard.contenedor);
+
+    const comentarioCard = tarjeta("Interpretación de la IA");
+    const comentarioTexto = crearElemento("div", "", "comentario-ia");
+    comentarioCard.contenedor.appendChild(comentarioTexto);
+    if (datos.comentario) bloque.appendChild(comentarioCard.contenedor);
 
     const tablaCard = tarjeta("Resultados");
 
-    const total = crearElemento(
-        "span",
-        datos.total + " registros" +
-        (datos.limitado ? " · primeros 500" : ""),
-        "total"
-    );
+    const textoTotal = datos.total + " registros" +
+        (datos.limitado ? " · primeros 500" : "");
+    const total = crearElemento("span", "", "total");
     tablaCard.cabecera.appendChild(total);
 
     const scroll = crearElemento("div", "", "tabla-scroll");
@@ -428,8 +519,10 @@ function mostrarResultado(datos) {
     const thead = document.createElement("thead");
     const trCabecera = document.createElement("tr");
 
-    datos.columnas.forEach(columna => {
-        trCabecera.appendChild(crearElemento("th", columna));
+    const cabeceras = datos.columnas.map(() => {
+        const th = crearElemento("th", "");
+        trCabecera.appendChild(th);
+        return th;
     });
 
     thead.appendChild(trCabecera);
@@ -437,17 +530,8 @@ function mostrarResultado(datos) {
 
     const tbody = document.createElement("tbody");
 
-    datos.filas.forEach(fila => {
-        const tr = document.createElement("tr");
-
-        fila.forEach(valor => {
-            tr.appendChild(
-                crearElemento("td", valor === null ? "—" : String(valor))
-            );
-        });
-
-        tbody.appendChild(tr);
-    });
+    // Las filas se incorporan progresivamente tras escribir el SQL.
+    // Se generan en lotes para evitar bloquear el navegador con tablas grandes.
 
     tabla.appendChild(tbody);
     scroll.appendChild(tabla);
@@ -459,12 +543,20 @@ function mostrarResultado(datos) {
         );
     }
 
+    // Añadimos la consulta completa antes de animar, sin alterar las dimensiones del viewport.
     bloque.appendChild(tablaCard.contenedor);
     contenido.appendChild(bloque);
-    contenido.scrollTop = contenido.scrollHeight;
-
+    bloque.scrollIntoView({ block: "start", behavior: "instant" });
     consultas.push(datos);
     actualizarHistorial();
+    await escribirTexto(sqlTexto, datos.sql);
+    if (datos.comentario) {
+        await escribirTexto(comentarioTexto, datos.comentario, Math.min(3500, Math.max(850, datos.comentario.length * 12)));
+    }
+    await escribirTexto(total, textoTotal, 300);
+    await Promise.all(cabeceras.map((celda, i) => escribirTexto(celda, String(datos.columnas[i]), 360)));
+    await escribirTabla(tbody, datos.filas);
+
 }
 
 function actualizarHistorial() {
@@ -499,10 +591,10 @@ document.getElementById("formulario").addEventListener(
         evento.preventDefault();
 
         const texto = pregunta.value.trim();
-        if (!texto) return;
+        if (!texto || enviar.disabled) return;
 
         enviar.disabled = true;
-        estado.textContent = "Generando SQL y consultando SQLite...";
+        estado.textContent = "Generando SQL, consultando SQLite e interpretando los resultados...";
 
         try {
             const respuesta = await fetch("/api/consultar", {
@@ -519,8 +611,8 @@ document.getElementById("formulario").addEventListener(
                 throw new Error(datos.error || "Error desconocido");
             }
 
-            mostrarResultado(datos);
             pregunta.value = "";
+            await mostrarResultado(datos);
 
         } catch (error) {
             mostrarError(error.message);

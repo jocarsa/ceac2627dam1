@@ -1,0 +1,39 @@
+Datetime: 2026-11-18T11:23:13.573Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL
+Command: python3 007-interfaz\ web.py
+
+Result:
+ * Serving Flask app '007-interfaz web'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 154-183-378
+127.0.0.1 - - [18/Nov/2026 12:14:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:14:55] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Nov/2026 12:15:06] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:15:17] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:15:26] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:15:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:18:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:18:22] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Nov/2026 12:18:29] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:19:12] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:19:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:20:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:20:10] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Nov/2026 12:20:15] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:20:24] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:20:41] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:20:54] "POST /api/consultar HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:21:11] "POST /api/consultar HTTP/1.1" 200 -
+ * Detected change in '/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/005-IA y SQL/007-interfaz web.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 154-183-378
+127.0.0.1 - - [18/Nov/2026 12:23:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2026 12:23:08] "GET /favicon.ico HTTP/1.1" 404 -
+^Cjosevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artifi
+cial/005-IA y SQL$ 

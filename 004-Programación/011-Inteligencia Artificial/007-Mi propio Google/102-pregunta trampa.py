@@ -6,7 +6,7 @@ aplicacion = Flask("__name__")
 def inicio():
   return render_template("buscador.html")
 
-@aplicacion.route("/buscar",methods=['POST'])
+@aplicacion.route("/buscar",methods=['GET'])
 def buscar():
   return render_template("resultados.html")
   

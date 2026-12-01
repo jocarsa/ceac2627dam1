@@ -1,0 +1,13 @@
+Datetime: 2026-11-18T09:01:08.058Z
+Working directory: /var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google
+Command: python3 021-fusionamos.py
+
+Result:
+Introduce la URL: ^CTraceback (most recent call last):
+  File "/var/www/html/ceac2627dam1/004-Programación/011-Inteligencia Artificial/007-Mi propio Google/021-fusionamos.py", line 14, in <module>
+    URL_INICIAL = input("Introduce la URL: ").strip()        # Página desde la que comienza el crawler
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+josevicente@josevicenteportatil:/var/www/html/ceac2627dam1/004-Programación/011-
+Inteligencia Artificial/007-Mi propio Google$ 
