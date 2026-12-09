@@ -1,0 +1,18 @@
+Cuando tu compras un dominio, compras una direccion
+Pero, donde lleva esa direccion?
+
+Un alojamiento es un espacio en un servidor contratado 24/7
+Un alojamiento tiene unas características
+Por ejemplo espacio en disco
+Depende del proveedor, generalmente puedes alojar varios proyectos, hasta llegar al limite
+
+El alojamiento puede ser de varios tipos
+
+Muchos proveedores te ofrecen "constructores" (ahora con IA)
+Son aplicaciones donde tú no tocas el código, sino que el propio servicio te ofrece una forma fácil de hacerlo
+Aptos: para personas sin conocimientos
+No es apto para vosotros que tenéis conocimientos de programación (no os quedéis atrapados en ese tipo de servicios)
+
+El siguiente tipo es el "alojamiento compartido"
+Los planes compartidos usan las tecnologías más comunes
+PHP + MySQL (SQlite)

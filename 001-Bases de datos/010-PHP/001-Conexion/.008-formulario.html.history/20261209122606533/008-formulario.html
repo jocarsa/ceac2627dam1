@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+  </head>
+  <body>
+    <form method="POST" action="009-procesa.php">
+      <p>Elige un dia de la semana</p>
+      <select name="diadelasemana">
+        <option value="lunes">lunes</option>
+        <option value="martes">martes</option>
+        <option value="miércoles">miércoles</option>
+        <option value="jueves">jueves</option>
+        <option value="viernes">viernes</option>
+        <option value="sábado">sábado</option>
+        <option value="domingo">domingo</option>
+      </select>
+      <p>Elige la hora de inicio</p>
+      <input type="number" min=0 max=23 name="horainicio">
+      <p>Elige la hora de final</p>
+      <input type="number" min=0 max=23 name="horafinal">
+      <p>Elige el nombre del evento</p>
+      <input type="text" name="nombre">
+      <p>Elige el color</p>
+      <input type="color" name="color">
+      <input type="submit">
+    </form>
+  </body>
+</html>
