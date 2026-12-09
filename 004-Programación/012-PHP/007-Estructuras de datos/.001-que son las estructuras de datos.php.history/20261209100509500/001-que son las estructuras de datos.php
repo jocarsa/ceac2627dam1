@@ -1,0 +1,3 @@
+<?php
+	$fruta = 'banana';
+?>

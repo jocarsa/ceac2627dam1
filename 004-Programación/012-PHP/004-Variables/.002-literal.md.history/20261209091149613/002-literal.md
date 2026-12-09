@@ -1,0 +1,1 @@
+Algo que no se puede cambiar es una constante

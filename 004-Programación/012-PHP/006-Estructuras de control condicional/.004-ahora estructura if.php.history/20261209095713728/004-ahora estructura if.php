@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+  	<style>
+    	body,html{width:100%;height:100%;padding:0px;margin:0px;background:grey;}
+      body{display:flex;align-items:center;justify-content:center;}
+      main{width:600px;height:500px;background:white;padding:20px;}
+      .semana{display:flex;justify-content:space-between;}
+      .semana{font-family:monospace;text-align:right;height:100%;}
+      section article{width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;}
+      section article div{font-size:10px;color:grey;}
+      aside{color:white;font-family:8px;background:red;padding:5px;border-radius:5px;margin:5px;font-weight:bold;}
+    </style>
+  </head>
+  <body>
+  	<main>
+      <?php
+        echo '<section class="semana" id="s1">';
+        for($dia = 1;$dia<=7;$dia++){
+          echo '<article>'.$dia;
+          for($hora = 0;$hora<=23;$hora++){
+          	echo '<div>';
+            echo $hora.":00";
+            if($dia == 3){
+            	echo '<aside>Clase de programación</aside>';
+            }
+            echo '</div>';
+          }
+          echo '</article>';
+        }
+        echo '</section>';
+       ?> 
+     </main>
+  </body>
+</html>
