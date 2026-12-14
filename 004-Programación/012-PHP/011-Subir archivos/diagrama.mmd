@@ -1,0 +1,63 @@
+flowchart TD
+
+
+
+
+N1 --> N2
+	%% @anchor N1 N2 bottom top
+
+
+
+N2 --> N3
+	%% @anchor N2 N3 bottom top
+
+N2 --> N4
+	%% @anchor N2 N4 bottom top
+
+N3 --> N4
+	%% @anchor N3 N4 right left
+
+
+
+
+
+
+N4 --> N5
+	%% @anchor N4 N5 bottom right
+
+N3 --> N5
+	%% @anchor N3 N5 bottom top
+
+N5 --> N6
+	%% @anchor N5 N6 bottom top
+
+subgraph SG1["Camino de ida"]
+    N4@{ shape: rect, label: "Carpeta" }
+    N3@{ shape: rect, label: "SQLite" }
+    N2@{ shape: rect, label: "PHP" }
+    N1@{ shape: rect, label: "HTML" }
+end
+
+subgraph SG2["Camino de vuelta"]
+    N6@{ shape: rect, label: "HTML" }
+    N5@{ shape: rect, label: "PHP" }
+end
+
+	style N1 color:#334155,fill:#ffffff,stroke:#64748b
+
+	style N2 color:#334155,fill:#ffffff,stroke:#64748b
+
+	style N3 color:#334155,fill:#ffffff,stroke:#64748b
+
+	style N4 color:#334155,fill:#ffffff,stroke:#64748b
+
+	style N5 color:#334155,fill:#ffffff,stroke:#64748b
+
+	style N6 color:#334155,fill:#ffffff,stroke:#64748b
+
+	%% @position N1 274 312
+	%% @position N2 274 415
+	%% @position N3 275 550
+	%% @position N4 459 554
+	%% @position N6 271 769
+	%% @position N5 273 661

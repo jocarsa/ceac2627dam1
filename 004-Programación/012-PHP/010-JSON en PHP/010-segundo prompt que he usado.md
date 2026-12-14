@@ -1,0 +1,1 @@
+fantastico, me encanta, ahora 1.-guarda las facturas en una carpeta con fecha 2.-muestrame un listado de facturas anteriormente guardadas 3.-permiteme cargar (recuperar) una factura previamente guardada

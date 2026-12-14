@@ -1,0 +1,38 @@
+{
+    "numero": "2026-001",
+    "fecha": "2026-12-10",
+    "emisor": {
+        "nombre": "Jose Vicente",
+        "apellidos": "Carratala Sanchis",
+        "direccion": "La calle de Jose Vicente",
+        "codigopostal": "46000",
+        "poblacion": "Valencia",
+        "nif": "12345678A"
+    },
+    "cliente": {
+        "nombre": "Jose Vicente",
+        "apellidos": "Carratala Sanchis",
+        "direccion": "La calle de Jose Vicente",
+        "codigopostal": "46000",
+        "poblacion": "Valencia",
+        "nif": ""
+    },
+    "productos": [
+        {
+            "nombre": "Manzana",
+            "precio": 2,
+            "cantidad": 10
+        },
+        {
+            "nombre": "Pera",
+            "precio": 1,
+            "cantidad": 5
+        },
+        {
+            "nombre": "Fresa",
+            "precio": 3,
+            "cantidad": 4
+        }
+    ],
+    "tipoIVA": 0.21
+}
