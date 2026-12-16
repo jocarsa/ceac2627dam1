@@ -1,0 +1,51 @@
+flowchart TD
+
+    N1@{ shape: rect, label: "HTML" }
+	style N1 color:#334155,fill:#ffffff,stroke:#64748b
+
+    N2@{ shape: rect, label: "CSS" }
+	style N2 color:#334155,fill:#ffffff,stroke:#64748b
+
+    N3@{ shape: rect, label: "PHP" }
+	style N3 color:#334155,fill:#ffffff,stroke:#64748b
+
+	N1 --> N2
+	%% @anchor N1 N2 top bottom
+
+	N3 --> N1
+	%% @anchor N3 N1 top bottom
+
+    N4@{ shape: cyl, label: "SQLite" }
+	style N4 color:#334155,fill:#ffffff,stroke:#64748b
+
+    N4
+    N3
+
+    N5@{ shape: rect, label: "CSS" }
+	style N5 color:#334155,fill:#ffffff,stroke:#64748b
+
+    N6@{ shape: rect, label: "HTML" }
+	style N6 color:#334155,fill:#ffffff,stroke:#64748b
+
+    N7@{ shape: rect, label: "PHP" }
+	style N7 color:#334155,fill:#ffffff,stroke:#64748b
+
+	N6 --> N5
+	%% @anchor N6 N5 top bottom
+
+	N6 --> N7
+	%% @anchor N6 N7 bottom top
+
+	N7 --> N4
+	%% @anchor N7 N4 bottom right
+
+	N4 --> N3
+	%% @anchor N4 N3 left bottom
+
+	%% @position N1 176 292
+	%% @position N2 173 218
+	%% @position N3 173 376
+	%% @position N4 300 477
+	%% @position N5 433 213
+	%% @position N6 428 292
+	%% @position N7 429 377

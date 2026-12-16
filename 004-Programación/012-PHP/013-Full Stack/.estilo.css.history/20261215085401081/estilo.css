@@ -1,0 +1,3 @@
+body,html{background:grey;}
+main,header,footer{background:white;width:800px;margin:auto;padding:20px;}
+main{display:grid;gap:20px;grid-template-columns:repeat(3,1fr);}
